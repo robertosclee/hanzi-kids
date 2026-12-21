@@ -2,14 +2,14 @@
 // Velden: c = karakter, j = Jyutping (Kantonees), p = Pinyin (Mandarijn),
 //         nl = betekenis, e = plaatje (emoji), g = groep
 const GROUPS = [
-  { id: "num",    nl: "Getallen",     e: "🔢" },
-  { id: "family", nl: "Mensen",       e: "👨‍👩‍👧" },
-  { id: "body",   nl: "Lichaam",      e: "🖐️" },
-  { id: "nature", nl: "Natuur",       e: "🌳" },
-  { id: "animal", nl: "Dieren",       e: "🐴" },
-  { id: "color",  nl: "Kleuren",      e: "🎨" },
-  { id: "where",  nl: "Groot & klein", e: "↕️" },
-  { id: "do",     nl: "Dingen & doen", e: "🏠" },
+  { id: "num", color: "#ffadad",    nl: "Getallen",     e: "🔢" },
+  { id: "family", color: "#ffd6a5", nl: "Mensen",       e: "👨‍👩‍👧" },
+  { id: "body", color: "#fdffb6",   nl: "Lichaam",      e: "🖐️" },
+  { id: "nature", color: "#caffbf", nl: "Natuur",       e: "🌳" },
+  { id: "animal", color: "#9bf6ff", nl: "Dieren",       e: "🐴" },
+  { id: "color", color: "#a0c4ff",  nl: "Kleuren",      e: "🎨" },
+  { id: "where", color: "#bdb2ff",  nl: "Groot & klein", e: "↕️" },
+  { id: "do", color: "#ffc6ff",     nl: "Dingen & doen", e: "🏠" },
 ];
 
 const CHARS = [

@@ -27,6 +27,10 @@ De app gebruikt de spraakstem van de tablet zelf. Die moet je eenmalig downloade
 
 De namen van menu's verschillen een beetje per merk tablet.
 
+## Alle 5000 karakters offline
+
+De onderwerpen werken direct offline. Een niveau wordt bewaard zodra je het één keer met internet opent. Wil je alles in één keer: ⚙️ → **Alles offline opslaan** (ongeveer 20 MB, met wifi).
+
 ## Uitspraak kiezen
 
 Tik in de app op ⚙️ en kies Kantonees of Mandarijn. Dat bepaalt de stem en of Jyutping of Pinyin wordt getoond.

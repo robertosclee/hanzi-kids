@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <meta name="theme-color" content="#ffb703">
-  <title>Hanzi Kids</title>
+  <title>漢字 Kids</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -12,47 +12,117 @@
 </head>
 <body>
   <header class="topbar">
-    <button id="btn-home" class="icon-btn" aria-label="Terug" hidden>⬅️</button>
-    <h1>漢字 Kids</h1>
+    <button id="btn-back" class="icon-btn" aria-label="Terug" hidden>⬅️</button>
+    <h1 id="title">漢字 Kids</h1>
     <button id="btn-settings" class="icon-btn" aria-label="Instellingen">⚙️</button>
   </header>
 
-  <!-- Scherm 1: alle karakters -->
-  <main id="screen-grid" class="screen">
-    <div id="grid" class="grid"></div>
+  <!-- Home: kies een onderwerp -->
+  <main id="screen-home" class="screen">
+    <button id="today-card" class="today-card">
+      <span class="today-emoji">📅</span>
+      <span class="today-text">
+        <b>Vandaag</b>
+        <span id="today-chars" class="today-chars"></span>
+      </span>
+      <span class="today-go">▶️</span>
+    </button>
+    <h2 class="section-title">🎨 Onderwerpen</h2>
+    <div id="theme-list" class="card-grid"></div>
+    <h2 class="section-title">📚 Alle karakters <small>(5000, de meest gebruikte eerst)</small></h2>
+    <div id="level-list" class="level-grid"></div>
   </main>
 
-  <!-- Scherm 2: één karakter (wordt in stap 3 uitgebouwd) -->
+  <!-- Onderwerp: spelletjes + karakters -->
+  <main id="screen-subject" class="screen" hidden>
+    <div id="subject-progress" class="progress"><div class="progress-bar"></div><span></span></div>
+    <div class="game-buttons">
+      <button class="game-btn" data-game="listen"><span>👂</span>Luister &amp; zoek</button>
+      <button class="game-btn" data-game="picture" id="btn-game-picture"><span>🖼️</span>Plaatje zoeken</button>
+      <button class="game-btn" data-game="dictee"><span>📝</span>Dictee</button>
+    </div>
+    <div id="char-grid" class="grid"></div>
+  </main>
+
+  <!-- Eén karakter: kijken, luisteren, natekenen -->
   <main id="screen-char" class="screen" hidden>
     <div class="char-info">
       <span id="char-emoji" class="char-emoji"></span>
       <span id="char-sound" class="char-sound"></span>
       <span id="char-meaning" class="char-meaning"></span>
+      <span id="char-star" class="char-star"></span>
     </div>
-    <div class="writer-wrap">
+    <div class="writer-row">
+      <button id="btn-prev" class="nav-btn" aria-label="Vorige">◀</button>
       <div id="writer" class="writer"></div>
-      <div id="celebrate" class="celebrate" hidden></div>
+      <button id="btn-next" class="nav-btn" aria-label="Volgende">▶</button>
     </div>
     <div class="actions">
       <button id="btn-speak" class="big-btn" aria-label="Uitspreken">🔊</button>
       <button id="btn-animate" class="big-btn green" aria-label="Laat zien hoe je schrijft">▶️</button>
       <button id="btn-trace" class="big-btn orange" aria-label="Zelf schrijven">✏️</button>
     </div>
+    <div id="brushes" class="brushes" aria-label="Kies je kwast"></div>
   </main>
+
+  <!-- Spelletjes -->
+  <main id="screen-game" class="screen" hidden>
+    <div id="game-dots" class="game-dots"></div>
+    <div id="game-prompt" class="game-prompt"></div>
+    <div id="game-choices" class="game-choices"></div>
+    <div id="game-end" class="game-end" hidden>
+      <div id="game-end-stars" class="game-end-stars"></div>
+      <div id="game-end-score" class="game-end-score"></div>
+      <div class="actions">
+        <button id="btn-game-again" class="big-btn green" aria-label="Opnieuw">🔁</button>
+        <button id="btn-game-done" class="big-btn" aria-label="Terug">⬅️</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Panda-mascotte -->
+  <div id="mascot" class="mascot" aria-hidden="true">
+    <div id="mascot-bubble" class="mascot-bubble" hidden></div>
+    <svg viewBox="0 0 120 120" class="mascot-svg">
+      <ellipse cx="60" cy="108" rx="34" ry="8" fill="#000" opacity=".08"/>
+      <circle cx="26" cy="28" r="16" fill="#222"/>
+      <circle cx="94" cy="28" r="16" fill="#222"/>
+      <circle cx="60" cy="62" r="42" fill="#fff" stroke="#222" stroke-width="3"/>
+      <ellipse cx="42" cy="56" rx="11" ry="14" fill="#222" transform="rotate(-20 42 56)"/>
+      <ellipse cx="78" cy="56" rx="11" ry="14" fill="#222" transform="rotate(20 78 56)"/>
+      <circle cx="44" cy="56" r="4.5" fill="#fff"/>
+      <circle cx="76" cy="56" r="4.5" fill="#fff"/>
+      <ellipse cx="60" cy="72" rx="7" ry="5" fill="#222"/>
+      <path class="mascot-mouth" d="M50 82 Q60 92 70 82" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="34" cy="76" r="6" fill="#ff9aa2" opacity=".7"/>
+      <circle cx="86" cy="76" r="6" fill="#ff9aa2" opacity=".7"/>
+    </svg>
+  </div>
+
+  <canvas id="confetti" class="confetti"></canvas>
 
   <!-- Instellingen (voor ouders) -->
   <dialog id="settings">
     <form method="dialog">
       <h2>Instellingen</h2>
-      <p>Welke uitspraak?</p>
-      <label><input type="radio" name="lang" value="yue" checked> 廣東話 Kantonees</label>
+      <p><b>Uitspraak</b></p>
+      <label><input type="radio" name="lang" value="yue"> 廣東話 Kantonees</label>
       <label><input type="radio" name="lang" value="cmn"> 普通話 Mandarijn</label>
+      <p><b>Geluidjes</b></p>
+      <label><input type="checkbox" id="opt-sound"> Ding en fanfare</label>
+      <p><b>Offline</b></p>
+      <p class="hint">De onderwerpen werken altijd offline. Wil je alle 5000 karakters ook zonder internet? (ongeveer 20 MB)</p>
+      <button type="button" id="btn-download" class="big-btn small wide">⬇️ Alles offline opslaan</button>
+      <div id="download-status" class="hint"></div>
       <button class="big-btn small">OK</button>
     </form>
   </dialog>
 
   <script src="js/vendor/hanzi-writer.min.js"></script>
   <script src="js/chars.js"></script>
+  <script src="js/data-all.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/games.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

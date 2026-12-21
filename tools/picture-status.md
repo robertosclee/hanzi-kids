@@ -1,4 +1,4 @@
-# Pictures: 124 of 155 done
+# Pictures: 134 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -172,13 +172,13 @@ Characters in this batch: 飲 (drinken) 來 (komen) 去 (gaan) 看 (kijken) 好 
 | ⬜ | 單車 | fiets |
 | ⬜ | 學校 | school |
 | ⬜ | 太陽 | zon |
-| ⬜ | 月亮 | maan |
-| ⬜ | 星星 | sterren |
-| ⬜ | 下雨 | het regent |
-| ⬜ | 花園 | tuin |
-| ⬜ | 大海 | zee |
-| ⬜ | 我愛你 | ik hou van jou |
-| ⬜ | 你好嗎 | hoe gaat het? |
-| ⬜ | 我好開心 | ik ben blij |
-| ⬜ | 我好肚餓 | ik heb honger |
-| ⬜ | 早晨媽媽 | goedemorgen mama |
+| ✅ | 月亮 | maan |
+| ✅ | 星星 | sterren |
+| ✅ | 下雨 | het regent |
+| ✅ | 花園 | tuin |
+| ✅ | 大海 | zee |
+| ✅ | 我愛你 | ik hou van jou |
+| ✅ | 你好嗎 | hoe gaat het? |
+| ✅ | 我好開心 | ik ben blij |
+| ✅ | 我好肚餓 | ik heb honger |
+| ✅ | 早晨媽媽 | goedemorgen mama |

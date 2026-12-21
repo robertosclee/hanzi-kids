@@ -1,4 +1,4 @@
-# Pictures: 20 of 155 done
+# Pictures: 30 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "vijf" (the boy proudly holding up one open hand with 5 fingers, nothing else to count)
-2. "grote zus" (👱‍♀️)
-3. "kleine broer" (👶)
-4. "kleine zus" (👧)
-5. "jongen" (🚹)
-6. "meisje" (🚺)
-7. "kind" (🧒)
-8. "koning" (🤴)
-9. "vriend" (🤝)
-10. "vriend" (🧑‍🤝‍🧑)
+1. "mond" (close-up of the boy's smiling open mouth, pointing at it)
+2. "oog" (the boy pointing at his big eye)
+3. "oor" (the boy cupping his hand behind his ear, listening)
+4. "hand" (the boy showing both open hands)
+5. "voet" (the boy's bare feet, wiggling toes, him laughing)
+6. "hart" (the boy holding a big red heart)
+7. "hoofd" (the boy patting his own head)
+8. "tand" (the boy brushing his teeth with a big smile)
+9. "haar" (the boy brushing his short black hair with a comb)
+10. "kracht" (the boy flexing his arm muscles like a strong man)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 五 (vijf) 姐 (grote zus) 弟 (kleine broer) 妹 (kleine zus) 男 (jongen) 女 (meisje) 子 (kind) 王 (koning) 朋 (vriend) 友 (vriend)
+Characters in this batch: 口 (mond) 目 (oog) 耳 (oor) 手 (hand) 足 (voet) 心 (hart) 頭 (hoofd) 牙 (tand) 毛 (haar) 力 (kracht)
 
 ## Status
 
@@ -31,7 +31,7 @@ Characters in this batch: 五 (vijf) 姐 (grote zus) 弟 (kleine broer) 妹 (kle
 | ✅ | 二 | twee |
 | ✅ | 三 | drie |
 | ✅ | 四 | vier |
-| ⬜ | 五 | vijf |
+| ✅ | 五 | vijf |
 | ✅ | 六 | zes |
 | ✅ | 七 | zeven |
 | ✅ | 八 | acht |
@@ -45,15 +45,15 @@ Characters in this batch: 五 (vijf) 姐 (grote zus) 弟 (kleine broer) 妹 (kle
 | ✅ | 媽 | mama |
 | ✅ | 爸 | papa |
 | ✅ | 哥 | grote broer |
-| ⬜ | 姐 | grote zus |
-| ⬜ | 弟 | kleine broer |
-| ⬜ | 妹 | kleine zus |
-| ⬜ | 男 | jongen |
-| ⬜ | 女 | meisje |
-| ⬜ | 子 | kind |
-| ⬜ | 王 | koning |
-| ⬜ | 朋 | vriend |
-| ⬜ | 友 | vriend |
+| ✅ | 姐 | grote zus |
+| ✅ | 弟 | kleine broer |
+| ✅ | 妹 | kleine zus |
+| ✅ | 男 | jongen |
+| ✅ | 女 | meisje |
+| ✅ | 子 | kind |
+| ✅ | 王 | koning |
+| ✅ | 朋 | vriend |
+| ✅ | 友 | vriend |
 | ⬜ | 口 | mond |
 | ⬜ | 目 | oog |
 | ⬜ | 耳 | oor |

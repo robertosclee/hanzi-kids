@@ -1,4 +1,4 @@
-# Pictures: 70 of 155 done
+# Pictures: 80 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "blauw" (the boy holding a blue ball, blue sky and blue sea (everything blue))
-2. "groen" (a green frog on a green leaf (everything green))
-3. "groot" (a huge elephant next to the small boy, the elephant looks very big)
-4. "klein" (a tiny mouse in the boy's hand, the mouse looks very small)
-5. "boven" (a bird sitting ON TOP of a box, the boy pointing up)
-6. "onder" (a cat hiding UNDER a table, the boy pointing down)
-7. "midden" (a red ball exactly in the middle between two blue balls)
-8. "links" (the boy raising his LEFT hand, an arrow-shaped sign pointing left (no letters))
-9. "rechts" (the boy raising his RIGHT hand, an arrow-shaped sign pointing right (no letters))
-10. "veel" (a big pile of many colourful candies)
+1. "weinig" (only two candies on a table, almost empty plate)
+2. "lang" (a very long green snake stretched across the card)
+3. "deur" (a colourful front door, slightly open)
+4. "auto" (a small red toy-like car)
+5. "boek" (an open picture book)
+6. "rijst" (a small bowl of uncooked white rice grains with a few grains spilled)
+7. "maaltijd" (the boy eating a bowl of rice with chopsticks)
+8. "mes" (a kitchen knife lying on a cutting board next to a carrot)
+9. "kleren" (a T-shirt and trousers on a clothes hanger)
+10. "thuis" (the boy waving in front of a cosy house)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 藍 (blauw) 綠 (groen) 大 (groot) 小 (klein) 上 (boven) 下 (onder) 中 (midden) 左 (links) 右 (rechts) 多 (veel)
+Characters in this batch: 少 (weinig) 長 (lang) 門 (deur) 車 (auto) 書 (boek) 米 (rijst) 飯 (maaltijd) 刀 (mes) 衣 (kleren) 家 (thuis)
 
 ## Status
 
@@ -94,16 +94,16 @@ Characters in this batch: 藍 (blauw) 綠 (groen) 大 (groot) 小 (klein) 上 (b
 | ✅ | 白 | wit |
 | ✅ | 黑 | zwart |
 | ✅ | 黃 | geel |
-| ⬜ | 藍 | blauw |
-| ⬜ | 綠 | groen |
-| ⬜ | 大 | groot |
-| ⬜ | 小 | klein |
-| ⬜ | 上 | boven |
-| ⬜ | 下 | onder |
-| ⬜ | 中 | midden |
-| ⬜ | 左 | links |
-| ⬜ | 右 | rechts |
-| ⬜ | 多 | veel |
+| ✅ | 藍 | blauw |
+| ✅ | 綠 | groen |
+| ✅ | 大 | groot |
+| ✅ | 小 | klein |
+| ✅ | 上 | boven |
+| ✅ | 下 | onder |
+| ✅ | 中 | midden |
+| ✅ | 左 | links |
+| ✅ | 右 | rechts |
+| ✅ | 多 | veel |
 | ⬜ | 少 | weinig |
 | ⬜ | 長 | lang |
 | ⬜ | 門 | deur |

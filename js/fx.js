@@ -176,6 +176,8 @@ function speak(text) {
   if (voice) u.voice = voice;
   u.rate = 0.8;
   speechSynthesis.cancel();
-  speechSynthesis.speak(u);
+  // 1 seconde wachten: op sommige tablets valt anders het begin van de uitspraak weg.
+  clearTimeout(speak.timer);
+  speak.timer = setTimeout(() => speechSynthesis.speak(u), 1000);
 }
 if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => {};

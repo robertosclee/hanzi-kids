@@ -1,6 +1,4 @@
-// Hanzi Kids - basisversie (stap 1).
-// Stap 2 vervangt deze tijdelijke lijst door de 100 karakters met Jyutping/Pinyin.
-const CHARS = ["一", "二", "三", "人", "大", "小", "山", "水", "火", "日", "月", "口"];
+// Hanzi Kids. De karakterlijst staat in chars.js.
 
 const $ = (id) => document.getElementById(id);
 const settings = {
@@ -14,12 +12,18 @@ function showGrid() {
   $("btn-home").hidden = true;
 }
 
-function showChar(ch) {
-  $("char-big").textContent = ch;
+let current = null;
+
+function showChar(item) {
+  current = item;
+  $("char-big").textContent = item.c;
+  $("char-emoji").textContent = item.e;
+  $("char-sound").textContent = settings.lang === "yue" ? item.j : item.p;
+  $("char-meaning").textContent = item.nl;
   $("screen-grid").hidden = true;
   $("screen-char").hidden = false;
   $("btn-home").hidden = false;
-  speak(ch);
+  speak(item.c);
 }
 
 function speak(text) {
@@ -33,12 +37,18 @@ function speak(text) {
 
 function buildGrid() {
   const grid = $("grid");
-  for (const ch of CHARS) {
-    const b = document.createElement("button");
-    b.className = "tile";
-    b.textContent = ch;
-    b.addEventListener("click", () => showChar(ch));
-    grid.appendChild(b);
+  for (const group of GROUPS) {
+    const h = document.createElement("h2");
+    h.className = "group-title";
+    h.textContent = `${group.e} ${group.nl}`;
+    grid.appendChild(h);
+    for (const item of CHARS.filter((x) => x.g === group.id)) {
+      const b = document.createElement("button");
+      b.className = "tile";
+      b.textContent = item.c;
+      b.addEventListener("click", () => showChar(item));
+      grid.appendChild(b);
+    }
   }
 }
 
@@ -54,6 +64,6 @@ function initSettings() {
 }
 
 $("btn-home").addEventListener("click", showGrid);
-$("btn-speak").addEventListener("click", () => speak($("char-big").textContent));
+$("btn-speak").addEventListener("click", () => current && speak(current.c));
 buildGrid();
 initSettings();

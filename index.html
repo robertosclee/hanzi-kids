@@ -10,7 +10,7 @@
 <body>
   <header class="topbar">
     <button id="btn-home" class="icon-btn" aria-label="Terug" hidden>⬅️</button>
-    <h1>汉字 Kids</h1>
+    <h1>漢字 Kids</h1>
     <button id="btn-settings" class="icon-btn" aria-label="Instellingen">⚙️</button>
   </header>
 
@@ -21,6 +21,11 @@
 
   <!-- Scherm 2: één karakter (wordt in stap 3 uitgebouwd) -->
   <main id="screen-char" class="screen" hidden>
+    <div class="char-info">
+      <span id="char-emoji" class="char-emoji"></span>
+      <span id="char-sound" class="char-sound"></span>
+      <span id="char-meaning" class="char-meaning"></span>
+    </div>
     <div id="char-big" class="char-big"></div>
     <div class="actions">
       <button id="btn-speak" class="big-btn" aria-label="Uitspreken">🔊</button>
@@ -38,6 +43,7 @@
     </form>
   </dialog>
 
+  <script src="js/chars.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

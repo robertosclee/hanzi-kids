@@ -10,6 +10,11 @@ Lokaal testen: `npx serve .` of `python -m http.server`.
 ## Status
 
 - [x] Stap 1: basispagina (raster met karakters, groot karakter, uitspreekknop, instelling Kantonees/Mandarijn)
-- [ ] Stap 2: 100 meest gebruikte karakters met Jyutping en Pinyin
+- [x] Stap 2: 100 meest gebruikte karakters met Jyutping en Pinyin
 - [ ] Stap 3: streekvolgorde-animatie en natekenen (Hanzi Writer)
 - [ ] Stap 4: offline installeerbaar op Android-tablet
+
+## Bronnen en licenties
+
+- Streekvolgorde: [Hanzi Writer](https://hanziwriter.org) (MIT) met gegevens uit `hanzi-writer-data` (Arphic Public License, zie `data/strokes/ARPHICPL.TXT`). De gegevens voor de 100 karakters staan in `data/strokes/`, zodat de app offline werkt.
+- Karakterlijst, Jyutping en Pinyin: `js/chars.js`.

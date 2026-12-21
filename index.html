@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#ffb703">
+  <title>Hanzi Kids</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="btn-home" class="icon-btn" aria-label="Terug" hidden>⬅️</button>
+    <h1>汉字 Kids</h1>
+    <button id="btn-settings" class="icon-btn" aria-label="Instellingen">⚙️</button>
+  </header>
+
+  <!-- Scherm 1: alle karakters -->
+  <main id="screen-grid" class="screen">
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <!-- Scherm 2: één karakter (wordt in stap 3 uitgebouwd) -->
+  <main id="screen-char" class="screen" hidden>
+    <div id="char-big" class="char-big"></div>
+    <div class="actions">
+      <button id="btn-speak" class="big-btn" aria-label="Uitspreken">🔊</button>
+    </div>
+  </main>
+
+  <!-- Instellingen (voor ouders) -->
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>Instellingen</h2>
+      <p>Welke uitspraak?</p>
+      <label><input type="radio" name="lang" value="yue" checked> 廣東話 Kantonees</label>
+      <label><input type="radio" name="lang" value="cmn"> 普通話 Mandarijn</label>
+      <button class="big-btn small">OK</button>
+    </form>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

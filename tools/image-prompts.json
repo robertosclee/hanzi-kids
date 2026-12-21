@@ -928,5 +928,125 @@
   "c": "早晨媽媽",
   "nl": "goedemorgen mama",
   "prompt": "Picture meaning \"goedemorgen mama\" (Dutch). Hint: the boy saying good morning to his mum at the breakfast table"
+ },
+ {
+  "file": "吃.webp",
+  "c": "吃",
+  "nl": "eten",
+  "prompt": "Picture meaning \"eten\" (Dutch). Hint: the boy eating a sandwich"
+ },
+ {
+  "file": "說.webp",
+  "c": "說",
+  "nl": "praten",
+  "prompt": "Picture meaning \"praten\" (Dutch). Hint: the boy talking, small speech bubble with no text"
+ },
+ {
+  "file": "聽.webp",
+  "c": "聽",
+  "nl": "luisteren",
+  "prompt": "Picture meaning \"luisteren\" (Dutch). Hint: the boy listening with a hand behind his ear"
+ },
+ {
+  "file": "開.webp",
+  "c": "開",
+  "nl": "open maken",
+  "prompt": "Picture meaning \"open maken\" (Dutch). Hint: the boy opening a door"
+ },
+ {
+  "file": "玩.webp",
+  "c": "玩",
+  "nl": "spelen",
+  "prompt": "Picture meaning \"spelen\" (Dutch). Hint: the boy playing with building blocks"
+ },
+ {
+  "file": "找.webp",
+  "c": "找",
+  "nl": "zoeken",
+  "prompt": "Picture meaning \"zoeken\" (Dutch). Hint: the boy searching with a magnifying glass"
+ },
+ {
+  "file": "給.webp",
+  "c": "給",
+  "nl": "geven",
+  "prompt": "Picture meaning \"geven\" (Dutch). Hint: the boy giving a flower to a friend"
+ },
+ {
+  "file": "拿.webp",
+  "c": "拿",
+  "nl": "pakken",
+  "prompt": "Picture meaning \"pakken\" (Dutch). Hint: the boy picking up a ball from the floor"
+ },
+ {
+  "file": "抱.webp",
+  "c": "抱",
+  "nl": "knuffelen",
+  "prompt": "Picture meaning \"knuffelen\" (Dutch). Hint: the boy hugging a teddy bear"
+ },
+ {
+  "file": "錢.webp",
+  "c": "錢",
+  "nl": "geld",
+  "prompt": "Picture meaning \"geld\" (Dutch). Hint: a few coins and a piggy bank"
+ },
+ {
+  "file": "跑.webp",
+  "c": "跑",
+  "nl": "rennen",
+  "prompt": "Picture meaning \"rennen\" (Dutch). Hint: the boy running fast"
+ },
+ {
+  "file": "問.webp",
+  "c": "問",
+  "nl": "vragen",
+  "prompt": "Picture meaning \"vragen\" (Dutch). Hint: the boy raising his hand in class with a question mark above him"
+ },
+ {
+  "file": "叫.webp",
+  "c": "叫",
+  "nl": "roepen",
+  "prompt": "Picture meaning \"roepen\" (Dutch). Hint: the boy calling out loudly with hands around his mouth"
+ },
+ {
+  "file": "出.webp",
+  "c": "出",
+  "nl": "naar buiten",
+  "prompt": "Picture meaning \"naar buiten\" (Dutch). Hint: the boy stepping out of the house into the garden"
+ },
+ {
+  "file": "回.webp",
+  "c": "回",
+  "nl": "terugkomen",
+  "prompt": "Picture meaning \"terugkomen\" (Dutch). Hint: the boy coming home and taking off his shoes at the door"
+ },
+ {
+  "file": "前.webp",
+  "c": "前",
+  "nl": "voor",
+  "prompt": "Picture meaning \"voor\" (Dutch). Hint: a cat sitting in front of a box"
+ },
+ {
+  "file": "後.webp",
+  "c": "後",
+  "nl": "achter",
+  "prompt": "Picture meaning \"achter\" (Dutch). Hint: a cat hiding behind a box"
+ },
+ {
+  "file": "高.webp",
+  "c": "高",
+  "nl": "hoog",
+  "prompt": "Picture meaning \"hoog\" (Dutch). Hint: a very tall tree next to a tiny boy"
+ },
+ {
+  "file": "晚.webp",
+  "c": "晚",
+  "nl": "avond",
+  "prompt": "Picture meaning \"avond\" (Dutch). Hint: the boy in pyjamas looking at the moon from his window"
+ },
+ {
+  "file": "醫.webp",
+  "c": "醫",
+  "nl": "dokter",
+  "prompt": "Picture meaning \"dokter\" (Dutch). Hint: a friendly doctor with a stethoscope"
  }
 ]

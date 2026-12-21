@@ -1,4 +1,37 @@
-# Pictures: 155 of 155 done
+# Pictures: 155 of 175 done
+
+## Next batch: paste this into ChatGPT
+
+```
+(Keep the character prompt and reference image in your ChatGPT chat.)
+
+Make one sheet with 20 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
+
+1. "eten" (the boy eating a sandwich)
+2. "praten" (the boy talking, small speech bubble with no text)
+3. "luisteren" (the boy listening with a hand behind his ear)
+4. "open maken" (the boy opening a door)
+5. "spelen" (the boy playing with building blocks)
+6. "zoeken" (the boy searching with a magnifying glass)
+7. "geven" (the boy giving a flower to a friend)
+8. "pakken" (the boy picking up a ball from the floor)
+9. "knuffelen" (the boy hugging a teddy bear)
+10. "geld" (a few coins and a piggy bank)
+11. "rennen" (the boy running fast)
+12. "vragen" (the boy raising his hand in class with a question mark above him)
+13. "roepen" (the boy calling out loudly with hands around his mouth)
+14. "naar buiten" (the boy stepping out of the house into the garden)
+15. "terugkomen" (the boy coming home and taking off his shoes at the door)
+16. "voor" (a cat sitting in front of a box)
+17. "achter" (a cat hiding behind a box)
+18. "hoog" (a very tall tree next to a tiny boy)
+19. "avond" (the boy in pyjamas looking at the moon from his window)
+20. "dokter" (a friendly doctor with a stethoscope)
+```
+
+If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
+
+Characters in this batch: 吃 (eten) 說 (praten) 聽 (luisteren) 開 (open maken) 玩 (spelen) 找 (zoeken) 給 (geven) 拿 (pakken) 抱 (knuffelen) 錢 (geld) 跑 (rennen) 問 (vragen) 叫 (roepen) 出 (naar buiten) 回 (terugkomen) 前 (voor) 後 (achter) 高 (hoog) 晚 (avond) 醫 (dokter)
 
 ## Status
 
@@ -159,3 +192,23 @@
 | ✅ | 我好開心 | ik ben blij |
 | ✅ | 我好肚餓 | ik heb honger |
 | ✅ | 早晨媽媽 | goedemorgen mama |
+| ⬜ | 吃 | eten |
+| ⬜ | 說 | praten |
+| ⬜ | 聽 | luisteren |
+| ⬜ | 開 | open maken |
+| ⬜ | 玩 | spelen |
+| ⬜ | 找 | zoeken |
+| ⬜ | 給 | geven |
+| ⬜ | 拿 | pakken |
+| ⬜ | 抱 | knuffelen |
+| ⬜ | 錢 | geld |
+| ⬜ | 跑 | rennen |
+| ⬜ | 問 | vragen |
+| ⬜ | 叫 | roepen |
+| ⬜ | 出 | naar buiten |
+| ⬜ | 回 | terugkomen |
+| ⬜ | 前 | voor |
+| ⬜ | 後 | achter |
+| ⬜ | 高 | hoog |
+| ⬜ | 晚 | avond |
+| ⬜ | 醫 | dokter |

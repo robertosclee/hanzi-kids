@@ -1,11 +1,11 @@
-# Pictures: 255 of 274 done
+# Pictures: 255 of 276 done
 
 ## Next batch: paste this into ChatGPT
 
 ```
 (Keep the character prompt and reference image in your ChatGPT chat.)
 
-Make one sheet with 19 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
+Make one sheet with 20 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
 1. "fles" (a bottle of water)
 2. "muur" (a brick wall)
@@ -26,11 +26,12 @@ Make one sheet with 19 separate cards in 2 rows of 10. Each card has a big pictu
 17. "rok" (a red skirt)
 18. "slang" (a green snake on the grass)
 19. "blad" (a green leaf)
+20. "paraplu" (an open red umbrella)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 瓶 (fles) 牆 (muur) 蟲 (beestje) 尾 (staart) 洞 (gat / grot) 鼓 (trommel) 鼠 (muis) 踢 (schoppen) 帽 (hoed / pet) 梯 (ladder) 鼻 (neus) 熊 (beer) 椅 (stoel) 茶 (thee) 剪 (schaar) 橋 (brug) 裙 (rok) 蛇 (slang) 葉 (blad)
+Characters in this batch: 瓶 (fles) 牆 (muur) 蟲 (beestje) 尾 (staart) 洞 (gat / grot) 鼓 (trommel) 鼠 (muis) 踢 (schoppen) 帽 (hoed / pet) 梯 (ladder) 鼻 (neus) 熊 (beer) 椅 (stoel) 茶 (thee) 剪 (schaar) 橋 (brug) 裙 (rok) 蛇 (slang) 葉 (blad) 傘 (paraplu)
 
 ## Status
 
@@ -310,3 +311,5 @@ Characters in this batch: 瓶 (fles) 牆 (muur) 蟲 (beestje) 尾 (staart) 洞 (
 | ⬜ | 裙 | rok |
 | ⬜ | 蛇 | slang |
 | ⬜ | 葉 | blad |
+| ⬜ | 傘 | paraplu |
+| ⬜ | 鴨 | eend |

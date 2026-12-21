@@ -1642,5 +1642,17 @@
   "c": "葉",
   "nl": "blad",
   "prompt": "Picture meaning \"blad\" (Dutch). Hint: a green leaf"
+ },
+ {
+  "file": "傘.webp",
+  "c": "傘",
+  "nl": "paraplu",
+  "prompt": "Picture meaning \"paraplu\" (Dutch). Hint: an open red umbrella"
+ },
+ {
+  "file": "鴨.webp",
+  "c": "鴨",
+  "nl": "eend",
+  "prompt": "Picture meaning \"eend\" (Dutch). Hint: a yellow duck"
  }
 ]

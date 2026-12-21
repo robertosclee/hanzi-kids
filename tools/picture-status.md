@@ -1,4 +1,4 @@
-# Pictures: 50 of 155 done
+# Pictures: 60 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "regen" (the boy with a yellow umbrella in the rain)
-2. "wolk" (fluffy white clouds in a blue sky)
-3. "wind" (the boy holding a kite blowing in the wind, leaves flying)
-4. "bloem" (a bunch of colourful flowers)
-5. "gras" (fresh green grass with a little ladybug)
-6. "ster" (bright yellow stars twinkling in the night sky)
-7. "paard" (a friendly brown horse)
-8. "koe" (a friendly black-and-white cow)
-9. "schaap" (a fluffy white sheep)
-10. "vis" (an orange fish swimming)
+1. "vogel" (a little blue bird singing on a branch)
+2. "hond" (a happy puppy wagging its tail)
+3. "kat" (a cute orange cat)
+4. "varken" (a cheerful pink pig)
+5. "tijger" (a friendly cartoon tiger)
+6. "draak" (a friendly green Chinese dragon)
+7. "rood" (the boy holding a big red balloon, red apples next to him (everything red))
+8. "wit" (a white snowman, white clouds and white snow (everything white))
+9. "zwart" (a black cat and a black umbrella on a light background (everything black))
+10. "geel" (the boy holding a big yellow banana and a yellow duck (everything yellow))
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 雨 (regen) 雲 (wolk) 風 (wind) 花 (bloem) 草 (gras) 星 (ster) 馬 (paard) 牛 (koe) 羊 (schaap) 魚 (vis)
+Characters in this batch: 鳥 (vogel) 狗 (hond) 貓 (kat) 豬 (varken) 虎 (tijger) 龍 (draak) 紅 (rood) 白 (wit) 黑 (zwart) 黃 (geel)
 
 ## Status
 
@@ -74,16 +74,16 @@ Characters in this batch: 雨 (regen) 雲 (wolk) 風 (wind) 花 (bloem) 草 (gra
 | ✅ | 石 | steen |
 | ✅ | 田 | veld |
 | ✅ | 天 | lucht |
-| ⬜ | 雨 | regen |
-| ⬜ | 雲 | wolk |
-| ⬜ | 風 | wind |
-| ⬜ | 花 | bloem |
-| ⬜ | 草 | gras |
-| ⬜ | 星 | ster |
-| ⬜ | 馬 | paard |
-| ⬜ | 牛 | koe |
-| ⬜ | 羊 | schaap |
-| ⬜ | 魚 | vis |
+| ✅ | 雨 | regen |
+| ✅ | 雲 | wolk |
+| ✅ | 風 | wind |
+| ✅ | 花 | bloem |
+| ✅ | 草 | gras |
+| ✅ | 星 | ster |
+| ✅ | 馬 | paard |
+| ✅ | 牛 | koe |
+| ✅ | 羊 | schaap |
+| ✅ | 魚 | vis |
 | ⬜ | 鳥 | vogel |
 | ⬜ | 狗 | hond |
 | ⬜ | 貓 | kat |

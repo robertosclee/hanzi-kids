@@ -345,61 +345,61 @@
   "file": "鳥.webp",
   "c": "鳥",
   "nl": "vogel",
-  "prompt": "Picture meaning \"vogel\" (Dutch), English: bird. Hint: 🐦"
+  "prompt": "Picture meaning \"vogel\" (Dutch), English: bird. Hint: a little blue bird singing on a branch"
  },
  {
   "file": "狗.webp",
   "c": "狗",
   "nl": "hond",
-  "prompt": "Picture meaning \"hond\" (Dutch), English: dog. Hint: 🐶"
+  "prompt": "Picture meaning \"hond\" (Dutch), English: dog. Hint: a happy puppy wagging its tail"
  },
  {
   "file": "貓.webp",
   "c": "貓",
   "nl": "kat",
-  "prompt": "Picture meaning \"kat\" (Dutch), English: cat. Hint: 🐱"
+  "prompt": "Picture meaning \"kat\" (Dutch), English: cat. Hint: a cute orange cat"
  },
  {
   "file": "豬.webp",
   "c": "豬",
   "nl": "varken",
-  "prompt": "Picture meaning \"varken\" (Dutch), English: pig. Hint: 🐷"
+  "prompt": "Picture meaning \"varken\" (Dutch), English: pig. Hint: a cheerful pink pig"
  },
  {
   "file": "虎.webp",
   "c": "虎",
   "nl": "tijger",
-  "prompt": "Picture meaning \"tijger\" (Dutch), English: tiger. Hint: 🐯"
+  "prompt": "Picture meaning \"tijger\" (Dutch), English: tiger. Hint: a friendly cartoon tiger"
  },
  {
   "file": "龍.webp",
   "c": "龍",
   "nl": "draak",
-  "prompt": "Picture meaning \"draak\" (Dutch), English: dragon. Hint: 🐲"
+  "prompt": "Picture meaning \"draak\" (Dutch), English: dragon. Hint: a friendly green Chinese dragon"
  },
  {
   "file": "紅.webp",
   "c": "紅",
   "nl": "rood",
-  "prompt": "Picture meaning \"rood\" (Dutch), English: red. Hint: 🔴"
+  "prompt": "Picture meaning \"rood\" (Dutch), English: red. Hint: the boy holding a big red balloon, red apples next to him (everything red)"
  },
  {
   "file": "白.webp",
   "c": "白",
   "nl": "wit",
-  "prompt": "Picture meaning \"wit\" (Dutch), English: white. Hint: ⚪"
+  "prompt": "Picture meaning \"wit\" (Dutch), English: white. Hint: a white snowman, white clouds and white snow (everything white)"
  },
  {
   "file": "黑.webp",
   "c": "黑",
   "nl": "zwart",
-  "prompt": "Picture meaning \"zwart\" (Dutch), English: black. Hint: ⚫"
+  "prompt": "Picture meaning \"zwart\" (Dutch), English: black. Hint: a black cat and a black umbrella on a light background (everything black)"
  },
  {
   "file": "黃.webp",
   "c": "黃",
   "nl": "geel",
-  "prompt": "Picture meaning \"geel\" (Dutch), English: yellow. Hint: 🟡"
+  "prompt": "Picture meaning \"geel\" (Dutch), English: yellow. Hint: the boy holding a big yellow banana and a yellow duck (everything yellow)"
  },
  {
   "file": "藍.webp",

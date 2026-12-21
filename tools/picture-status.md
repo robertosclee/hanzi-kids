@@ -1,4 +1,4 @@
-# Pictures: 30 of 155 done
+# Pictures: 40 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "mond" (close-up of the boy's smiling open mouth, pointing at it)
-2. "oog" (the boy pointing at his big eye)
-3. "oor" (the boy cupping his hand behind his ear, listening)
-4. "hand" (the boy showing both open hands)
-5. "voet" (the boy's bare feet, wiggling toes, him laughing)
-6. "hart" (the boy holding a big red heart)
-7. "hoofd" (the boy patting his own head)
-8. "tand" (the boy brushing his teeth with a big smile)
-9. "haar" (the boy brushing his short black hair with a comb)
-10. "kracht" (the boy flexing his arm muscles like a strong man)
+1. "zon" (a big smiling sun in a blue sky)
+2. "maan" (a crescent moon with a few stars at night)
+3. "berg" (green mountains with a snowy top)
+4. "water" (a glass of clear water with a splash)
+5. "vuur" (a cosy campfire with orange flames)
+6. "boom" (a big green tree)
+7. "aarde" (the boy digging in brown earth with a little shovel)
+8. "steen" (a few round grey stones on the ground)
+9. "veld" (a green rice field with neat square plots)
+10. "lucht" (the boy looking up at a wide blue sky with clouds)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 口 (mond) 目 (oog) 耳 (oor) 手 (hand) 足 (voet) 心 (hart) 頭 (hoofd) 牙 (tand) 毛 (haar) 力 (kracht)
+Characters in this batch: 日 (zon) 月 (maan) 山 (berg) 水 (water) 火 (vuur) 木 (boom) 土 (aarde) 石 (steen) 田 (veld) 天 (lucht)
 
 ## Status
 
@@ -54,16 +54,16 @@ Characters in this batch: 口 (mond) 目 (oog) 耳 (oor) 手 (hand) 足 (voet) �
 | ✅ | 王 | koning |
 | ✅ | 朋 | vriend |
 | ✅ | 友 | vriend |
-| ⬜ | 口 | mond |
-| ⬜ | 目 | oog |
-| ⬜ | 耳 | oor |
-| ⬜ | 手 | hand |
-| ⬜ | 足 | voet |
-| ⬜ | 心 | hart |
-| ⬜ | 頭 | hoofd |
-| ⬜ | 牙 | tand |
-| ⬜ | 毛 | haar |
-| ⬜ | 力 | kracht |
+| ✅ | 口 | mond |
+| ✅ | 目 | oog |
+| ✅ | 耳 | oor |
+| ✅ | 手 | hand |
+| ✅ | 足 | voet |
+| ✅ | 心 | hart |
+| ✅ | 頭 | hoofd |
+| ✅ | 牙 | tand |
+| ✅ | 毛 | haar |
+| ✅ | 力 | kracht |
 | ⬜ | 日 | zon |
 | ⬜ | 月 | maan |
 | ⬜ | 山 | berg |

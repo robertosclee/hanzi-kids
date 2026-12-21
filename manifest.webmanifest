@@ -1,0 +1,15 @@
+{
+  "name": "漢字 Kids",
+  "short_name": "漢字 Kids",
+  "description": "Chinese karakters leren schrijven en uitspreken",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#fff8e7",
+  "theme_color": "#ffb703",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

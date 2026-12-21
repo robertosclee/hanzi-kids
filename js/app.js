@@ -140,6 +140,9 @@ $("btn-trace").addEventListener("click", trace);
 if ("speechSynthesis" in window) speechSynthesis.onvoiceschanged = () => {};
 buildGrid();
 initSettings();
+// Offline: service worker registreren
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+
 // Direct openen via een link, bijv. index.html?c=馬
 const start = CHARS.find((x) => x.c === new URLSearchParams(location.search).get("c"));
 if (start) showChar(start);

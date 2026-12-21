@@ -4,7 +4,7 @@ Simpele webapp voor kinderen (ca. 5 jaar): Chinese karakters (traditioneel, HK) 
 
 ## Gebruiken
 
-Open `index.html` via een webserver, of via GitHub Pages (Settings → Pages → branch `main`).
+Zie [INSTALLEREN.md](INSTALLEREN.md) voor GitHub Pages, de tablet en de Kantonese stem.
 Lokaal testen: `npx serve .` of `python -m http.server`.
 
 ## Status
@@ -12,7 +12,7 @@ Lokaal testen: `npx serve .` of `python -m http.server`.
 - [x] Stap 1: basispagina (raster met karakters, groot karakter, uitspreekknop, instelling Kantonees/Mandarijn)
 - [x] Stap 2: 100 meest gebruikte karakters met Jyutping en Pinyin
 - [x] Stap 3: streekvolgorde-animatie en natekenen (Hanzi Writer)
-- [ ] Stap 4: offline installeerbaar op Android-tablet
+- [x] Stap 4: offline installeerbaar op Android-tablet
 
 ## Bronnen en licenties
 

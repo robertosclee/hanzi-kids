@@ -25,7 +25,7 @@ const Games = (() => {
   const playable = (items, game) => (lang() === "hak" && game !== "picture" ? items.filter((x) => Voice.has(x.c)) : items);
 
   function pool(subject, game) {
-    let items = game === "picture" ? subject.items.filter((x) => x.e) : subject.items;
+    let items = game === "picture" ? subject.items.filter((x) => pic(x)) : subject.items;
     if (items.length < 6) {
       const extra = subject.words ? WORDS : game === "picture" ? CHARS : ALL_ITEMS.slice(0, 200);
       items = [...new Map([...items, ...extra].map((x) => [x.c, x])).values()];
@@ -71,13 +71,13 @@ const Games = (() => {
   }
 
   function promptPicture(target) {
-    $g("game-prompt").innerHTML = `<div class="prompt-picture">${target.e}</div>`;
+    $g("game-prompt").innerHTML = `<div class="prompt-picture">${pic(target, "prompt-pic")}</div>`;
   }
 
   // ---------- Luister & zoek / Plaatje zoeken (oneindig, geen verliezen) ----------
   function nextFree() {
     const { subject, game, items } = state;
-    const candidates = playable(subject.items, game).filter((x) => game !== "picture" || x.e);
+    const candidates = playable(subject.items, game).filter((x) => game !== "picture" || pic(x));
     let target;
     do target = candidates[Math.floor(Math.random() * candidates.length)];
     while (state.last && target.c === state.last.c && candidates.length > 1);

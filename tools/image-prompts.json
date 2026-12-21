@@ -1,0 +1,932 @@
+[
+ {
+  "file": "一.webp",
+  "c": "一",
+  "nl": "één",
+  "prompt": "Picture meaning \"één\" (Dutch), English: one. Hint: 1️⃣"
+ },
+ {
+  "file": "二.webp",
+  "c": "二",
+  "nl": "twee",
+  "prompt": "Picture meaning \"twee\" (Dutch), English: two. Hint: 2️⃣"
+ },
+ {
+  "file": "三.webp",
+  "c": "三",
+  "nl": "drie",
+  "prompt": "Picture meaning \"drie\" (Dutch), English: three. Hint: 3️⃣"
+ },
+ {
+  "file": "四.webp",
+  "c": "四",
+  "nl": "vier",
+  "prompt": "Picture meaning \"vier\" (Dutch), English: four. Hint: 4️⃣"
+ },
+ {
+  "file": "五.webp",
+  "c": "五",
+  "nl": "vijf",
+  "prompt": "Picture meaning \"vijf\" (Dutch), English: five. Hint: 5️⃣"
+ },
+ {
+  "file": "六.webp",
+  "c": "六",
+  "nl": "zes",
+  "prompt": "Picture meaning \"zes\" (Dutch), English: number six. Hint: 6️⃣"
+ },
+ {
+  "file": "七.webp",
+  "c": "七",
+  "nl": "zeven",
+  "prompt": "Picture meaning \"zeven\" (Dutch), English: seven. Hint: 7️⃣"
+ },
+ {
+  "file": "八.webp",
+  "c": "八",
+  "nl": "acht",
+  "prompt": "Picture meaning \"acht\" (Dutch), English: eight. Hint: 8️⃣"
+ },
+ {
+  "file": "九.webp",
+  "c": "九",
+  "nl": "negen",
+  "prompt": "Picture meaning \"negen\" (Dutch), English: nine. Hint: 9️⃣"
+ },
+ {
+  "file": "十.webp",
+  "c": "十",
+  "nl": "tien",
+  "prompt": "Picture meaning \"tien\" (Dutch), English: ten. Hint: 🔟"
+ },
+ {
+  "file": "百.webp",
+  "c": "百",
+  "nl": "honderd",
+  "prompt": "Picture meaning \"honderd\" (Dutch), English: one hundred. Hint: 💯"
+ },
+ {
+  "file": "人.webp",
+  "c": "人",
+  "nl": "mens",
+  "prompt": "Picture meaning \"mens\" (Dutch), English: man. Hint: 🧍"
+ },
+ {
+  "file": "我.webp",
+  "c": "我",
+  "nl": "ik",
+  "prompt": "Picture meaning \"ik\" (Dutch), English: our. Hint: 🙋"
+ },
+ {
+  "file": "你.webp",
+  "c": "你",
+  "nl": "jij",
+  "prompt": "Picture meaning \"jij\" (Dutch), English: you. Hint: 👉"
+ },
+ {
+  "file": "他.webp",
+  "c": "他",
+  "nl": "hij",
+  "prompt": "Picture meaning \"hij\" (Dutch), English: other. Hint: 👦"
+ },
+ {
+  "file": "媽.webp",
+  "c": "媽",
+  "nl": "mama",
+  "prompt": "Picture meaning \"mama\" (Dutch), English: mother. Hint: 👩"
+ },
+ {
+  "file": "爸.webp",
+  "c": "爸",
+  "nl": "papa",
+  "prompt": "Picture meaning \"papa\" (Dutch), English: father. Hint: 👨"
+ },
+ {
+  "file": "哥.webp",
+  "c": "哥",
+  "nl": "grote broer",
+  "prompt": "Picture meaning \"grote broer\" (Dutch), English: elder brother. Hint: 👱‍♂️"
+ },
+ {
+  "file": "姐.webp",
+  "c": "姐",
+  "nl": "grote zus",
+  "prompt": "Picture meaning \"grote zus\" (Dutch), English: elder sister. Hint: 👱‍♀️"
+ },
+ {
+  "file": "弟.webp",
+  "c": "弟",
+  "nl": "kleine broer",
+  "prompt": "Picture meaning \"kleine broer\" (Dutch), English: young brother. Hint: 👶"
+ },
+ {
+  "file": "妹.webp",
+  "c": "妹",
+  "nl": "kleine zus",
+  "prompt": "Picture meaning \"kleine zus\" (Dutch), English: younger sister. Hint: 👧"
+ },
+ {
+  "file": "男.webp",
+  "c": "男",
+  "nl": "jongen",
+  "prompt": "Picture meaning \"jongen\" (Dutch), English: male. Hint: 🚹"
+ },
+ {
+  "file": "女.webp",
+  "c": "女",
+  "nl": "meisje",
+  "prompt": "Picture meaning \"meisje\" (Dutch), English: woman. Hint: 🚺"
+ },
+ {
+  "file": "子.webp",
+  "c": "子",
+  "nl": "kind",
+  "prompt": "Picture meaning \"kind\" (Dutch), English: offspring. Hint: 🧒"
+ },
+ {
+  "file": "王.webp",
+  "c": "王",
+  "nl": "koning",
+  "prompt": "Picture meaning \"koning\" (Dutch), English: king. Hint: 🤴"
+ },
+ {
+  "file": "朋.webp",
+  "c": "朋",
+  "nl": "vriend",
+  "prompt": "Picture meaning \"vriend\" (Dutch), English: friend. Hint: 🤝"
+ },
+ {
+  "file": "友.webp",
+  "c": "友",
+  "nl": "vriend",
+  "prompt": "Picture meaning \"vriend\" (Dutch), English: friend. Hint: 🧑‍🤝‍🧑"
+ },
+ {
+  "file": "口.webp",
+  "c": "口",
+  "nl": "mond",
+  "prompt": "Picture meaning \"mond\" (Dutch), English: mouth. Hint: 👄"
+ },
+ {
+  "file": "目.webp",
+  "c": "目",
+  "nl": "oog",
+  "prompt": "Picture meaning \"oog\" (Dutch), English: eye. Hint: 👁️"
+ },
+ {
+  "file": "耳.webp",
+  "c": "耳",
+  "nl": "oor",
+  "prompt": "Picture meaning \"oor\" (Dutch), English: ear. Hint: 👂"
+ },
+ {
+  "file": "手.webp",
+  "c": "手",
+  "nl": "hand",
+  "prompt": "Picture meaning \"hand\" (Dutch), English: hand. Hint: ✋"
+ },
+ {
+  "file": "足.webp",
+  "c": "足",
+  "nl": "voet",
+  "prompt": "Picture meaning \"voet\" (Dutch), English: foot. Hint: 🦶"
+ },
+ {
+  "file": "心.webp",
+  "c": "心",
+  "nl": "hart",
+  "prompt": "Picture meaning \"hart\" (Dutch), English: heart. Hint: ❤️"
+ },
+ {
+  "file": "頭.webp",
+  "c": "頭",
+  "nl": "hoofd",
+  "prompt": "Picture meaning \"hoofd\" (Dutch), English: head. Hint: 🙂"
+ },
+ {
+  "file": "牙.webp",
+  "c": "牙",
+  "nl": "tand",
+  "prompt": "Picture meaning \"tand\" (Dutch), English: tooth. Hint: 🦷"
+ },
+ {
+  "file": "毛.webp",
+  "c": "毛",
+  "nl": "haar",
+  "prompt": "Picture meaning \"haar\" (Dutch), English: hair. Hint: 💇"
+ },
+ {
+  "file": "力.webp",
+  "c": "力",
+  "nl": "kracht",
+  "prompt": "Picture meaning \"kracht\" (Dutch), English: power. Hint: 💪"
+ },
+ {
+  "file": "日.webp",
+  "c": "日",
+  "nl": "zon",
+  "prompt": "Picture meaning \"zon\" (Dutch), English: sun. Hint: ☀️"
+ },
+ {
+  "file": "月.webp",
+  "c": "月",
+  "nl": "maan",
+  "prompt": "Picture meaning \"maan\" (Dutch), English: moon. Hint: 🌙"
+ },
+ {
+  "file": "山.webp",
+  "c": "山",
+  "nl": "berg",
+  "prompt": "Picture meaning \"berg\" (Dutch), English: mountain. Hint: ⛰️"
+ },
+ {
+  "file": "水.webp",
+  "c": "水",
+  "nl": "water",
+  "prompt": "Picture meaning \"water\" (Dutch), English: water. Hint: 💧"
+ },
+ {
+  "file": "火.webp",
+  "c": "火",
+  "nl": "vuur",
+  "prompt": "Picture meaning \"vuur\" (Dutch), English: fire. Hint: 🔥"
+ },
+ {
+  "file": "木.webp",
+  "c": "木",
+  "nl": "boom",
+  "prompt": "Picture meaning \"boom\" (Dutch), English: tree. Hint: 🌳"
+ },
+ {
+  "file": "土.webp",
+  "c": "土",
+  "nl": "aarde",
+  "prompt": "Picture meaning \"aarde\" (Dutch), English: soil. Hint: 🟫"
+ },
+ {
+  "file": "石.webp",
+  "c": "石",
+  "nl": "steen",
+  "prompt": "Picture meaning \"steen\" (Dutch), English: stone. Hint: 🪨"
+ },
+ {
+  "file": "田.webp",
+  "c": "田",
+  "nl": "veld",
+  "prompt": "Picture meaning \"veld\" (Dutch), English: field. Hint: 🌾"
+ },
+ {
+  "file": "天.webp",
+  "c": "天",
+  "nl": "lucht",
+  "prompt": "Picture meaning \"lucht\" (Dutch), English: sky. Hint: 🌤️"
+ },
+ {
+  "file": "雨.webp",
+  "c": "雨",
+  "nl": "regen",
+  "prompt": "Picture meaning \"regen\" (Dutch), English: rain. Hint: 🌧️"
+ },
+ {
+  "file": "雲.webp",
+  "c": "雲",
+  "nl": "wolk",
+  "prompt": "Picture meaning \"wolk\" (Dutch), English: clouds. Hint: ☁️"
+ },
+ {
+  "file": "風.webp",
+  "c": "風",
+  "nl": "wind",
+  "prompt": "Picture meaning \"wind\" (Dutch), English: wind. Hint: 🌬️"
+ },
+ {
+  "file": "花.webp",
+  "c": "花",
+  "nl": "bloem",
+  "prompt": "Picture meaning \"bloem\" (Dutch), English: flower. Hint: 🌸"
+ },
+ {
+  "file": "草.webp",
+  "c": "草",
+  "nl": "gras",
+  "prompt": "Picture meaning \"gras\" (Dutch), English: grass. Hint: 🌱"
+ },
+ {
+  "file": "星.webp",
+  "c": "星",
+  "nl": "ster",
+  "prompt": "Picture meaning \"ster\" (Dutch), English: a star. Hint: ⭐"
+ },
+ {
+  "file": "馬.webp",
+  "c": "馬",
+  "nl": "paard",
+  "prompt": "Picture meaning \"paard\" (Dutch), English: horse. Hint: 🐴"
+ },
+ {
+  "file": "牛.webp",
+  "c": "牛",
+  "nl": "koe",
+  "prompt": "Picture meaning \"koe\" (Dutch), English: cow. Hint: 🐮"
+ },
+ {
+  "file": "羊.webp",
+  "c": "羊",
+  "nl": "schaap",
+  "prompt": "Picture meaning \"schaap\" (Dutch), English: sheep. Hint: 🐑"
+ },
+ {
+  "file": "魚.webp",
+  "c": "魚",
+  "nl": "vis",
+  "prompt": "Picture meaning \"vis\" (Dutch), English: fish. Hint: 🐟"
+ },
+ {
+  "file": "鳥.webp",
+  "c": "鳥",
+  "nl": "vogel",
+  "prompt": "Picture meaning \"vogel\" (Dutch), English: bird. Hint: 🐦"
+ },
+ {
+  "file": "狗.webp",
+  "c": "狗",
+  "nl": "hond",
+  "prompt": "Picture meaning \"hond\" (Dutch), English: dog. Hint: 🐶"
+ },
+ {
+  "file": "貓.webp",
+  "c": "貓",
+  "nl": "kat",
+  "prompt": "Picture meaning \"kat\" (Dutch), English: cat. Hint: 🐱"
+ },
+ {
+  "file": "豬.webp",
+  "c": "豬",
+  "nl": "varken",
+  "prompt": "Picture meaning \"varken\" (Dutch), English: pig. Hint: 🐷"
+ },
+ {
+  "file": "虎.webp",
+  "c": "虎",
+  "nl": "tijger",
+  "prompt": "Picture meaning \"tijger\" (Dutch), English: tiger. Hint: 🐯"
+ },
+ {
+  "file": "龍.webp",
+  "c": "龍",
+  "nl": "draak",
+  "prompt": "Picture meaning \"draak\" (Dutch), English: dragon. Hint: 🐲"
+ },
+ {
+  "file": "紅.webp",
+  "c": "紅",
+  "nl": "rood",
+  "prompt": "Picture meaning \"rood\" (Dutch), English: red. Hint: 🔴"
+ },
+ {
+  "file": "白.webp",
+  "c": "白",
+  "nl": "wit",
+  "prompt": "Picture meaning \"wit\" (Dutch), English: white. Hint: ⚪"
+ },
+ {
+  "file": "黑.webp",
+  "c": "黑",
+  "nl": "zwart",
+  "prompt": "Picture meaning \"zwart\" (Dutch), English: black. Hint: ⚫"
+ },
+ {
+  "file": "黃.webp",
+  "c": "黃",
+  "nl": "geel",
+  "prompt": "Picture meaning \"geel\" (Dutch), English: yellow. Hint: 🟡"
+ },
+ {
+  "file": "藍.webp",
+  "c": "藍",
+  "nl": "blauw",
+  "prompt": "Picture meaning \"blauw\" (Dutch), English: blue. Hint: 🔵"
+ },
+ {
+  "file": "綠.webp",
+  "c": "綠",
+  "nl": "groen",
+  "prompt": "Picture meaning \"groen\" (Dutch), English: green. Hint: 🟢"
+ },
+ {
+  "file": "大.webp",
+  "c": "大",
+  "nl": "groot",
+  "prompt": "Picture meaning \"groot\" (Dutch), English: big. Hint: 🐘"
+ },
+ {
+  "file": "小.webp",
+  "c": "小",
+  "nl": "klein",
+  "prompt": "Picture meaning \"klein\" (Dutch), English: small. Hint: 🐭"
+ },
+ {
+  "file": "上.webp",
+  "c": "上",
+  "nl": "boven",
+  "prompt": "Picture meaning \"boven\" (Dutch), English: top. Hint: ⬆️"
+ },
+ {
+  "file": "下.webp",
+  "c": "下",
+  "nl": "onder",
+  "prompt": "Picture meaning \"onder\" (Dutch), English: under. Hint: ⬇️"
+ },
+ {
+  "file": "中.webp",
+  "c": "中",
+  "nl": "midden",
+  "prompt": "Picture meaning \"midden\" (Dutch), English: central. Hint: 🎯"
+ },
+ {
+  "file": "左.webp",
+  "c": "左",
+  "nl": "links",
+  "prompt": "Picture meaning \"links\" (Dutch), English: left. Hint: ⬅️"
+ },
+ {
+  "file": "右.webp",
+  "c": "右",
+  "nl": "rechts",
+  "prompt": "Picture meaning \"rechts\" (Dutch), English: right. Hint: ➡️"
+ },
+ {
+  "file": "多.webp",
+  "c": "多",
+  "nl": "veel",
+  "prompt": "Picture meaning \"veel\" (Dutch), English: much. Hint: 🍬"
+ },
+ {
+  "file": "少.webp",
+  "c": "少",
+  "nl": "weinig",
+  "prompt": "Picture meaning \"weinig\" (Dutch), English: few. Hint: 🤏"
+ },
+ {
+  "file": "長.webp",
+  "c": "長",
+  "nl": "lang",
+  "prompt": "Picture meaning \"lang\" (Dutch), English: long. Hint: 📏"
+ },
+ {
+  "file": "門.webp",
+  "c": "門",
+  "nl": "deur",
+  "prompt": "Picture meaning \"deur\" (Dutch), English: gate. Hint: 🚪"
+ },
+ {
+  "file": "車.webp",
+  "c": "車",
+  "nl": "auto",
+  "prompt": "Picture meaning \"auto\" (Dutch), English: cart. Hint: 🚗"
+ },
+ {
+  "file": "書.webp",
+  "c": "書",
+  "nl": "boek",
+  "prompt": "Picture meaning \"boek\" (Dutch), English: book. Hint: 📖"
+ },
+ {
+  "file": "米.webp",
+  "c": "米",
+  "nl": "rijst",
+  "prompt": "Picture meaning \"rijst\" (Dutch), English: hulled or husked uncooked rice. Hint: 🍚"
+ },
+ {
+  "file": "飯.webp",
+  "c": "飯",
+  "nl": "maaltijd",
+  "prompt": "Picture meaning \"maaltijd\" (Dutch), English: cooked rice. Hint: 🍱"
+ },
+ {
+  "file": "刀.webp",
+  "c": "刀",
+  "nl": "mes",
+  "prompt": "Picture meaning \"mes\" (Dutch), English: knife. Hint: 🔪"
+ },
+ {
+  "file": "衣.webp",
+  "c": "衣",
+  "nl": "kleren",
+  "prompt": "Picture meaning \"kleren\" (Dutch), English: clothes. Hint: 👕"
+ },
+ {
+  "file": "家.webp",
+  "c": "家",
+  "nl": "thuis",
+  "prompt": "Picture meaning \"thuis\" (Dutch), English: house. Hint: 🏠"
+ },
+ {
+  "file": "食.webp",
+  "c": "食",
+  "nl": "eten",
+  "prompt": "Picture meaning \"eten\" (Dutch), English: eat. Hint: 😋"
+ },
+ {
+  "file": "飲.webp",
+  "c": "飲",
+  "nl": "drinken",
+  "prompt": "Picture meaning \"drinken\" (Dutch), English: drink. Hint: 🥤"
+ },
+ {
+  "file": "走.webp",
+  "c": "走",
+  "nl": "lopen",
+  "prompt": "Picture meaning \"lopen\" (Dutch), English: walk. Hint: 🚶"
+ },
+ {
+  "file": "來.webp",
+  "c": "來",
+  "nl": "komen",
+  "prompt": "Picture meaning \"komen\" (Dutch), English: come. Hint: 👋"
+ },
+ {
+  "file": "去.webp",
+  "c": "去",
+  "nl": "gaan",
+  "prompt": "Picture meaning \"gaan\" (Dutch), English: go away. Hint: 🏃"
+ },
+ {
+  "file": "看.webp",
+  "c": "看",
+  "nl": "kijken",
+  "prompt": "Picture meaning \"kijken\" (Dutch), English: look. Hint: 👀"
+ },
+ {
+  "file": "好.webp",
+  "c": "好",
+  "nl": "goed",
+  "prompt": "Picture meaning \"goed\" (Dutch), English: good. Hint: 👍"
+ },
+ {
+  "file": "不.webp",
+  "c": "不",
+  "nl": "niet",
+  "prompt": "Picture meaning \"niet\" (Dutch), English: no. Hint: 🚫"
+ },
+ {
+  "file": "是.webp",
+  "c": "是",
+  "nl": "zijn / ja",
+  "prompt": "Picture meaning \"zijn / ja\" (Dutch), English: indeed. Hint: ✅"
+ },
+ {
+  "file": "有.webp",
+  "c": "有",
+  "nl": "hebben",
+  "prompt": "Picture meaning \"hebben\" (Dutch), English: have. Hint: 🎁"
+ },
+ {
+  "file": "愛.webp",
+  "c": "愛",
+  "nl": "liefde",
+  "prompt": "Picture meaning \"liefde\" (Dutch), English: love. Hint: 💕"
+ },
+ {
+  "file": "笑.webp",
+  "c": "笑",
+  "nl": "lachen",
+  "prompt": "Picture meaning \"lachen\" (Dutch), English: smile. Hint: 😄"
+ },
+ {
+  "file": "學.webp",
+  "c": "學",
+  "nl": "leren",
+  "prompt": "Picture meaning \"leren\" (Dutch), English: learning. Hint: 🎒"
+ },
+ {
+  "file": "媽媽.webp",
+  "c": "媽媽",
+  "nl": "mama",
+  "prompt": "Picture meaning \"mama\" (Dutch). Hint: 👩"
+ },
+ {
+  "file": "爸爸.webp",
+  "c": "爸爸",
+  "nl": "papa",
+  "prompt": "Picture meaning \"papa\" (Dutch). Hint: 👨"
+ },
+ {
+  "file": "哥哥.webp",
+  "c": "哥哥",
+  "nl": "grote broer",
+  "prompt": "Picture meaning \"grote broer\" (Dutch). Hint: 👱‍♂️"
+ },
+ {
+  "file": "姐姐.webp",
+  "c": "姐姐",
+  "nl": "grote zus",
+  "prompt": "Picture meaning \"grote zus\" (Dutch). Hint: 👱‍♀️"
+ },
+ {
+  "file": "弟弟.webp",
+  "c": "弟弟",
+  "nl": "kleine broer",
+  "prompt": "Picture meaning \"kleine broer\" (Dutch). Hint: 👶"
+ },
+ {
+  "file": "妹妹.webp",
+  "c": "妹妹",
+  "nl": "kleine zus",
+  "prompt": "Picture meaning \"kleine zus\" (Dutch). Hint: 👧"
+ },
+ {
+  "file": "婆婆.webp",
+  "c": "婆婆",
+  "nl": "oma",
+  "prompt": "Picture meaning \"oma\" (Dutch). Hint: 👵"
+ },
+ {
+  "file": "公公.webp",
+  "c": "公公",
+  "nl": "opa",
+  "prompt": "Picture meaning \"opa\" (Dutch). Hint: 👴"
+ },
+ {
+  "file": "朋友.webp",
+  "c": "朋友",
+  "nl": "vriend",
+  "prompt": "Picture meaning \"vriend\" (Dutch). Hint: 🧑‍🤝‍🧑"
+ },
+ {
+  "file": "老師.webp",
+  "c": "老師",
+  "nl": "juf / meester",
+  "prompt": "Picture meaning \"juf / meester\" (Dutch). Hint: 👩‍🏫"
+ },
+ {
+  "file": "你好.webp",
+  "c": "你好",
+  "nl": "hallo",
+  "prompt": "Picture meaning \"hallo\" (Dutch). Hint: 👋"
+ },
+ {
+  "file": "早晨.webp",
+  "c": "早晨",
+  "nl": "goedemorgen",
+  "prompt": "Picture meaning \"goedemorgen\" (Dutch). Hint: 🌅"
+ },
+ {
+  "file": "多謝.webp",
+  "c": "多謝",
+  "nl": "dankjewel",
+  "prompt": "Picture meaning \"dankjewel\" (Dutch). Hint: 🙏"
+ },
+ {
+  "file": "再見.webp",
+  "c": "再見",
+  "nl": "dag!",
+  "prompt": "Picture meaning \"dag!\" (Dutch). Hint: 🙋"
+ },
+ {
+  "file": "對不起.webp",
+  "c": "對不起",
+  "nl": "sorry",
+  "prompt": "Picture meaning \"sorry\" (Dutch). Hint: 😔"
+ },
+ {
+  "file": "生日快樂.webp",
+  "c": "生日快樂",
+  "nl": "fijne verjaardag",
+  "prompt": "Picture meaning \"fijne verjaardag\" (Dutch). Hint: 🎂"
+ },
+ {
+  "file": "蘋果.webp",
+  "c": "蘋果",
+  "nl": "appel",
+  "prompt": "Picture meaning \"appel\" (Dutch). Hint: 🍎"
+ },
+ {
+  "file": "香蕉.webp",
+  "c": "香蕉",
+  "nl": "banaan",
+  "prompt": "Picture meaning \"banaan\" (Dutch). Hint: 🍌"
+ },
+ {
+  "file": "西瓜.webp",
+  "c": "西瓜",
+  "nl": "watermeloen",
+  "prompt": "Picture meaning \"watermeloen\" (Dutch). Hint: 🍉"
+ },
+ {
+  "file": "雞蛋.webp",
+  "c": "雞蛋",
+  "nl": "ei",
+  "prompt": "Picture meaning \"ei\" (Dutch). Hint: 🥚"
+ },
+ {
+  "file": "麵包.webp",
+  "c": "麵包",
+  "nl": "brood",
+  "prompt": "Picture meaning \"brood\" (Dutch). Hint: 🍞"
+ },
+ {
+  "file": "牛奶.webp",
+  "c": "牛奶",
+  "nl": "melk",
+  "prompt": "Picture meaning \"melk\" (Dutch). Hint: 🥛"
+ },
+ {
+  "file": "米飯.webp",
+  "c": "米飯",
+  "nl": "rijst",
+  "prompt": "Picture meaning \"rijst\" (Dutch). Hint: 🍚"
+ },
+ {
+  "file": "水果.webp",
+  "c": "水果",
+  "nl": "fruit",
+  "prompt": "Picture meaning \"fruit\" (Dutch). Hint: 🍇"
+ },
+ {
+  "file": "蛋糕.webp",
+  "c": "蛋糕",
+  "nl": "taart",
+  "prompt": "Picture meaning \"taart\" (Dutch). Hint: 🍰"
+ },
+ {
+  "file": "雪糕.webp",
+  "c": "雪糕",
+  "nl": "ijsje",
+  "prompt": "Picture meaning \"ijsje\" (Dutch). Hint: 🍦"
+ },
+ {
+  "file": "小狗.webp",
+  "c": "小狗",
+  "nl": "hondje",
+  "prompt": "Picture meaning \"hondje\" (Dutch). Hint: 🐶"
+ },
+ {
+  "file": "小貓.webp",
+  "c": "小貓",
+  "nl": "poesje",
+  "prompt": "Picture meaning \"poesje\" (Dutch). Hint: 🐱"
+ },
+ {
+  "file": "金魚.webp",
+  "c": "金魚",
+  "nl": "goudvis",
+  "prompt": "Picture meaning \"goudvis\" (Dutch). Hint: 🐠"
+ },
+ {
+  "file": "熊貓.webp",
+  "c": "熊貓",
+  "nl": "panda",
+  "prompt": "Picture meaning \"panda\" (Dutch). Hint: 🐼"
+ },
+ {
+  "file": "老虎.webp",
+  "c": "老虎",
+  "nl": "tijger",
+  "prompt": "Picture meaning \"tijger\" (Dutch). Hint: 🐯"
+ },
+ {
+  "file": "兔子.webp",
+  "c": "兔子",
+  "nl": "konijn",
+  "prompt": "Picture meaning \"konijn\" (Dutch). Hint: 🐰"
+ },
+ {
+  "file": "大象.webp",
+  "c": "大象",
+  "nl": "olifant",
+  "prompt": "Picture meaning \"olifant\" (Dutch). Hint: 🐘"
+ },
+ {
+  "file": "猴子.webp",
+  "c": "猴子",
+  "nl": "aap",
+  "prompt": "Picture meaning \"aap\" (Dutch). Hint: 🐵"
+ },
+ {
+  "file": "恐龍.webp",
+  "c": "恐龍",
+  "nl": "dinosaurus",
+  "prompt": "Picture meaning \"dinosaurus\" (Dutch). Hint: 🦕"
+ },
+ {
+  "file": "衣服.webp",
+  "c": "衣服",
+  "nl": "kleren",
+  "prompt": "Picture meaning \"kleren\" (Dutch). Hint: 👕"
+ },
+ {
+  "file": "書包.webp",
+  "c": "書包",
+  "nl": "schooltas",
+  "prompt": "Picture meaning \"schooltas\" (Dutch). Hint: 🎒"
+ },
+ {
+  "file": "電話.webp",
+  "c": "電話",
+  "nl": "telefoon",
+  "prompt": "Picture meaning \"telefoon\" (Dutch). Hint: 📱"
+ },
+ {
+  "file": "電視.webp",
+  "c": "電視",
+  "nl": "tv",
+  "prompt": "Picture meaning \"tv\" (Dutch). Hint: 📺"
+ },
+ {
+  "file": "汽車.webp",
+  "c": "汽車",
+  "nl": "auto",
+  "prompt": "Picture meaning \"auto\" (Dutch). Hint: 🚗"
+ },
+ {
+  "file": "飛機.webp",
+  "c": "飛機",
+  "nl": "vliegtuig",
+  "prompt": "Picture meaning \"vliegtuig\" (Dutch). Hint: ✈️"
+ },
+ {
+  "file": "火車.webp",
+  "c": "火車",
+  "nl": "trein",
+  "prompt": "Picture meaning \"trein\" (Dutch). Hint: 🚆"
+ },
+ {
+  "file": "單車.webp",
+  "c": "單車",
+  "nl": "fiets",
+  "prompt": "Picture meaning \"fiets\" (Dutch). Hint: 🚲"
+ },
+ {
+  "file": "學校.webp",
+  "c": "學校",
+  "nl": "school",
+  "prompt": "Picture meaning \"school\" (Dutch). Hint: 🏫"
+ },
+ {
+  "file": "太陽.webp",
+  "c": "太陽",
+  "nl": "zon",
+  "prompt": "Picture meaning \"zon\" (Dutch). Hint: ☀️"
+ },
+ {
+  "file": "月亮.webp",
+  "c": "月亮",
+  "nl": "maan",
+  "prompt": "Picture meaning \"maan\" (Dutch). Hint: 🌙"
+ },
+ {
+  "file": "星星.webp",
+  "c": "星星",
+  "nl": "sterren",
+  "prompt": "Picture meaning \"sterren\" (Dutch). Hint: ✨"
+ },
+ {
+  "file": "下雨.webp",
+  "c": "下雨",
+  "nl": "het regent",
+  "prompt": "Picture meaning \"het regent\" (Dutch). Hint: 🌧️"
+ },
+ {
+  "file": "花園.webp",
+  "c": "花園",
+  "nl": "tuin",
+  "prompt": "Picture meaning \"tuin\" (Dutch). Hint: 🌷"
+ },
+ {
+  "file": "大海.webp",
+  "c": "大海",
+  "nl": "zee",
+  "prompt": "Picture meaning \"zee\" (Dutch). Hint: 🌊"
+ },
+ {
+  "file": "我愛你.webp",
+  "c": "我愛你",
+  "nl": "ik hou van jou",
+  "prompt": "Picture meaning \"ik hou van jou\" (Dutch). Hint: ❤️"
+ },
+ {
+  "file": "你好嗎.webp",
+  "c": "你好嗎",
+  "nl": "hoe gaat het?",
+  "prompt": "Picture meaning \"hoe gaat het?\" (Dutch). Hint: 🙂"
+ },
+ {
+  "file": "我好開心.webp",
+  "c": "我好開心",
+  "nl": "ik ben blij",
+  "prompt": "Picture meaning \"ik ben blij\" (Dutch). Hint: 😊"
+ },
+ {
+  "file": "我好肚餓.webp",
+  "c": "我好肚餓",
+  "nl": "ik heb honger",
+  "prompt": "Picture meaning \"ik heb honger\" (Dutch). Hint: 🍽️"
+ },
+ {
+  "file": "早晨媽媽.webp",
+  "c": "早晨媽媽",
+  "nl": "goedemorgen mama",
+  "prompt": "Picture meaning \"goedemorgen mama\" (Dutch). Hint: 🌞"
+ }
+]

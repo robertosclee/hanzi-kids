@@ -35,6 +35,8 @@ const settings = {
 
 const reading = (item) => ({ yue: item.j, cmn: item.p, hak: item.h }[settings.lang] || "");
 const meaning = (item) => item.nl || item.en || "";
+// Plaatje (uit images/) als dat er is, anders de emoji
+const pic = (item, cls = "pic") => (IMAGES.has(item.c) ? `<img class="${cls}" src="images/${encodeURIComponent(item.c)}.webp" alt="">` : item.e || "");
 
 // ---------- Beloningen ----------
 function award(c, kind = "star") {
@@ -208,7 +210,7 @@ function showSubject(s) {
     b.style.setProperty("--tile-color", s.color);
     b.style.animationDelay = `${Math.min(i, 30) * 15}ms`;
     const badge = gold.has(item.c) ? "🌟" : stars.has(item.c) ? "⭐" : item.review ? "🔁" : "";
-    b.innerHTML = `<span class="tile-text">${item.c}</span>${item.e ? `<i class="tile-emoji">${item.e}</i>` : ""}${badge ? `<i class="tile-star">${badge}</i>` : ""}`;
+    b.innerHTML = `<span class="tile-text">${item.c}</span>${pic(item) ? `<i class="tile-emoji">${pic(item, "tile-pic")}</i>` : ""}${badge ? `<i class="tile-star">${badge}</i>` : ""}`;
     b.addEventListener("click", () => go(`#/${isWord(item) ? "w" : "c"}/${s.id}/${i}`));
     grid.appendChild(b);
   });
@@ -281,7 +283,7 @@ function showChar(s, index) {
   const item = s.items[currentIndex];
   if (isWord(item)) return location.replace(`#/w/${s.id}/${currentIndex}`);
   showScreen("char", s.title, s.color);
-  $("char-emoji").textContent = item.e || "";
+  $("char-emoji").innerHTML = pic(item);
   $("char-sound").textContent = reading(item);
   $("char-meaning").textContent = meaning(item);
   $("char-star").textContent = starBadge(item.c);
@@ -382,7 +384,7 @@ function showWord(s, index) {
   currentIndex = Math.max(0, Math.min(index, s.items.length - 1));
   const item = s.items[currentIndex];
   showScreen("word", s.title, s.color);
-  $("word-emoji").textContent = item.e || "";
+  $("word-emoji").innerHTML = pic(item);
   $("word-sound").textContent = reading(item);
   $("word-meaning").textContent = meaning(item);
   $("word-star").textContent = starBadge(item.c);

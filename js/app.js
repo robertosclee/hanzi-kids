@@ -120,7 +120,14 @@ function showScreen(name, title, color) {
   window.scrollTo(0, 0);
 }
 
+function showSidePic(item) {
+  const box = $("side-pic");
+  box.hidden = !IMAGES.has(item.c);
+  box.innerHTML = box.hidden ? "" : pic(item, "side-img");
+}
+
 function stopAll() {
+  $("side-pic").hidden = true;
   if (writer) writer.cancelQuiz();
   for (const w of wordWriters) w.cancelQuiz();
   Games.stop();
@@ -283,7 +290,8 @@ function showChar(s, index) {
   const item = s.items[currentIndex];
   if (isWord(item)) return location.replace(`#/w/${s.id}/${currentIndex}`);
   showScreen("char", s.title, s.color);
-  $("char-emoji").innerHTML = pic(item);
+  $("char-emoji").innerHTML = IMAGES.has(item.c) ? "" : item.e || "";
+  showSidePic(item);
   $("char-sound").textContent = reading(item);
   $("char-meaning").textContent = meaning(item);
   $("char-star").textContent = starBadge(item.c);
@@ -384,7 +392,8 @@ function showWord(s, index) {
   currentIndex = Math.max(0, Math.min(index, s.items.length - 1));
   const item = s.items[currentIndex];
   showScreen("word", s.title, s.color);
-  $("word-emoji").innerHTML = pic(item);
+  $("word-emoji").innerHTML = IMAGES.has(item.c) ? "" : item.e || "";
+  showSidePic(item);
   $("word-sound").textContent = reading(item);
   $("word-meaning").textContent = meaning(item);
   $("word-star").textContent = starBadge(item.c);

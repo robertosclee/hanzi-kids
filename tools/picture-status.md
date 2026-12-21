@@ -1,4 +1,4 @@
-# Pictures: 195 of 215 done
+# Pictures: 215 of 235 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,31 +7,31 @@
 
 Make one sheet with 20 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "koud" (the boy shivering in a scarf in the snow)
-2. "warm" (the boy sweating in the hot sun with a fan)
-3. "bed" (an empty bed with a pillow and blanket)
-4. "raam" (a window with curtains, garden outside)
-5. "tafel" (a wooden table)
-6. "boom" (a big tree with green leaves)
-7. "sneeuw" (snowflakes falling on a snowman)
-8. "ijs" (ice cubes)
-9. "boot" (a sailing boat on the water)
-10. "schoenen" (a pair of blue sneakers)
-11. "voet" (a bare foot with five toes)
-12. "gezicht" (the boy's smiling face close-up)
-13. "mond" (a smiling mouth close-up)
-14. "beker" (a cup)
-15. "snoep" (colourful sweets in a jar)
-16. "groente" (a basket of vegetables)
-17. "soep" (a bowl of steaming soup with a spoon)
-18. "wassen" (the boy washing his hands with soap)
-19. "tekenen" (the boy drawing a sun with crayons)
-20. "kip" (a chicken)
+1. "duwen" (the boy pushing a toy cart)
+2. "trekken" (the boy pulling a wagon on a rope)
+3. "lezen" (the boy reading a picture book on the sofa)
+4. "gooien" (the boy throwing a ball)
+5. "vangen" (the boy catching a butterfly with a net)
+6. "fietsen" (the boy riding a bike)
+7. "verstoppen" (the boy hiding behind a curtain, feet showing)
+8. "klappen" (the boy clapping his hands)
+9. "glijden" (the boy going down a slide)
+10. "bang" (the boy looking scared of a thunderstorm)
+11. "snel" (a fast cheetah running)
+12. "langzaam" (a slow snail)
+13. "rivier" (a river flowing through a valley)
+14. "bos" (a forest with many trees)
+15. "eiland" (a small island with one palm tree)
+16. "zand" (the boy building a sandcastle)
+17. "onweer" (dark clouds with lightning)
+18. "spiegel" (the boy looking in a mirror)
+19. "pen / potlood" (a pencil and a pen)
+20. "sleutel" (a golden key)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 冷 (koud) 熱 (warm) 床 (bed) 窗 (raam) 桌 (tafel) 樹 (boom) 雪 (sneeuw) 冰 (ijs) 船 (boot) 鞋 (schoenen) 腳 (voet) 臉 (gezicht) 嘴 (mond) 杯 (beker) 糖 (snoep) 菜 (groente) 湯 (soep) 洗 (wassen) 畫 (tekenen) 雞 (kip)
+Characters in this batch: 推 (duwen) 拉 (trekken) 讀 (lezen) 扔 (gooien) 抓 (vangen) 騎 (fietsen) 躲 (verstoppen) 拍 (klappen) 滑 (glijden) 怕 (bang) 快 (snel) 慢 (langzaam) 河 (rivier) 森 (bos) 島 (eiland) 沙 (zand) 雷 (onweer) 鏡 (spiegel) 筆 (pen / potlood) 鑰 (sleutel)
 
 ## Status
 
@@ -232,23 +232,43 @@ Characters in this batch: 冷 (koud) 熱 (warm) 床 (bed) 窗 (raam) 桌 (tafel)
 | ✅ | 歌 | lied |
 | ✅ | 包 | tas |
 | ✅ | 哭 | huilen |
-| ⬜ | 冷 | koud |
-| ⬜ | 熱 | warm |
-| ⬜ | 床 | bed |
-| ⬜ | 窗 | raam |
-| ⬜ | 桌 | tafel |
-| ⬜ | 樹 | boom |
-| ⬜ | 雪 | sneeuw |
-| ⬜ | 冰 | ijs |
-| ⬜ | 船 | boot |
-| ⬜ | 鞋 | schoenen |
-| ⬜ | 腳 | voet |
-| ⬜ | 臉 | gezicht |
-| ⬜ | 嘴 | mond |
-| ⬜ | 杯 | beker |
-| ⬜ | 糖 | snoep |
-| ⬜ | 菜 | groente |
-| ⬜ | 湯 | soep |
-| ⬜ | 洗 | wassen |
-| ⬜ | 畫 | tekenen |
-| ⬜ | 雞 | kip |
+| ✅ | 冷 | koud |
+| ✅ | 熱 | warm |
+| ✅ | 床 | bed |
+| ✅ | 窗 | raam |
+| ✅ | 桌 | tafel |
+| ✅ | 樹 | boom |
+| ✅ | 雪 | sneeuw |
+| ✅ | 冰 | ijs |
+| ✅ | 船 | boot |
+| ✅ | 鞋 | schoenen |
+| ✅ | 腳 | voet |
+| ✅ | 臉 | gezicht |
+| ✅ | 嘴 | mond |
+| ✅ | 杯 | beker |
+| ✅ | 糖 | snoep |
+| ✅ | 菜 | groente |
+| ✅ | 湯 | soep |
+| ✅ | 洗 | wassen |
+| ✅ | 畫 | tekenen |
+| ✅ | 雞 | kip |
+| ⬜ | 推 | duwen |
+| ⬜ | 拉 | trekken |
+| ⬜ | 讀 | lezen |
+| ⬜ | 扔 | gooien |
+| ⬜ | 抓 | vangen |
+| ⬜ | 騎 | fietsen |
+| ⬜ | 躲 | verstoppen |
+| ⬜ | 拍 | klappen |
+| ⬜ | 滑 | glijden |
+| ⬜ | 怕 | bang |
+| ⬜ | 快 | snel |
+| ⬜ | 慢 | langzaam |
+| ⬜ | 河 | rivier |
+| ⬜ | 森 | bos |
+| ⬜ | 島 | eiland |
+| ⬜ | 沙 | zand |
+| ⬜ | 雷 | onweer |
+| ⬜ | 鏡 | spiegel |
+| ⬜ | 筆 | pen / potlood |
+| ⬜ | 鑰 | sleutel |

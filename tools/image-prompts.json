@@ -1288,5 +1288,125 @@
   "c": "雞",
   "nl": "kip",
   "prompt": "Picture meaning \"kip\" (Dutch). Hint: a chicken"
+ },
+ {
+  "file": "推.webp",
+  "c": "推",
+  "nl": "duwen",
+  "prompt": "Picture meaning \"duwen\" (Dutch). Hint: the boy pushing a toy cart"
+ },
+ {
+  "file": "拉.webp",
+  "c": "拉",
+  "nl": "trekken",
+  "prompt": "Picture meaning \"trekken\" (Dutch). Hint: the boy pulling a wagon on a rope"
+ },
+ {
+  "file": "讀.webp",
+  "c": "讀",
+  "nl": "lezen",
+  "prompt": "Picture meaning \"lezen\" (Dutch). Hint: the boy reading a picture book on the sofa"
+ },
+ {
+  "file": "扔.webp",
+  "c": "扔",
+  "nl": "gooien",
+  "prompt": "Picture meaning \"gooien\" (Dutch). Hint: the boy throwing a ball"
+ },
+ {
+  "file": "抓.webp",
+  "c": "抓",
+  "nl": "vangen",
+  "prompt": "Picture meaning \"vangen\" (Dutch). Hint: the boy catching a butterfly with a net"
+ },
+ {
+  "file": "騎.webp",
+  "c": "騎",
+  "nl": "fietsen",
+  "prompt": "Picture meaning \"fietsen\" (Dutch). Hint: the boy riding a bike"
+ },
+ {
+  "file": "躲.webp",
+  "c": "躲",
+  "nl": "verstoppen",
+  "prompt": "Picture meaning \"verstoppen\" (Dutch). Hint: the boy hiding behind a curtain, feet showing"
+ },
+ {
+  "file": "拍.webp",
+  "c": "拍",
+  "nl": "klappen",
+  "prompt": "Picture meaning \"klappen\" (Dutch). Hint: the boy clapping his hands"
+ },
+ {
+  "file": "滑.webp",
+  "c": "滑",
+  "nl": "glijden",
+  "prompt": "Picture meaning \"glijden\" (Dutch). Hint: the boy going down a slide"
+ },
+ {
+  "file": "怕.webp",
+  "c": "怕",
+  "nl": "bang",
+  "prompt": "Picture meaning \"bang\" (Dutch). Hint: the boy looking scared of a thunderstorm"
+ },
+ {
+  "file": "快.webp",
+  "c": "快",
+  "nl": "snel",
+  "prompt": "Picture meaning \"snel\" (Dutch). Hint: a fast cheetah running"
+ },
+ {
+  "file": "慢.webp",
+  "c": "慢",
+  "nl": "langzaam",
+  "prompt": "Picture meaning \"langzaam\" (Dutch). Hint: a slow snail"
+ },
+ {
+  "file": "河.webp",
+  "c": "河",
+  "nl": "rivier",
+  "prompt": "Picture meaning \"rivier\" (Dutch). Hint: a river flowing through a valley"
+ },
+ {
+  "file": "森.webp",
+  "c": "森",
+  "nl": "bos",
+  "prompt": "Picture meaning \"bos\" (Dutch). Hint: a forest with many trees"
+ },
+ {
+  "file": "島.webp",
+  "c": "島",
+  "nl": "eiland",
+  "prompt": "Picture meaning \"eiland\" (Dutch). Hint: a small island with one palm tree"
+ },
+ {
+  "file": "沙.webp",
+  "c": "沙",
+  "nl": "zand",
+  "prompt": "Picture meaning \"zand\" (Dutch). Hint: the boy building a sandcastle"
+ },
+ {
+  "file": "雷.webp",
+  "c": "雷",
+  "nl": "onweer",
+  "prompt": "Picture meaning \"onweer\" (Dutch). Hint: dark clouds with lightning"
+ },
+ {
+  "file": "鏡.webp",
+  "c": "鏡",
+  "nl": "spiegel",
+  "prompt": "Picture meaning \"spiegel\" (Dutch). Hint: the boy looking in a mirror"
+ },
+ {
+  "file": "筆.webp",
+  "c": "筆",
+  "nl": "pen / potlood",
+  "prompt": "Picture meaning \"pen / potlood\" (Dutch). Hint: a pencil and a pen"
+ },
+ {
+  "file": "鑰.webp",
+  "c": "鑰",
+  "nl": "sleutel",
+  "prompt": "Picture meaning \"sleutel\" (Dutch). Hint: a golden key"
  }
 ]

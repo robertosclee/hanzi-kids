@@ -3,67 +3,67 @@
   "file": "一.webp",
   "c": "一",
   "nl": "één",
-  "prompt": "Picture meaning \"één\" (Dutch), English: one. Hint: 1️⃣"
+  "prompt": "Picture meaning \"één\" (Dutch), English: one. Hint: 1 yellow duck (show exactly this many, no digits)"
  },
  {
   "file": "二.webp",
   "c": "二",
   "nl": "twee",
-  "prompt": "Picture meaning \"twee\" (Dutch), English: two. Hint: 2️⃣"
+  "prompt": "Picture meaning \"twee\" (Dutch), English: two. Hint: 2 red apples (show exactly this many, no digits)"
  },
  {
   "file": "三.webp",
   "c": "三",
   "nl": "drie",
-  "prompt": "Picture meaning \"drie\" (Dutch), English: three. Hint: 3️⃣"
+  "prompt": "Picture meaning \"drie\" (Dutch), English: three. Hint: 3 kittens (show exactly this many, no digits)"
  },
  {
   "file": "四.webp",
   "c": "四",
   "nl": "vier",
-  "prompt": "Picture meaning \"vier\" (Dutch), English: four. Hint: 4️⃣"
+  "prompt": "Picture meaning \"vier\" (Dutch), English: four. Hint: 4 balloons (show exactly this many, no digits)"
  },
  {
   "file": "五.webp",
   "c": "五",
   "nl": "vijf",
-  "prompt": "Picture meaning \"vijf\" (Dutch), English: five. Hint: 5️⃣"
+  "prompt": "Picture meaning \"vijf\" (Dutch), English: five. Hint: 5 fish (show exactly this many, no digits)"
  },
  {
   "file": "六.webp",
   "c": "六",
   "nl": "zes",
-  "prompt": "Picture meaning \"zes\" (Dutch), English: number six. Hint: 6️⃣"
+  "prompt": "Picture meaning \"zes\" (Dutch), English: number six. Hint: 6 strawberries (show exactly this many, no digits)"
  },
  {
   "file": "七.webp",
   "c": "七",
   "nl": "zeven",
-  "prompt": "Picture meaning \"zeven\" (Dutch), English: seven. Hint: 7️⃣"
+  "prompt": "Picture meaning \"zeven\" (Dutch), English: seven. Hint: 7 stars (show exactly this many, no digits)"
  },
  {
   "file": "八.webp",
   "c": "八",
   "nl": "acht",
-  "prompt": "Picture meaning \"acht\" (Dutch), English: eight. Hint: 8️⃣"
+  "prompt": "Picture meaning \"acht\" (Dutch), English: eight. Hint: 8 butterflies (show exactly this many, no digits)"
  },
  {
   "file": "九.webp",
   "c": "九",
   "nl": "negen",
-  "prompt": "Picture meaning \"negen\" (Dutch), English: nine. Hint: 9️⃣"
+  "prompt": "Picture meaning \"negen\" (Dutch), English: nine. Hint: 9 flowers (show exactly this many, no digits)"
  },
  {
   "file": "十.webp",
   "c": "十",
   "nl": "tien",
-  "prompt": "Picture meaning \"tien\" (Dutch), English: ten. Hint: 🔟"
+  "prompt": "Picture meaning \"tien\" (Dutch), English: ten. Hint: 10 fingers on two hands (show exactly this many, no digits)"
  },
  {
   "file": "百.webp",
   "c": "百",
   "nl": "honderd",
-  "prompt": "Picture meaning \"honderd\" (Dutch), English: one hundred. Hint: 💯"
+  "prompt": "Picture meaning \"honderd\" (Dutch), English: one hundred. Hint: a huge pile of 100 colourful marbles (show exactly this many, no digits)"
  },
  {
   "file": "人.webp",

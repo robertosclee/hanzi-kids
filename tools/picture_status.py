@@ -19,7 +19,7 @@ if batch:
     cards = "\n".join(f"{i + 1}. \"{r['nl']}\" ({hint(r)})" for i, r in enumerate(batch))
     md += ["## Next batch: paste this into ChatGPT\n", "```",
            f"{style}\n\nMake one sheet with {len(batch)} separate cards in 2 rows of {(len(batch) + 1) // 2}. "
-           "Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card.\n",
+           "Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.\n",
            cards, "```\n",
            "Characters in this batch: " + " ".join(f"{r['c']} ({r['nl']})" for r in batch) + "\n"]
 md.append("## Status\n\n| | Char | Dutch |\n|---|---|---|")

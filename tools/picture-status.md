@@ -5,18 +5,18 @@
 ```
 Cute flashcard illustration for a 5-year-old. Soft pastel colours, clean dark outlines, gentle shading, friendly cartoon style. When a person is needed, use the same cheerful little boy with short brown hair. Simple light background, centred subject, square image. Absolutely no text, letters or numbers in the image.
 
-Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card.
+Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "één" (1️⃣)
-2. "twee" (2️⃣)
-3. "drie" (3️⃣)
-4. "vier" (4️⃣)
-5. "vijf" (5️⃣)
-6. "zes" (6️⃣)
-7. "zeven" (7️⃣)
-8. "acht" (8️⃣)
-9. "negen" (9️⃣)
-10. "tien" (🔟)
+1. "één" (1 yellow duck (show exactly this many, no digits))
+2. "twee" (2 red apples (show exactly this many, no digits))
+3. "drie" (3 kittens (show exactly this many, no digits))
+4. "vier" (4 balloons (show exactly this many, no digits))
+5. "vijf" (5 fish (show exactly this many, no digits))
+6. "zes" (6 strawberries (show exactly this many, no digits))
+7. "zeven" (7 stars (show exactly this many, no digits))
+8. "acht" (8 butterflies (show exactly this many, no digits))
+9. "negen" (9 flowers (show exactly this many, no digits))
+10. "tien" (10 fingers on two hands (show exactly this many, no digits))
 ```
 
 Characters in this batch: 一 (één) 二 (twee) 三 (drie) 四 (vier) 五 (vijf) 六 (zes) 七 (zeven) 八 (acht) 九 (negen) 十 (tien)

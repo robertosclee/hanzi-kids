@@ -1,4 +1,4 @@
-# Pictures: 80 of 155 done
+# Pictures: 94 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "weinig" (only two candies on a table, almost empty plate)
-2. "lang" (a very long green snake stretched across the card)
-3. "deur" (a colourful front door, slightly open)
-4. "auto" (a small red toy-like car)
-5. "boek" (an open picture book)
-6. "rijst" (a small bowl of uncooked white rice grains with a few grains spilled)
-7. "maaltijd" (the boy eating a bowl of rice with chopsticks)
-8. "mes" (a kitchen knife lying on a cutting board next to a carrot)
-9. "kleren" (a T-shirt and trousers on a clothes hanger)
-10. "thuis" (the boy waving in front of a cosy house)
+1. "drinken" (🥤)
+2. "komen" (👋)
+3. "gaan" (🏃)
+4. "kijken" (👀)
+5. "goed" (👍)
+6. "niet" (🚫)
+7. "zijn / ja" (✅)
+8. "hebben" (🎁)
+9. "liefde" (💕)
+10. "lachen" (😄)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 少 (weinig) 長 (lang) 門 (deur) 車 (auto) 書 (boek) 米 (rijst) 飯 (maaltijd) 刀 (mes) 衣 (kleren) 家 (thuis)
+Characters in this batch: 飲 (drinken) 來 (komen) 去 (gaan) 看 (kijken) 好 (goed) 不 (niet) 是 (zijn / ja) 有 (hebben) 愛 (liefde) 笑 (lachen)
 
 ## Status
 
@@ -104,16 +104,16 @@ Characters in this batch: 少 (weinig) 長 (lang) 門 (deur) 車 (auto) 書 (boe
 | ✅ | 左 | links |
 | ✅ | 右 | rechts |
 | ✅ | 多 | veel |
-| ⬜ | 少 | weinig |
-| ⬜ | 長 | lang |
-| ⬜ | 門 | deur |
-| ⬜ | 車 | auto |
-| ⬜ | 書 | boek |
-| ⬜ | 米 | rijst |
-| ⬜ | 飯 | maaltijd |
-| ⬜ | 刀 | mes |
-| ⬜ | 衣 | kleren |
-| ⬜ | 家 | thuis |
+| ✅ | 少 | weinig |
+| ✅ | 長 | lang |
+| ✅ | 門 | deur |
+| ✅ | 車 | auto |
+| ✅ | 書 | boek |
+| ✅ | 米 | rijst |
+| ✅ | 飯 | maaltijd |
+| ✅ | 刀 | mes |
+| ✅ | 衣 | kleren |
+| ✅ | 家 | thuis |
 | ✅ | 食 | eten |
 | ⬜ | 飲 | drinken |
 | ✅ | 走 | lopen |
@@ -149,7 +149,7 @@ Characters in this batch: 少 (weinig) 長 (lang) 門 (deur) 車 (auto) 書 (boe
 | ⬜ | 雞蛋 | ei |
 | ⬜ | 麵包 | brood |
 | ⬜ | 牛奶 | melk |
-| ⬜ | 米飯 | rijst |
+| ✅ | 米飯 | rijst |
 | ✅ | 水果 | fruit |
 | ⬜ | 蛋糕 | taart |
 | ⬜ | 雪糕 | ijsje |
@@ -159,14 +159,14 @@ Characters in this batch: 少 (weinig) 長 (lang) 門 (deur) 車 (auto) 書 (boe
 | ⬜ | 熊貓 | panda |
 | ⬜ | 老虎 | tijger |
 | ⬜ | 兔子 | konijn |
-| ⬜ | 大象 | olifant |
+| ✅ | 大象 | olifant |
 | ⬜ | 猴子 | aap |
 | ⬜ | 恐龍 | dinosaurus |
-| ⬜ | 衣服 | kleren |
+| ✅ | 衣服 | kleren |
 | ⬜ | 書包 | schooltas |
 | ⬜ | 電話 | telefoon |
 | ⬜ | 電視 | tv |
-| ⬜ | 汽車 | auto |
+| ✅ | 汽車 | auto |
 | ⬜ | 飛機 | vliegtuig |
 | ⬜ | 火車 | trein |
 | ⬜ | 單車 | fiets |

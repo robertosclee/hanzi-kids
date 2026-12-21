@@ -26,9 +26,14 @@
       <span id="char-sound" class="char-sound"></span>
       <span id="char-meaning" class="char-meaning"></span>
     </div>
-    <div id="char-big" class="char-big"></div>
+    <div class="writer-wrap">
+      <div id="writer" class="writer"></div>
+      <div id="celebrate" class="celebrate" hidden></div>
+    </div>
     <div class="actions">
       <button id="btn-speak" class="big-btn" aria-label="Uitspreken">🔊</button>
+      <button id="btn-animate" class="big-btn green" aria-label="Laat zien hoe je schrijft">▶️</button>
+      <button id="btn-trace" class="big-btn orange" aria-label="Zelf schrijven">✏️</button>
     </div>
   </main>
 
@@ -43,6 +48,7 @@
     </form>
   </dialog>
 
+  <script src="js/vendor/hanzi-writer.min.js"></script>
   <script src="js/chars.js"></script>
   <script src="js/app.js"></script>
 </body>

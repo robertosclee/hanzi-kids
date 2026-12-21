@@ -11,7 +11,7 @@ Lokaal testen: `npx serve .` of `python -m http.server`.
 
 - [x] Stap 1: basispagina (raster met karakters, groot karakter, uitspreekknop, instelling Kantonees/Mandarijn)
 - [x] Stap 2: 100 meest gebruikte karakters met Jyutping en Pinyin
-- [ ] Stap 3: streekvolgorde-animatie en natekenen (Hanzi Writer)
+- [x] Stap 3: streekvolgorde-animatie en natekenen (Hanzi Writer)
 - [ ] Stap 4: offline installeerbaar op Android-tablet
 
 ## Bronnen en licenties

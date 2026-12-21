@@ -1,4 +1,4 @@
-# Pictures: 94 of 155 done
+# Pictures: 124 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -127,38 +127,38 @@ Characters in this batch: 飲 (drinken) 來 (komen) 去 (gaan) 看 (kijken) 好 
 | ⬜ | 愛 | liefde |
 | ⬜ | 笑 | lachen |
 | ⬜ | 學 | leren |
-| ⬜ | 媽媽 | mama |
-| ⬜ | 爸爸 | papa |
-| ⬜ | 哥哥 | grote broer |
-| ⬜ | 姐姐 | grote zus |
-| ⬜ | 弟弟 | kleine broer |
-| ⬜ | 妹妹 | kleine zus |
-| ⬜ | 婆婆 | oma |
-| ⬜ | 公公 | opa |
-| ⬜ | 朋友 | vriend |
-| ⬜ | 老師 | juf / meester |
-| ⬜ | 你好 | hallo |
-| ⬜ | 早晨 | goedemorgen |
-| ⬜ | 多謝 | dankjewel |
-| ⬜ | 再見 | dag! |
-| ⬜ | 對不起 | sorry |
-| ⬜ | 生日快樂 | fijne verjaardag |
-| ⬜ | 蘋果 | appel |
-| ⬜ | 香蕉 | banaan |
-| ⬜ | 西瓜 | watermeloen |
-| ⬜ | 雞蛋 | ei |
-| ⬜ | 麵包 | brood |
-| ⬜ | 牛奶 | melk |
+| ✅ | 媽媽 | mama |
+| ✅ | 爸爸 | papa |
+| ✅ | 哥哥 | grote broer |
+| ✅ | 姐姐 | grote zus |
+| ✅ | 弟弟 | kleine broer |
+| ✅ | 妹妹 | kleine zus |
+| ✅ | 婆婆 | oma |
+| ✅ | 公公 | opa |
+| ✅ | 朋友 | vriend |
+| ✅ | 老師 | juf / meester |
+| ✅ | 你好 | hallo |
+| ✅ | 早晨 | goedemorgen |
+| ✅ | 多謝 | dankjewel |
+| ✅ | 再見 | dag! |
+| ✅ | 對不起 | sorry |
+| ✅ | 生日快樂 | fijne verjaardag |
+| ✅ | 蘋果 | appel |
+| ✅ | 香蕉 | banaan |
+| ✅ | 西瓜 | watermeloen |
+| ✅ | 雞蛋 | ei |
+| ✅ | 麵包 | brood |
+| ✅ | 牛奶 | melk |
 | ✅ | 米飯 | rijst |
 | ✅ | 水果 | fruit |
-| ⬜ | 蛋糕 | taart |
-| ⬜ | 雪糕 | ijsje |
-| ⬜ | 小狗 | hondje |
-| ⬜ | 小貓 | poesje |
-| ⬜ | 金魚 | goudvis |
-| ⬜ | 熊貓 | panda |
-| ⬜ | 老虎 | tijger |
-| ⬜ | 兔子 | konijn |
+| ✅ | 蛋糕 | taart |
+| ✅ | 雪糕 | ijsje |
+| ✅ | 小狗 | hondje |
+| ✅ | 小貓 | poesje |
+| ✅ | 金魚 | goudvis |
+| ✅ | 熊貓 | panda |
+| ✅ | 老虎 | tijger |
+| ✅ | 兔子 | konijn |
 | ✅ | 大象 | olifant |
 | ⬜ | 猴子 | aap |
 | ⬜ | 恐龍 | dinosaurus |

@@ -285,61 +285,61 @@
   "file": "雨.webp",
   "c": "雨",
   "nl": "regen",
-  "prompt": "Picture meaning \"regen\" (Dutch), English: rain. Hint: 🌧️"
+  "prompt": "Picture meaning \"regen\" (Dutch), English: rain. Hint: the boy with a yellow umbrella in the rain"
  },
  {
   "file": "雲.webp",
   "c": "雲",
   "nl": "wolk",
-  "prompt": "Picture meaning \"wolk\" (Dutch), English: clouds. Hint: ☁️"
+  "prompt": "Picture meaning \"wolk\" (Dutch), English: clouds. Hint: fluffy white clouds in a blue sky"
  },
  {
   "file": "風.webp",
   "c": "風",
   "nl": "wind",
-  "prompt": "Picture meaning \"wind\" (Dutch), English: wind. Hint: 🌬️"
+  "prompt": "Picture meaning \"wind\" (Dutch), English: wind. Hint: the boy holding a kite blowing in the wind, leaves flying"
  },
  {
   "file": "花.webp",
   "c": "花",
   "nl": "bloem",
-  "prompt": "Picture meaning \"bloem\" (Dutch), English: flower. Hint: 🌸"
+  "prompt": "Picture meaning \"bloem\" (Dutch), English: flower. Hint: a bunch of colourful flowers"
  },
  {
   "file": "草.webp",
   "c": "草",
   "nl": "gras",
-  "prompt": "Picture meaning \"gras\" (Dutch), English: grass. Hint: 🌱"
+  "prompt": "Picture meaning \"gras\" (Dutch), English: grass. Hint: fresh green grass with a little ladybug"
  },
  {
   "file": "星.webp",
   "c": "星",
   "nl": "ster",
-  "prompt": "Picture meaning \"ster\" (Dutch), English: a star. Hint: ⭐"
+  "prompt": "Picture meaning \"ster\" (Dutch), English: a star. Hint: bright yellow stars twinkling in the night sky"
  },
  {
   "file": "馬.webp",
   "c": "馬",
   "nl": "paard",
-  "prompt": "Picture meaning \"paard\" (Dutch), English: horse. Hint: 🐴"
+  "prompt": "Picture meaning \"paard\" (Dutch), English: horse. Hint: a friendly brown horse"
  },
  {
   "file": "牛.webp",
   "c": "牛",
   "nl": "koe",
-  "prompt": "Picture meaning \"koe\" (Dutch), English: cow. Hint: 🐮"
+  "prompt": "Picture meaning \"koe\" (Dutch), English: cow. Hint: a friendly black-and-white cow"
  },
  {
   "file": "羊.webp",
   "c": "羊",
   "nl": "schaap",
-  "prompt": "Picture meaning \"schaap\" (Dutch), English: sheep. Hint: 🐑"
+  "prompt": "Picture meaning \"schaap\" (Dutch), English: sheep. Hint: a fluffy white sheep"
  },
  {
   "file": "魚.webp",
   "c": "魚",
   "nl": "vis",
-  "prompt": "Picture meaning \"vis\" (Dutch), English: fish. Hint: 🐟"
+  "prompt": "Picture meaning \"vis\" (Dutch), English: fish. Hint: an orange fish swimming"
  },
  {
   "file": "鳥.webp",

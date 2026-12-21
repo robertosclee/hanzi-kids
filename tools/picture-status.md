@@ -1,4 +1,4 @@
-# Pictures: 40 of 155 done
+# Pictures: 50 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "zon" (a big smiling sun in a blue sky)
-2. "maan" (a crescent moon with a few stars at night)
-3. "berg" (green mountains with a snowy top)
-4. "water" (a glass of clear water with a splash)
-5. "vuur" (a cosy campfire with orange flames)
-6. "boom" (a big green tree)
-7. "aarde" (the boy digging in brown earth with a little shovel)
-8. "steen" (a few round grey stones on the ground)
-9. "veld" (a green rice field with neat square plots)
-10. "lucht" (the boy looking up at a wide blue sky with clouds)
+1. "regen" (the boy with a yellow umbrella in the rain)
+2. "wolk" (fluffy white clouds in a blue sky)
+3. "wind" (the boy holding a kite blowing in the wind, leaves flying)
+4. "bloem" (a bunch of colourful flowers)
+5. "gras" (fresh green grass with a little ladybug)
+6. "ster" (bright yellow stars twinkling in the night sky)
+7. "paard" (a friendly brown horse)
+8. "koe" (a friendly black-and-white cow)
+9. "schaap" (a fluffy white sheep)
+10. "vis" (an orange fish swimming)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 日 (zon) 月 (maan) 山 (berg) 水 (water) 火 (vuur) 木 (boom) 土 (aarde) 石 (steen) 田 (veld) 天 (lucht)
+Characters in this batch: 雨 (regen) 雲 (wolk) 風 (wind) 花 (bloem) 草 (gras) 星 (ster) 馬 (paard) 牛 (koe) 羊 (schaap) 魚 (vis)
 
 ## Status
 
@@ -64,16 +64,16 @@ Characters in this batch: 日 (zon) 月 (maan) 山 (berg) 水 (water) 火 (vuur)
 | ✅ | 牙 | tand |
 | ✅ | 毛 | haar |
 | ✅ | 力 | kracht |
-| ⬜ | 日 | zon |
-| ⬜ | 月 | maan |
-| ⬜ | 山 | berg |
-| ⬜ | 水 | water |
-| ⬜ | 火 | vuur |
-| ⬜ | 木 | boom |
-| ⬜ | 土 | aarde |
-| ⬜ | 石 | steen |
-| ⬜ | 田 | veld |
-| ⬜ | 天 | lucht |
+| ✅ | 日 | zon |
+| ✅ | 月 | maan |
+| ✅ | 山 | berg |
+| ✅ | 水 | water |
+| ✅ | 火 | vuur |
+| ✅ | 木 | boom |
+| ✅ | 土 | aarde |
+| ✅ | 石 | steen |
+| ✅ | 田 | veld |
+| ✅ | 天 | lucht |
 | ⬜ | 雨 | regen |
 | ⬜ | 雲 | wolk |
 | ⬜ | 風 | wind |

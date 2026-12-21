@@ -18,10 +18,11 @@ md = [f"# Pictures: {len(rows) - len(todo)} of {len(rows)} done\n"]
 if batch:
     cards = "\n".join(f"{i + 1}. \"{r['nl']}\" ({hint(r)})" for i, r in enumerate(batch))
     md += ["## Next batch: paste this into ChatGPT\n", "```",
-           f"{style}\n\nMake one sheet with {len(batch)} separate cards in 2 rows of {(len(batch) + 1) // 2}. "
+           "(Keep the character prompt and reference image in your ChatGPT chat.)\n\n"
+           f"Make one sheet with {len(batch)} separate cards in 2 rows of {(len(batch) + 1) // 2}. "
            "Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.\n",
            cards, "```\n",
-           "Characters in this batch: " + " ".join(f"{r['c']} ({r['nl']})" for r in batch) + "\n"]
+           "If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.\n\nCharacters in this batch: " + " ".join(f"{r['c']} ({r['nl']})" for r in batch) + "\n"]
 md.append("## Status\n\n| | Char | Dutch |\n|---|---|---|")
 md += [f"| {'✅' if r['c'] in done else '⬜'} | {r['c']} | {r['nl']} |" for r in rows]
 (ROOT / "tools/picture-status.md").write_text("\n".join(md) + "\n", encoding="utf-8")

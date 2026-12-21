@@ -1,40 +1,42 @@
-# Pictures: 3 of 155 done
+# Pictures: 11 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
 ```
-Cute flashcard illustration for a 5-year-old. Soft pastel colours, clean dark outlines, gentle shading, friendly cartoon style. When a person is needed, use the same cheerful little boy with short brown hair. Simple light background, centred subject, square image. Absolutely no text, letters or numbers in the image.
+(Keep the character prompt and reference image in your ChatGPT chat.)
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "één" (1 yellow duck (show exactly this many, no digits))
-2. "twee" (2 red apples (show exactly this many, no digits))
-3. "drie" (3 kittens (show exactly this many, no digits))
-4. "vier" (4 balloons (show exactly this many, no digits))
-5. "vijf" (5 fish (show exactly this many, no digits))
-6. "zes" (6 strawberries (show exactly this many, no digits))
-7. "zeven" (7 stars (show exactly this many, no digits))
-8. "acht" (8 butterflies (show exactly this many, no digits))
-9. "negen" (9 flowers (show exactly this many, no digits))
-10. "tien" (10 fingers on two hands (show exactly this many, no digits))
+1. "vijf" (5 fish (show exactly this many, no digits))
+2. "acht" (8 butterflies (show exactly this many, no digits))
+3. "honderd" (a huge pile of 100 colourful marbles (show exactly this many, no digits))
+4. "mens" (🧍)
+5. "ik" (🙋)
+6. "jij" (👉)
+7. "hij" (👦)
+8. "mama" (👩)
+9. "papa" (👨)
+10. "grote broer" (👱‍♂️)
 ```
 
-Characters in this batch: 一 (één) 二 (twee) 三 (drie) 四 (vier) 五 (vijf) 六 (zes) 七 (zeven) 八 (acht) 九 (negen) 十 (tien)
+If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
+
+Characters in this batch: 五 (vijf) 八 (acht) 百 (honderd) 人 (mens) 我 (ik) 你 (jij) 他 (hij) 媽 (mama) 爸 (papa) 哥 (grote broer)
 
 ## Status
 
 | | Char | Dutch |
 |---|---|---|
-| ⬜ | 一 | één |
-| ⬜ | 二 | twee |
-| ⬜ | 三 | drie |
-| ⬜ | 四 | vier |
+| ✅ | 一 | één |
+| ✅ | 二 | twee |
+| ✅ | 三 | drie |
+| ✅ | 四 | vier |
 | ⬜ | 五 | vijf |
-| ⬜ | 六 | zes |
-| ⬜ | 七 | zeven |
+| ✅ | 六 | zes |
+| ✅ | 七 | zeven |
 | ⬜ | 八 | acht |
-| ⬜ | 九 | negen |
-| ⬜ | 十 | tien |
+| ✅ | 九 | negen |
+| ✅ | 十 | tien |
 | ⬜ | 百 | honderd |
 | ⬜ | 人 | mens |
 | ⬜ | 我 | ik |

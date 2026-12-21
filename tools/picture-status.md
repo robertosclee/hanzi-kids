@@ -1,4 +1,4 @@
-# Pictures: 215 of 235 done
+# Pictures: 235 of 255 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,31 +7,31 @@
 
 Make one sheet with 20 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "duwen" (the boy pushing a toy cart)
-2. "trekken" (the boy pulling a wagon on a rope)
-3. "lezen" (the boy reading a picture book on the sofa)
-4. "gooien" (the boy throwing a ball)
-5. "vangen" (the boy catching a butterfly with a net)
-6. "fietsen" (the boy riding a bike)
-7. "verstoppen" (the boy hiding behind a curtain, feet showing)
-8. "klappen" (the boy clapping his hands)
-9. "glijden" (the boy going down a slide)
-10. "bang" (the boy looking scared of a thunderstorm)
-11. "snel" (a fast cheetah running)
-12. "langzaam" (a slow snail)
-13. "rivier" (a river flowing through a valley)
-14. "bos" (a forest with many trees)
-15. "eiland" (a small island with one palm tree)
-16. "zand" (the boy building a sandcastle)
-17. "onweer" (dark clouds with lightning)
-18. "spiegel" (the boy looking in a mirror)
-19. "pen / potlood" (a pencil and a pen)
-20. "sleutel" (a golden key)
+1. "been" (the boy standing on one leg, balancing)
+2. "bot" (a dog with a big bone)
+3. "broek" (a pair of blue jeans)
+4. "papier" (a stack of white paper sheets)
+5. "doos" (a cardboard box)
+6. "slot" (a padlock)
+7. "lepel" (a spoon)
+8. "bord" (an empty plate)
+9. "koekje" (a few round cookies)
+10. "vlees" (a piece of meat on a plate)
+11. "dromen" (the boy asleep with a dream cloud showing a rocket)
+12. "wakker worden" (the boy waking up and rubbing his eyes, alarm clock)
+13. "pijn" (the boy holding his knee with a plaster on it)
+14. "winkel" (a small shop front with an awning)
+15. "straat" (a street with houses and a pavement)
+16. "flatgebouw" (a tall apartment building)
+17. "lantaarn" (a red Chinese paper lantern)
+18. "hoorn" (a goat with curved horns)
+19. "verhuizen" (the boy carrying a big box)
+20. "zomer" (a sunny summer day with the boy in shorts and an ice cream)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 推 (duwen) 拉 (trekken) 讀 (lezen) 扔 (gooien) 抓 (vangen) 騎 (fietsen) 躲 (verstoppen) 拍 (klappen) 滑 (glijden) 怕 (bang) 快 (snel) 慢 (langzaam) 河 (rivier) 森 (bos) 島 (eiland) 沙 (zand) 雷 (onweer) 鏡 (spiegel) 筆 (pen / potlood) 鑰 (sleutel)
+Characters in this batch: 腿 (been) 骨 (bot) 褲 (broek) 紙 (papier) 箱 (doos) 鎖 (slot) 匙 (lepel) 盤 (bord) 餅 (koekje) 肉 (vlees) 夢 (dromen) 醒 (wakker worden) 痛 (pijn) 店 (winkel) 街 (straat) 樓 (flatgebouw) 燈 (lantaarn) 角 (hoorn) 搬 (verhuizen) 夏 (zomer)
 
 ## Status
 
@@ -252,23 +252,43 @@ Characters in this batch: 推 (duwen) 拉 (trekken) 讀 (lezen) 扔 (gooien) 抓
 | ✅ | 洗 | wassen |
 | ✅ | 畫 | tekenen |
 | ✅ | 雞 | kip |
-| ⬜ | 推 | duwen |
-| ⬜ | 拉 | trekken |
-| ⬜ | 讀 | lezen |
-| ⬜ | 扔 | gooien |
-| ⬜ | 抓 | vangen |
-| ⬜ | 騎 | fietsen |
-| ⬜ | 躲 | verstoppen |
-| ⬜ | 拍 | klappen |
-| ⬜ | 滑 | glijden |
-| ⬜ | 怕 | bang |
-| ⬜ | 快 | snel |
-| ⬜ | 慢 | langzaam |
-| ⬜ | 河 | rivier |
-| ⬜ | 森 | bos |
-| ⬜ | 島 | eiland |
-| ⬜ | 沙 | zand |
-| ⬜ | 雷 | onweer |
-| ⬜ | 鏡 | spiegel |
-| ⬜ | 筆 | pen / potlood |
-| ⬜ | 鑰 | sleutel |
+| ✅ | 推 | duwen |
+| ✅ | 拉 | trekken |
+| ✅ | 讀 | lezen |
+| ✅ | 扔 | gooien |
+| ✅ | 抓 | vangen |
+| ✅ | 騎 | fietsen |
+| ✅ | 躲 | verstoppen |
+| ✅ | 拍 | klappen |
+| ✅ | 滑 | glijden |
+| ✅ | 怕 | bang |
+| ✅ | 快 | snel |
+| ✅ | 慢 | langzaam |
+| ✅ | 河 | rivier |
+| ✅ | 森 | bos |
+| ✅ | 島 | eiland |
+| ✅ | 沙 | zand |
+| ✅ | 雷 | onweer |
+| ✅ | 鏡 | spiegel |
+| ✅ | 筆 | pen / potlood |
+| ✅ | 鑰 | sleutel |
+| ⬜ | 腿 | been |
+| ⬜ | 骨 | bot |
+| ⬜ | 褲 | broek |
+| ⬜ | 紙 | papier |
+| ⬜ | 箱 | doos |
+| ⬜ | 鎖 | slot |
+| ⬜ | 匙 | lepel |
+| ⬜ | 盤 | bord |
+| ⬜ | 餅 | koekje |
+| ⬜ | 肉 | vlees |
+| ⬜ | 夢 | dromen |
+| ⬜ | 醒 | wakker worden |
+| ⬜ | 痛 | pijn |
+| ⬜ | 店 | winkel |
+| ⬜ | 街 | straat |
+| ⬜ | 樓 | flatgebouw |
+| ⬜ | 燈 | lantaarn |
+| ⬜ | 角 | hoorn |
+| ⬜ | 搬 | verhuizen |
+| ⬜ | 夏 | zomer |

@@ -1408,5 +1408,125 @@
   "c": "鑰",
   "nl": "sleutel",
   "prompt": "Picture meaning \"sleutel\" (Dutch). Hint: a golden key"
+ },
+ {
+  "file": "腿.webp",
+  "c": "腿",
+  "nl": "been",
+  "prompt": "Picture meaning \"been\" (Dutch). Hint: the boy standing on one leg, balancing"
+ },
+ {
+  "file": "骨.webp",
+  "c": "骨",
+  "nl": "bot",
+  "prompt": "Picture meaning \"bot\" (Dutch). Hint: a dog with a big bone"
+ },
+ {
+  "file": "褲.webp",
+  "c": "褲",
+  "nl": "broek",
+  "prompt": "Picture meaning \"broek\" (Dutch). Hint: a pair of blue jeans"
+ },
+ {
+  "file": "紙.webp",
+  "c": "紙",
+  "nl": "papier",
+  "prompt": "Picture meaning \"papier\" (Dutch). Hint: a stack of white paper sheets"
+ },
+ {
+  "file": "箱.webp",
+  "c": "箱",
+  "nl": "doos",
+  "prompt": "Picture meaning \"doos\" (Dutch). Hint: a cardboard box"
+ },
+ {
+  "file": "鎖.webp",
+  "c": "鎖",
+  "nl": "slot",
+  "prompt": "Picture meaning \"slot\" (Dutch). Hint: a padlock"
+ },
+ {
+  "file": "匙.webp",
+  "c": "匙",
+  "nl": "lepel",
+  "prompt": "Picture meaning \"lepel\" (Dutch). Hint: a spoon"
+ },
+ {
+  "file": "盤.webp",
+  "c": "盤",
+  "nl": "bord",
+  "prompt": "Picture meaning \"bord\" (Dutch). Hint: an empty plate"
+ },
+ {
+  "file": "餅.webp",
+  "c": "餅",
+  "nl": "koekje",
+  "prompt": "Picture meaning \"koekje\" (Dutch). Hint: a few round cookies"
+ },
+ {
+  "file": "肉.webp",
+  "c": "肉",
+  "nl": "vlees",
+  "prompt": "Picture meaning \"vlees\" (Dutch). Hint: a piece of meat on a plate"
+ },
+ {
+  "file": "夢.webp",
+  "c": "夢",
+  "nl": "dromen",
+  "prompt": "Picture meaning \"dromen\" (Dutch). Hint: the boy asleep with a dream cloud showing a rocket"
+ },
+ {
+  "file": "醒.webp",
+  "c": "醒",
+  "nl": "wakker worden",
+  "prompt": "Picture meaning \"wakker worden\" (Dutch). Hint: the boy waking up and rubbing his eyes, alarm clock"
+ },
+ {
+  "file": "痛.webp",
+  "c": "痛",
+  "nl": "pijn",
+  "prompt": "Picture meaning \"pijn\" (Dutch). Hint: the boy holding his knee with a plaster on it"
+ },
+ {
+  "file": "店.webp",
+  "c": "店",
+  "nl": "winkel",
+  "prompt": "Picture meaning \"winkel\" (Dutch). Hint: a small shop front with an awning"
+ },
+ {
+  "file": "街.webp",
+  "c": "街",
+  "nl": "straat",
+  "prompt": "Picture meaning \"straat\" (Dutch). Hint: a street with houses and a pavement"
+ },
+ {
+  "file": "樓.webp",
+  "c": "樓",
+  "nl": "flatgebouw",
+  "prompt": "Picture meaning \"flatgebouw\" (Dutch). Hint: a tall apartment building"
+ },
+ {
+  "file": "燈.webp",
+  "c": "燈",
+  "nl": "lantaarn",
+  "prompt": "Picture meaning \"lantaarn\" (Dutch). Hint: a red Chinese paper lantern"
+ },
+ {
+  "file": "角.webp",
+  "c": "角",
+  "nl": "hoorn",
+  "prompt": "Picture meaning \"hoorn\" (Dutch). Hint: a goat with curved horns"
+ },
+ {
+  "file": "搬.webp",
+  "c": "搬",
+  "nl": "verhuizen",
+  "prompt": "Picture meaning \"verhuizen\" (Dutch). Hint: the boy carrying a big box"
+ },
+ {
+  "file": "夏.webp",
+  "c": "夏",
+  "nl": "zomer",
+  "prompt": "Picture meaning \"zomer\" (Dutch). Hint: a sunny summer day with the boy in shorts and an ice cream"
  }
 ]

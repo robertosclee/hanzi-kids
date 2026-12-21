@@ -1,4 +1,4 @@
-# Pictures: 11 of 155 done
+# Pictures: 20 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "vijf" (5 fish (show exactly this many, no digits))
-2. "acht" (8 butterflies (show exactly this many, no digits))
-3. "honderd" (a huge pile of 100 colourful marbles (show exactly this many, no digits))
-4. "mens" (🧍)
-5. "ik" (🙋)
-6. "jij" (👉)
-7. "hij" (👦)
-8. "mama" (👩)
-9. "papa" (👨)
-10. "grote broer" (👱‍♂️)
+1. "vijf" (the boy proudly holding up one open hand with 5 fingers, nothing else to count)
+2. "grote zus" (👱‍♀️)
+3. "kleine broer" (👶)
+4. "kleine zus" (👧)
+5. "jongen" (🚹)
+6. "meisje" (🚺)
+7. "kind" (🧒)
+8. "koning" (🤴)
+9. "vriend" (🤝)
+10. "vriend" (🧑‍🤝‍🧑)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 五 (vijf) 八 (acht) 百 (honderd) 人 (mens) 我 (ik) 你 (jij) 他 (hij) 媽 (mama) 爸 (papa) 哥 (grote broer)
+Characters in this batch: 五 (vijf) 姐 (grote zus) 弟 (kleine broer) 妹 (kleine zus) 男 (jongen) 女 (meisje) 子 (kind) 王 (koning) 朋 (vriend) 友 (vriend)
 
 ## Status
 
@@ -34,17 +34,17 @@ Characters in this batch: 五 (vijf) 八 (acht) 百 (honderd) 人 (mens) 我 (ik
 | ⬜ | 五 | vijf |
 | ✅ | 六 | zes |
 | ✅ | 七 | zeven |
-| ⬜ | 八 | acht |
+| ✅ | 八 | acht |
 | ✅ | 九 | negen |
 | ✅ | 十 | tien |
-| ⬜ | 百 | honderd |
-| ⬜ | 人 | mens |
-| ⬜ | 我 | ik |
-| ⬜ | 你 | jij |
-| ⬜ | 他 | hij |
-| ⬜ | 媽 | mama |
-| ⬜ | 爸 | papa |
-| ⬜ | 哥 | grote broer |
+| ✅ | 百 | honderd |
+| ✅ | 人 | mens |
+| ✅ | 我 | ik |
+| ✅ | 你 | jij |
+| ✅ | 他 | hij |
+| ✅ | 媽 | mama |
+| ✅ | 爸 | papa |
+| ✅ | 哥 | grote broer |
 | ⬜ | 姐 | grote zus |
 | ⬜ | 弟 | kleine broer |
 | ⬜ | 妹 | kleine zus |

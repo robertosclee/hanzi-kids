@@ -14,7 +14,10 @@
   <header class="topbar">
     <button id="btn-back" class="icon-btn" aria-label="Terug" hidden>⬅️</button>
     <h1 id="title">漢字 Kids</h1>
-    <button id="btn-settings" class="icon-btn" aria-label="Instellingen">⚙️</button>
+    <span class="topbar-right">
+      <button id="btn-profile" class="profile-chip" aria-label="Wie speelt er?"></button>
+      <button id="btn-settings" class="icon-btn" aria-label="Instellingen">⚙️</button>
+    </span>
   </header>
 
   <!-- Home: kies een onderwerp -->
@@ -27,8 +30,14 @@
       </span>
       <span class="today-go">▶️</span>
     </button>
+    <div class="home-buttons">
+      <button id="btn-stickers" class="home-btn"><span>📒</span>Stickers <b id="sticker-count"></b></button>
+      <button id="btn-progress" class="home-btn"><span>📊</span>Voortgang</button>
+    </div>
     <h2 class="section-title">🎨 Onderwerpen</h2>
     <div id="theme-list" class="card-grid"></div>
+    <h2 class="section-title">💬 Woorden</h2>
+    <div id="word-list" class="card-grid"></div>
     <h2 class="section-title">📚 Alle karakters <small>(5000, de meest gebruikte eerst)</small></h2>
     <div id="level-list" class="level-grid"></div>
   </main>
@@ -61,10 +70,70 @@
       <button id="btn-speak" class="big-btn" aria-label="Uitspreken">🔊</button>
       <button id="btn-animate" class="big-btn green" aria-label="Laat zien hoe je schrijft">▶️</button>
       <button id="btn-trace" class="big-btn orange" aria-label="Zelf schrijven">✏️</button>
+      <button id="btn-memory" class="big-btn purple" aria-label="Uit je hoofd schrijven">🧠</button>
       <button id="btn-record" class="big-btn red" aria-label="Opnemen" hidden>🎤</button>
     </div>
     <div id="brushes" class="brushes" aria-label="Kies je kwast"></div>
   </main>
+
+  <!-- Woord: meerdere karakters -->
+  <main id="screen-word" class="screen" hidden>
+    <div class="char-info">
+      <span id="word-emoji" class="char-emoji"></span>
+      <span id="word-sound" class="char-sound"></span>
+      <span id="word-meaning" class="char-meaning"></span>
+      <span id="word-star" class="char-star"></span>
+    </div>
+    <div class="writer-row">
+      <button id="btn-wprev" class="nav-btn" aria-label="Vorige">◀</button>
+      <div id="word-writers" class="word-writers"></div>
+      <button id="btn-wnext" class="nav-btn" aria-label="Volgende">▶</button>
+    </div>
+    <div class="actions">
+      <button id="btn-wspeak" class="big-btn" aria-label="Uitspreken">🔊</button>
+      <button id="btn-wanimate" class="big-btn green" aria-label="Laat zien hoe je schrijft">▶️</button>
+      <button id="btn-wtrace" class="big-btn orange" aria-label="Zelf schrijven">✏️</button>
+    </div>
+  </main>
+
+  <!-- Wie speelt er? -->
+  <main id="screen-profiles" class="screen" hidden>
+    <div id="profile-list" class="profile-list"></div>
+    <div class="add-profile">
+      <input id="new-profile-name" placeholder="Naam" maxlength="16">
+      <div id="new-profile-emojis" class="emoji-pick"></div>
+      <button id="btn-add-profile" class="big-btn small green">➕ Kind toevoegen</button>
+    </div>
+  </main>
+
+  <!-- Stickerboek -->
+  <main id="screen-stickers" class="screen" hidden>
+    <p id="sticker-hint" class="sticker-hint"></p>
+    <div id="sticker-book" class="sticker-book"></div>
+  </main>
+
+  <!-- Voortgang (ouders) -->
+  <main id="screen-progress" class="screen" hidden>
+    <div id="progress-summary" class="stat-row"></div>
+    <h2 class="section-title">📅 Deze week</h2>
+    <div id="progress-week" class="week-chart"></div>
+    <h2 class="section-title">😅 Moeilijke karakters</h2>
+    <div id="progress-hard" class="hard-list"></div>
+    <h2 class="section-title">🔁 Herhalen</h2>
+    <div id="progress-review" class="hint"></div>
+    <h2 class="section-title">📝 Dictee</h2>
+    <div id="progress-dictee" class="dictee-list"></div>
+    <button id="btn-reset-progress" class="big-btn small wide">🗑️ Voortgang van dit profiel wissen</button>
+  </main>
+
+  <!-- Nieuwe sticker -->
+  <div id="sticker-pop" class="sticker-pop" hidden>
+    <div class="sticker-pop-card">
+      <div>🎁 Nieuwe sticker!</div>
+      <div id="sticker-pop-emoji" class="sticker-pop-emoji"></div>
+      <button id="btn-sticker-ok" class="big-btn green">👍</button>
+    </div>
+  </div>
 
   <!-- Spelletjes -->
   <main id="screen-game" class="screen" hidden>
@@ -125,6 +194,7 @@
   <script src="js/vendor/hanzi-writer.min.js"></script>
   <script src="js/chars.js"></script>
   <script src="js/data-all.js"></script>
+  <script src="js/store.js"></script>
   <script src="js/fx.js"></script>
   <script src="js/games.js"></script>
   <script src="js/app.js"></script>

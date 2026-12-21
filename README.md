@@ -12,6 +12,12 @@ Lokaal testen: `npx serve .` of `python -m http.server`.
 - **Home:** "Vandaag" (3 karakters per dag), 8 onderwerpen met plaatjes, en alle 5000 karakters in 50 niveaus van 100 (meest gebruikte eerst).
 - **Karakter:** animatie van de streekvolgorde, uitspraak (Kantonees of Mandarijn), zelf natekenen met een kwast naar keuze (ook regenboog), ster bij goed schrijven.
 - **Spelletjes per onderwerp:** Luister & zoek, Plaatje zoeken, Dictee (10 vragen meerkeuze met score).
+- **Woorden:** 55 woorden en zinnetjes met plaatje (familie, groeten, eten, dieren, dingen, buiten, zinnetjes), met animatie per karakter en natekenen.
+- **Uit je hoofd (🧠):** schrijven zonder voorbeeld, met een gouden ster 🌟 bij weinig fouten.
+- **Slim herhalen:** karakters met 3+ fouten (of fout in een spel) komen terug in "Vandaag" na 1, 3, 7 en 14 dagen.
+- **Profielen:** meerdere kinderen plus een "Ouder (test)"-profiel; elk profiel heeft eigen sterren, stickers en voortgang.
+- **Stickerboek:** elke 10 sterren een nieuwe sticker (60 in totaal).
+- **Voortgang:** sterren, deze week, moeilijke karakters, herhaallijst en dictee-scores per profiel.
 - **Beloningen:** sterren, trofee als een onderwerp af is, confetti, geluidjes en panda Bao die aanmoedigt.
 - **Hakka (梅縣 Meixian):** Hakka-pinyin bij ongeveer 4700 van de 5000 karakters. Geen computerstem: ouders kunnen elk woord zelf inspreken (⚙️ → Hakka-opnames maken → 🎤).
 - **Offline:** onderwerpen altijd; andere karakters zodra ze één keer bekeken zijn, of alles via ⚙️ → "Alles offline opslaan".

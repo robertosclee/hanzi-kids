@@ -129,3 +129,78 @@ const CHARS = [
   { c: "笑", j: "siu3",   p: "xiào",  nl: "lachen",     e: "😄", g: "do" },
   { c: "學", j: "hok6",   p: "xué",   nl: "leren",      e: "🎒", g: "do" },
 ];
+
+// Woorden en zinnetjes. Velden: c = woord, j = Jyutping, p = Pinyin, nl, e, g
+const WORD_GROUPS = [
+  { id: "family", color: "#ffd6a5", nl: "Familie",     e: "👨‍👩‍👧" },
+  { id: "hello",  color: "#caffbf", nl: "Groeten",     e: "👋" },
+  { id: "food",   color: "#ffadad", nl: "Eten",        e: "🍎" },
+  { id: "animal", color: "#9bf6ff", nl: "Dieren",      e: "🐼" },
+  { id: "things", color: "#a0c4ff", nl: "Dingen",      e: "🚗" },
+  { id: "sky",    color: "#fdffb6", nl: "Buiten",      e: "🌈" },
+  { id: "zin",    color: "#ffc6ff", nl: "Zinnetjes",   e: "💬" },
+];
+
+const WORDS = [
+  { c: "媽媽", j: "maa4 maa1", p: "māma", nl: "mama", e: "👩", g: "family" },
+  { c: "爸爸", j: "baa4 baa1", p: "bàba", nl: "papa", e: "👨", g: "family" },
+  { c: "哥哥", j: "go4 go1", p: "gēge", nl: "grote broer", e: "👱‍♂️", g: "family" },
+  { c: "姐姐", j: "ze4 ze1", p: "jiějie", nl: "grote zus", e: "👱‍♀️", g: "family" },
+  { c: "弟弟", j: "dai4 dai2", p: "dìdi", nl: "kleine broer", e: "👶", g: "family" },
+  { c: "妹妹", j: "mui4 mui2", p: "mèimei", nl: "kleine zus", e: "👧", g: "family" },
+  { c: "婆婆", j: "po4 po2", p: "pópo", nl: "oma", e: "👵", g: "family" },
+  { c: "公公", j: "gung4 gung1", p: "gōnggong", nl: "opa", e: "👴", g: "family" },
+  { c: "朋友", j: "pang4 jau5", p: "péngyou", nl: "vriend", e: "🧑‍🤝‍🧑", g: "family" },
+  { c: "老師", j: "lou5 si1", p: "lǎoshī", nl: "juf / meester", e: "👩‍🏫", g: "family" },
+
+  { c: "你好", j: "nei5 hou2", p: "nǐ hǎo", nl: "hallo", e: "👋", g: "hello" },
+  { c: "早晨", j: "zou2 san4", p: "zǎochén", nl: "goedemorgen", e: "🌅", g: "hello" },
+  { c: "多謝", j: "do1 ze6", p: "duōxiè", nl: "dankjewel", e: "🙏", g: "hello" },
+  { c: "再見", j: "zoi3 gin3", p: "zàijiàn", nl: "dag!", e: "🙋", g: "hello" },
+  { c: "對不起", j: "deoi3 bat1 hei2", p: "duìbuqǐ", nl: "sorry", e: "😔", g: "hello" },
+  { c: "生日快樂", j: "saang1 jat6 faai3 lok6", p: "shēngrì kuàilè", nl: "fijne verjaardag", e: "🎂", g: "hello" },
+
+  { c: "蘋果", j: "ping4 gwo2", p: "píngguǒ", nl: "appel", e: "🍎", g: "food" },
+  { c: "香蕉", j: "hoeng1 ziu1", p: "xiāngjiāo", nl: "banaan", e: "🍌", g: "food" },
+  { c: "西瓜", j: "sai1 gwaa1", p: "xīguā", nl: "watermeloen", e: "🍉", g: "food" },
+  { c: "雞蛋", j: "gai1 daan2", p: "jīdàn", nl: "ei", e: "🥚", g: "food" },
+  { c: "麵包", j: "min6 baau1", p: "miànbāo", nl: "brood", e: "🍞", g: "food" },
+  { c: "牛奶", j: "ngau4 naai5", p: "niúnǎi", nl: "melk", e: "🥛", g: "food" },
+  { c: "米飯", j: "mai5 faan6", p: "mǐfàn", nl: "rijst", e: "🍚", g: "food" },
+  { c: "水果", j: "seoi2 gwo2", p: "shuǐguǒ", nl: "fruit", e: "🍇", g: "food" },
+  { c: "蛋糕", j: "daan6 gou1", p: "dàngāo", nl: "taart", e: "🍰", g: "food" },
+  { c: "雪糕", j: "syut3 gou1", p: "xuěgāo", nl: "ijsje", e: "🍦", g: "food" },
+
+  { c: "小狗", j: "siu2 gau2", p: "xiǎogǒu", nl: "hondje", e: "🐶", g: "animal" },
+  { c: "小貓", j: "siu2 maau1", p: "xiǎomāo", nl: "poesje", e: "🐱", g: "animal" },
+  { c: "金魚", j: "gam1 jyu2", p: "jīnyú", nl: "goudvis", e: "🐠", g: "animal" },
+  { c: "熊貓", j: "hung4 maau1", p: "xióngmāo", nl: "panda", e: "🐼", g: "animal" },
+  { c: "老虎", j: "lou5 fu2", p: "lǎohǔ", nl: "tijger", e: "🐯", g: "animal" },
+  { c: "兔子", j: "tou3 zi2", p: "tùzi", nl: "konijn", e: "🐰", g: "animal" },
+  { c: "大象", j: "daai6 zoeng6", p: "dàxiàng", nl: "olifant", e: "🐘", g: "animal" },
+  { c: "猴子", j: "hau4 zi2", p: "hóuzi", nl: "aap", e: "🐵", g: "animal" },
+  { c: "恐龍", j: "hung2 lung4", p: "kǒnglóng", nl: "dinosaurus", e: "🦕", g: "animal" },
+
+  { c: "衣服", j: "ji1 fuk6", p: "yīfu", nl: "kleren", e: "👕", g: "things" },
+  { c: "書包", j: "syu1 baau1", p: "shūbāo", nl: "schooltas", e: "🎒", g: "things" },
+  { c: "電話", j: "din6 waa2", p: "diànhuà", nl: "telefoon", e: "📱", g: "things" },
+  { c: "電視", j: "din6 si6", p: "diànshì", nl: "tv", e: "📺", g: "things" },
+  { c: "汽車", j: "hei3 ce1", p: "qìchē", nl: "auto", e: "🚗", g: "things" },
+  { c: "飛機", j: "fei1 gei1", p: "fēijī", nl: "vliegtuig", e: "✈️", g: "things" },
+  { c: "火車", j: "fo2 ce1", p: "huǒchē", nl: "trein", e: "🚆", g: "things" },
+  { c: "單車", j: "daan1 ce1", p: "dānchē", nl: "fiets", e: "🚲", g: "things" },
+  { c: "學校", j: "hok6 haau6", p: "xuéxiào", nl: "school", e: "🏫", g: "things" },
+
+  { c: "太陽", j: "taai3 joeng4", p: "tàiyáng", nl: "zon", e: "☀️", g: "sky" },
+  { c: "月亮", j: "jyut6 loeng6", p: "yuèliang", nl: "maan", e: "🌙", g: "sky" },
+  { c: "星星", j: "sing1 sing1", p: "xīngxing", nl: "sterren", e: "✨", g: "sky" },
+  { c: "下雨", j: "haa6 jyu5", p: "xiàyǔ", nl: "het regent", e: "🌧️", g: "sky" },
+  { c: "花園", j: "faa1 jyun4", p: "huāyuán", nl: "tuin", e: "🌷", g: "sky" },
+  { c: "大海", j: "daai6 hoi2", p: "dàhǎi", nl: "zee", e: "🌊", g: "sky" },
+
+  { c: "我愛你", j: "ngo5 oi3 nei5", p: "wǒ ài nǐ", nl: "ik hou van jou", e: "❤️", g: "zin" },
+  { c: "你好嗎", j: "nei5 hou2 maa3", p: "nǐ hǎo ma", nl: "hoe gaat het?", e: "🙂", g: "zin" },
+  { c: "我好開心", j: "ngo5 hou2 hoi1 sam1", p: "wǒ hǎo kāixīn", nl: "ik ben blij", e: "😊", g: "zin" },
+  { c: "我好肚餓", j: "ngo5 hou2 tou5 ngo6", p: "wǒ hǎo è", nl: "ik heb honger", e: "🍽️", g: "zin" },
+  { c: "早晨媽媽", j: "zou2 san4 maa4 maa1", p: "zǎochén māma", nl: "goedemorgen mama", e: "🌞", g: "zin" },
+];

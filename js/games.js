@@ -27,7 +27,7 @@ const Games = (() => {
   function pool(subject, game) {
     let items = game === "picture" ? subject.items.filter((x) => x.e) : subject.items;
     if (items.length < 6) {
-      const extra = game === "picture" ? CHARS : ALL_ITEMS.slice(0, 200);
+      const extra = subject.words ? WORDS : game === "picture" ? CHARS : ALL_ITEMS.slice(0, 200);
       items = [...new Map([...items, ...extra].map((x) => [x.c, x])).values()];
     }
     return items;
@@ -51,7 +51,7 @@ const Games = (() => {
     box.className = `game-choices n${choices.length}`;
     for (const x of choices) {
       const b = document.createElement("button");
-      b.className = "choice";
+      b.className = "choice" + ([...x.c].length > 2 ? " long" : [...x.c].length > 1 ? " multi" : "");
       b.textContent = x.c;
       b.addEventListener("click", () => onPick(x, b));
       box.appendChild(b);
@@ -88,6 +88,7 @@ const Games = (() => {
     renderChoices(choicesFor(target, items, 3), (x, btn) => {
       if (btn.disabled) return;
       if (x.c === target.c) {
+        if (!wrong) { Log.add("right"); Review.pass(target.c); }
         btn.classList.add("right");
         Sound.ding(state.streak);
         if (game === "picture") speak(target.c);
@@ -97,6 +98,7 @@ const Games = (() => {
         for (const b of document.querySelectorAll(".choice")) b.disabled = true;
         later(nextFree, 1400);
       } else {
+        if (!wrong) { Log.add("wrong"); Review.mark(target.c); Log.mistake(target.c); }
         wrong = true;
         btn.classList.add("wrong");
         btn.disabled = true;
@@ -118,13 +120,15 @@ const Games = (() => {
       for (const b of document.querySelectorAll(".choice")) b.disabled = true;
       const ok = x.c === target.c;
       state.results.push(ok);
+      Log.add(ok ? "right" : "wrong");
+      if (ok) Review.pass(target.c); else { Review.mark(target.c); Log.mistake(target.c); }
       if (ok) {
         btn.classList.add("right");
         Sound.ding(state.q);
         Mascot.cheer();
       } else {
         btn.classList.add("wrong");
-        [...document.querySelectorAll(".choice")].find((b) => b.textContent === target.c).classList.add("right");
+        [...document.querySelectorAll(".choice")].find((b) => b.textContent === target.c)?.classList.add("right");
         Sound.oops();
         later(() => speak(target.c), 400);
       }
@@ -145,8 +149,8 @@ const Games = (() => {
     const ratio = score / total;
     const stars = ratio >= 0.9 ? 3 : ratio >= 0.6 ? 2 : 1;
     const key = `dictee-${state.subject.id}`;
-    const best = Math.max(score, parseInt(localStorage.getItem(key) || "0", 10));
-    localStorage.setItem(key, best);
+    const best = Math.max(score, P.get(key, 0));
+    P.set(key, best);
     $g("game-prompt").innerHTML = "";
     $g("game-choices").innerHTML = "";
     $g("game-end").hidden = false;

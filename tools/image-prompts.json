@@ -1168,5 +1168,125 @@
   "c": "哭",
   "nl": "huilen",
   "prompt": "Picture meaning \"huilen\" (Dutch). Hint: the boy crying with tears"
+ },
+ {
+  "file": "冷.webp",
+  "c": "冷",
+  "nl": "koud",
+  "prompt": "Picture meaning \"koud\" (Dutch). Hint: the boy shivering in a scarf in the snow"
+ },
+ {
+  "file": "熱.webp",
+  "c": "熱",
+  "nl": "warm",
+  "prompt": "Picture meaning \"warm\" (Dutch). Hint: the boy sweating in the hot sun with a fan"
+ },
+ {
+  "file": "床.webp",
+  "c": "床",
+  "nl": "bed",
+  "prompt": "Picture meaning \"bed\" (Dutch). Hint: an empty bed with a pillow and blanket"
+ },
+ {
+  "file": "窗.webp",
+  "c": "窗",
+  "nl": "raam",
+  "prompt": "Picture meaning \"raam\" (Dutch). Hint: a window with curtains, garden outside"
+ },
+ {
+  "file": "桌.webp",
+  "c": "桌",
+  "nl": "tafel",
+  "prompt": "Picture meaning \"tafel\" (Dutch). Hint: a wooden table"
+ },
+ {
+  "file": "樹.webp",
+  "c": "樹",
+  "nl": "boom",
+  "prompt": "Picture meaning \"boom\" (Dutch). Hint: a big tree with green leaves"
+ },
+ {
+  "file": "雪.webp",
+  "c": "雪",
+  "nl": "sneeuw",
+  "prompt": "Picture meaning \"sneeuw\" (Dutch). Hint: snowflakes falling on a snowman"
+ },
+ {
+  "file": "冰.webp",
+  "c": "冰",
+  "nl": "ijs",
+  "prompt": "Picture meaning \"ijs\" (Dutch). Hint: ice cubes"
+ },
+ {
+  "file": "船.webp",
+  "c": "船",
+  "nl": "boot",
+  "prompt": "Picture meaning \"boot\" (Dutch). Hint: a sailing boat on the water"
+ },
+ {
+  "file": "鞋.webp",
+  "c": "鞋",
+  "nl": "schoenen",
+  "prompt": "Picture meaning \"schoenen\" (Dutch). Hint: a pair of blue sneakers"
+ },
+ {
+  "file": "腳.webp",
+  "c": "腳",
+  "nl": "voet",
+  "prompt": "Picture meaning \"voet\" (Dutch). Hint: a bare foot with five toes"
+ },
+ {
+  "file": "臉.webp",
+  "c": "臉",
+  "nl": "gezicht",
+  "prompt": "Picture meaning \"gezicht\" (Dutch). Hint: the boy's smiling face close-up"
+ },
+ {
+  "file": "嘴.webp",
+  "c": "嘴",
+  "nl": "mond",
+  "prompt": "Picture meaning \"mond\" (Dutch). Hint: a smiling mouth close-up"
+ },
+ {
+  "file": "杯.webp",
+  "c": "杯",
+  "nl": "beker",
+  "prompt": "Picture meaning \"beker\" (Dutch). Hint: a cup"
+ },
+ {
+  "file": "糖.webp",
+  "c": "糖",
+  "nl": "snoep",
+  "prompt": "Picture meaning \"snoep\" (Dutch). Hint: colourful sweets in a jar"
+ },
+ {
+  "file": "菜.webp",
+  "c": "菜",
+  "nl": "groente",
+  "prompt": "Picture meaning \"groente\" (Dutch). Hint: a basket of vegetables"
+ },
+ {
+  "file": "湯.webp",
+  "c": "湯",
+  "nl": "soep",
+  "prompt": "Picture meaning \"soep\" (Dutch). Hint: a bowl of steaming soup with a spoon"
+ },
+ {
+  "file": "洗.webp",
+  "c": "洗",
+  "nl": "wassen",
+  "prompt": "Picture meaning \"wassen\" (Dutch). Hint: the boy washing his hands with soap"
+ },
+ {
+  "file": "畫.webp",
+  "c": "畫",
+  "nl": "tekenen",
+  "prompt": "Picture meaning \"tekenen\" (Dutch). Hint: the boy drawing a sun with crayons"
+ },
+ {
+  "file": "雞.webp",
+  "c": "雞",
+  "nl": "kip",
+  "prompt": "Picture meaning \"kip\" (Dutch). Hint: a chicken"
  }
 ]

@@ -1,4 +1,4 @@
-# Pictures: 175 of 195 done
+# Pictures: 195 of 215 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,31 +7,31 @@
 
 Make one sheet with 20 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "bal" (a colourful ball)
-2. "kamer" (a cosy kid bedroom)
-3. "weg" (a road winding through green hills)
-4. "dansen" (the boy dancing happily)
-5. "letter / teken" (the boy writing on paper with a pencil, no readable letters)
-6. "zitten" (the boy sitting on a chair)
-7. "oog" (a big friendly eye close-up)
-8. "kopen" (the boy paying at a shop counter with a coin)
-9. "ziek" (the boy in bed with a thermometer, looking ill)
-10. "licht" (a glowing lamp lighting a dark room)
-11. "drinken (melk)" (the boy drinking milk from a cup)
-12. "zee" (a beach with waves and a bucket and spade)
-13. "schrijven" (the boy writing in a notebook at a desk)
-14. "vliegen" (a bird flying in the sky)
-15. "slapen" (the boy asleep in bed with Zzz)
-16. "staan" (the boy standing up straight)
-17. "springen" (the boy jumping over a puddle)
-18. "lied" (the boy singing with music notes around him)
-19. "tas" (a small bag)
-20. "huilen" (the boy crying with tears)
+1. "koud" (the boy shivering in a scarf in the snow)
+2. "warm" (the boy sweating in the hot sun with a fan)
+3. "bed" (an empty bed with a pillow and blanket)
+4. "raam" (a window with curtains, garden outside)
+5. "tafel" (a wooden table)
+6. "boom" (a big tree with green leaves)
+7. "sneeuw" (snowflakes falling on a snowman)
+8. "ijs" (ice cubes)
+9. "boot" (a sailing boat on the water)
+10. "schoenen" (a pair of blue sneakers)
+11. "voet" (a bare foot with five toes)
+12. "gezicht" (the boy's smiling face close-up)
+13. "mond" (a smiling mouth close-up)
+14. "beker" (a cup)
+15. "snoep" (colourful sweets in a jar)
+16. "groente" (a basket of vegetables)
+17. "soep" (a bowl of steaming soup with a spoon)
+18. "wassen" (the boy washing his hands with soap)
+19. "tekenen" (the boy drawing a sun with crayons)
+20. "kip" (a chicken)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 球 (bal) 房 (kamer) 路 (weg) 舞 (dansen) 字 (letter / teken) 坐 (zitten) 眼 (oog) 買 (kopen) 病 (ziek) 光 (licht) 喝 (drinken (melk)) 海 (zee) 寫 (schrijven) 飛 (vliegen) 睡 (slapen) 站 (staan) 跳 (springen) 歌 (lied) 包 (tas) 哭 (huilen)
+Characters in this batch: 冷 (koud) 熱 (warm) 床 (bed) 窗 (raam) 桌 (tafel) 樹 (boom) 雪 (sneeuw) 冰 (ijs) 船 (boot) 鞋 (schoenen) 腳 (voet) 臉 (gezicht) 嘴 (mond) 杯 (beker) 糖 (snoep) 菜 (groente) 湯 (soep) 洗 (wassen) 畫 (tekenen) 雞 (kip)
 
 ## Status
 
@@ -212,23 +212,43 @@ Characters in this batch: 球 (bal) 房 (kamer) 路 (weg) 舞 (dansen) 字 (lett
 | ✅ | 高 | hoog |
 | ✅ | 晚 | avond |
 | ✅ | 醫 | dokter |
-| ⬜ | 球 | bal |
-| ⬜ | 房 | kamer |
-| ⬜ | 路 | weg |
-| ⬜ | 舞 | dansen |
-| ⬜ | 字 | letter / teken |
-| ⬜ | 坐 | zitten |
-| ⬜ | 眼 | oog |
-| ⬜ | 買 | kopen |
-| ⬜ | 病 | ziek |
-| ⬜ | 光 | licht |
-| ⬜ | 喝 | drinken (melk) |
-| ⬜ | 海 | zee |
-| ⬜ | 寫 | schrijven |
-| ⬜ | 飛 | vliegen |
-| ⬜ | 睡 | slapen |
-| ⬜ | 站 | staan |
-| ⬜ | 跳 | springen |
-| ⬜ | 歌 | lied |
-| ⬜ | 包 | tas |
-| ⬜ | 哭 | huilen |
+| ✅ | 球 | bal |
+| ✅ | 房 | kamer |
+| ✅ | 路 | weg |
+| ✅ | 舞 | dansen |
+| ✅ | 字 | letter / teken |
+| ✅ | 坐 | zitten |
+| ✅ | 眼 | oog |
+| ✅ | 買 | kopen |
+| ✅ | 病 | ziek |
+| ✅ | 光 | licht |
+| ✅ | 喝 | drinken (melk) |
+| ✅ | 海 | zee |
+| ✅ | 寫 | schrijven |
+| ✅ | 飛 | vliegen |
+| ✅ | 睡 | slapen |
+| ✅ | 站 | staan |
+| ✅ | 跳 | springen |
+| ✅ | 歌 | lied |
+| ✅ | 包 | tas |
+| ✅ | 哭 | huilen |
+| ⬜ | 冷 | koud |
+| ⬜ | 熱 | warm |
+| ⬜ | 床 | bed |
+| ⬜ | 窗 | raam |
+| ⬜ | 桌 | tafel |
+| ⬜ | 樹 | boom |
+| ⬜ | 雪 | sneeuw |
+| ⬜ | 冰 | ijs |
+| ⬜ | 船 | boot |
+| ⬜ | 鞋 | schoenen |
+| ⬜ | 腳 | voet |
+| ⬜ | 臉 | gezicht |
+| ⬜ | 嘴 | mond |
+| ⬜ | 杯 | beker |
+| ⬜ | 糖 | snoep |
+| ⬜ | 菜 | groente |
+| ⬜ | 湯 | soep |
+| ⬜ | 洗 | wassen |
+| ⬜ | 畫 | tekenen |
+| ⬜ | 雞 | kip |

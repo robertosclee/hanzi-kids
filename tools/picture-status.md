@@ -1,37 +1,35 @@
-# Pictures: 235 of 255 done
+# Pictures: 255 of 273 done
 
 ## Next batch: paste this into ChatGPT
 
 ```
 (Keep the character prompt and reference image in your ChatGPT chat.)
 
-Make one sheet with 20 separate cards in 2 rows of 10. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
+Make one sheet with 18 separate cards in 2 rows of 9. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "been" (the boy standing on one leg, balancing)
-2. "bot" (a dog with a big bone)
-3. "broek" (a pair of blue jeans)
-4. "papier" (a stack of white paper sheets)
-5. "doos" (a cardboard box)
-6. "slot" (a padlock)
-7. "lepel" (a spoon)
-8. "bord" (an empty plate)
-9. "koekje" (a few round cookies)
-10. "vlees" (a piece of meat on a plate)
-11. "dromen" (the boy asleep with a dream cloud showing a rocket)
-12. "wakker worden" (the boy waking up and rubbing his eyes, alarm clock)
-13. "pijn" (the boy holding his knee with a plaster on it)
-14. "winkel" (a small shop front with an awning)
-15. "straat" (a street with houses and a pavement)
-16. "flatgebouw" (a tall apartment building)
-17. "lantaarn" (a red Chinese paper lantern)
-18. "hoorn" (a goat with curved horns)
-19. "verhuizen" (the boy carrying a big box)
-20. "zomer" (a sunny summer day with the boy in shorts and an ice cream)
+1. "fles" (a bottle of water)
+2. "muur" (a brick wall)
+3. "beestje" (a cute green caterpillar on a leaf)
+4. "staart" (a fox with a big fluffy tail)
+5. "gat / grot" (a cave in a rocky hill)
+6. "trommel" (the boy playing a drum)
+7. "muis" (a little grey mouse with cheese)
+8. "schoppen" (the boy kicking a football)
+9. "hoed / pet" (a blue cap)
+10. "ladder" (a wooden ladder)
+11. "neus" (the boy pointing at his nose)
+12. "beer" (a brown bear)
+13. "stoel" (a chair)
+14. "thee" (a teapot and a cup of tea)
+15. "schaar" (a pair of scissors)
+16. "brug" (a bridge over a river)
+17. "rok" (a red skirt)
+18. "slang" (a green snake on the grass)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 腿 (been) 骨 (bot) 褲 (broek) 紙 (papier) 箱 (doos) 鎖 (slot) 匙 (lepel) 盤 (bord) 餅 (koekje) 肉 (vlees) 夢 (dromen) 醒 (wakker worden) 痛 (pijn) 店 (winkel) 街 (straat) 樓 (flatgebouw) 燈 (lantaarn) 角 (hoorn) 搬 (verhuizen) 夏 (zomer)
+Characters in this batch: 瓶 (fles) 牆 (muur) 蟲 (beestje) 尾 (staart) 洞 (gat / grot) 鼓 (trommel) 鼠 (muis) 踢 (schoppen) 帽 (hoed / pet) 梯 (ladder) 鼻 (neus) 熊 (beer) 椅 (stoel) 茶 (thee) 剪 (schaar) 橋 (brug) 裙 (rok) 蛇 (slang)
 
 ## Status
 
@@ -272,23 +270,41 @@ Characters in this batch: 腿 (been) 骨 (bot) 褲 (broek) 紙 (papier) 箱 (doo
 | ✅ | 鏡 | spiegel |
 | ✅ | 筆 | pen / potlood |
 | ✅ | 鑰 | sleutel |
-| ⬜ | 腿 | been |
-| ⬜ | 骨 | bot |
-| ⬜ | 褲 | broek |
-| ⬜ | 紙 | papier |
-| ⬜ | 箱 | doos |
-| ⬜ | 鎖 | slot |
-| ⬜ | 匙 | lepel |
-| ⬜ | 盤 | bord |
-| ⬜ | 餅 | koekje |
-| ⬜ | 肉 | vlees |
-| ⬜ | 夢 | dromen |
-| ⬜ | 醒 | wakker worden |
-| ⬜ | 痛 | pijn |
-| ⬜ | 店 | winkel |
-| ⬜ | 街 | straat |
-| ⬜ | 樓 | flatgebouw |
-| ⬜ | 燈 | lantaarn |
-| ⬜ | 角 | hoorn |
-| ⬜ | 搬 | verhuizen |
-| ⬜ | 夏 | zomer |
+| ✅ | 腿 | been |
+| ✅ | 骨 | bot |
+| ✅ | 褲 | broek |
+| ✅ | 紙 | papier |
+| ✅ | 箱 | doos |
+| ✅ | 鎖 | slot |
+| ✅ | 匙 | lepel |
+| ✅ | 盤 | bord |
+| ✅ | 餅 | koekje |
+| ✅ | 肉 | vlees |
+| ✅ | 夢 | dromen |
+| ✅ | 醒 | wakker worden |
+| ✅ | 痛 | pijn |
+| ✅ | 店 | winkel |
+| ✅ | 街 | straat |
+| ✅ | 樓 | flatgebouw |
+| ✅ | 燈 | lantaarn |
+| ✅ | 角 | hoorn |
+| ✅ | 搬 | verhuizen |
+| ✅ | 夏 | zomer |
+| ⬜ | 瓶 | fles |
+| ⬜ | 牆 | muur |
+| ⬜ | 蟲 | beestje |
+| ⬜ | 尾 | staart |
+| ⬜ | 洞 | gat / grot |
+| ⬜ | 鼓 | trommel |
+| ⬜ | 鼠 | muis |
+| ⬜ | 踢 | schoppen |
+| ⬜ | 帽 | hoed / pet |
+| ⬜ | 梯 | ladder |
+| ⬜ | 鼻 | neus |
+| ⬜ | 熊 | beer |
+| ⬜ | 椅 | stoel |
+| ⬜ | 茶 | thee |
+| ⬜ | 剪 | schaar |
+| ⬜ | 橋 | brug |
+| ⬜ | 裙 | rok |
+| ⬜ | 蛇 | slang |

@@ -1528,5 +1528,113 @@
   "c": "夏",
   "nl": "zomer",
   "prompt": "Picture meaning \"zomer\" (Dutch). Hint: a sunny summer day with the boy in shorts and an ice cream"
+ },
+ {
+  "file": "瓶.webp",
+  "c": "瓶",
+  "nl": "fles",
+  "prompt": "Picture meaning \"fles\" (Dutch). Hint: a bottle of water"
+ },
+ {
+  "file": "牆.webp",
+  "c": "牆",
+  "nl": "muur",
+  "prompt": "Picture meaning \"muur\" (Dutch). Hint: a brick wall"
+ },
+ {
+  "file": "蟲.webp",
+  "c": "蟲",
+  "nl": "beestje",
+  "prompt": "Picture meaning \"beestje\" (Dutch). Hint: a cute green caterpillar on a leaf"
+ },
+ {
+  "file": "尾.webp",
+  "c": "尾",
+  "nl": "staart",
+  "prompt": "Picture meaning \"staart\" (Dutch). Hint: a fox with a big fluffy tail"
+ },
+ {
+  "file": "洞.webp",
+  "c": "洞",
+  "nl": "gat / grot",
+  "prompt": "Picture meaning \"gat / grot\" (Dutch). Hint: a cave in a rocky hill"
+ },
+ {
+  "file": "鼓.webp",
+  "c": "鼓",
+  "nl": "trommel",
+  "prompt": "Picture meaning \"trommel\" (Dutch). Hint: the boy playing a drum"
+ },
+ {
+  "file": "鼠.webp",
+  "c": "鼠",
+  "nl": "muis",
+  "prompt": "Picture meaning \"muis\" (Dutch). Hint: a little grey mouse with cheese"
+ },
+ {
+  "file": "踢.webp",
+  "c": "踢",
+  "nl": "schoppen",
+  "prompt": "Picture meaning \"schoppen\" (Dutch). Hint: the boy kicking a football"
+ },
+ {
+  "file": "帽.webp",
+  "c": "帽",
+  "nl": "hoed / pet",
+  "prompt": "Picture meaning \"hoed / pet\" (Dutch). Hint: a blue cap"
+ },
+ {
+  "file": "梯.webp",
+  "c": "梯",
+  "nl": "ladder",
+  "prompt": "Picture meaning \"ladder\" (Dutch). Hint: a wooden ladder"
+ },
+ {
+  "file": "鼻.webp",
+  "c": "鼻",
+  "nl": "neus",
+  "prompt": "Picture meaning \"neus\" (Dutch). Hint: the boy pointing at his nose"
+ },
+ {
+  "file": "熊.webp",
+  "c": "熊",
+  "nl": "beer",
+  "prompt": "Picture meaning \"beer\" (Dutch). Hint: a brown bear"
+ },
+ {
+  "file": "椅.webp",
+  "c": "椅",
+  "nl": "stoel",
+  "prompt": "Picture meaning \"stoel\" (Dutch). Hint: a chair"
+ },
+ {
+  "file": "茶.webp",
+  "c": "茶",
+  "nl": "thee",
+  "prompt": "Picture meaning \"thee\" (Dutch). Hint: a teapot and a cup of tea"
+ },
+ {
+  "file": "剪.webp",
+  "c": "剪",
+  "nl": "schaar",
+  "prompt": "Picture meaning \"schaar\" (Dutch). Hint: a pair of scissors"
+ },
+ {
+  "file": "橋.webp",
+  "c": "橋",
+  "nl": "brug",
+  "prompt": "Picture meaning \"brug\" (Dutch). Hint: a bridge over a river"
+ },
+ {
+  "file": "裙.webp",
+  "c": "裙",
+  "nl": "rok",
+  "prompt": "Picture meaning \"rok\" (Dutch). Hint: a red skirt"
+ },
+ {
+  "file": "蛇.webp",
+  "c": "蛇",
+  "nl": "slang",
+  "prompt": "Picture meaning \"slang\" (Dutch). Hint: a green snake on the grass"
  }
 ]

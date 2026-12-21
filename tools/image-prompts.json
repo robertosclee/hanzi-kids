@@ -405,61 +405,61 @@
   "file": "藍.webp",
   "c": "藍",
   "nl": "blauw",
-  "prompt": "Picture meaning \"blauw\" (Dutch), English: blue. Hint: 🔵"
+  "prompt": "Picture meaning \"blauw\" (Dutch), English: blue. Hint: the boy holding a blue ball, blue sky and blue sea (everything blue)"
  },
  {
   "file": "綠.webp",
   "c": "綠",
   "nl": "groen",
-  "prompt": "Picture meaning \"groen\" (Dutch), English: green. Hint: 🟢"
+  "prompt": "Picture meaning \"groen\" (Dutch), English: green. Hint: a green frog on a green leaf (everything green)"
  },
  {
   "file": "大.webp",
   "c": "大",
   "nl": "groot",
-  "prompt": "Picture meaning \"groot\" (Dutch), English: big. Hint: 🐘"
+  "prompt": "Picture meaning \"groot\" (Dutch), English: big. Hint: a huge elephant next to the small boy, the elephant looks very big"
  },
  {
   "file": "小.webp",
   "c": "小",
   "nl": "klein",
-  "prompt": "Picture meaning \"klein\" (Dutch), English: small. Hint: 🐭"
+  "prompt": "Picture meaning \"klein\" (Dutch), English: small. Hint: a tiny mouse in the boy's hand, the mouse looks very small"
  },
  {
   "file": "上.webp",
   "c": "上",
   "nl": "boven",
-  "prompt": "Picture meaning \"boven\" (Dutch), English: top. Hint: ⬆️"
+  "prompt": "Picture meaning \"boven\" (Dutch), English: top. Hint: a bird sitting ON TOP of a box, the boy pointing up"
  },
  {
   "file": "下.webp",
   "c": "下",
   "nl": "onder",
-  "prompt": "Picture meaning \"onder\" (Dutch), English: under. Hint: ⬇️"
+  "prompt": "Picture meaning \"onder\" (Dutch), English: under. Hint: a cat hiding UNDER a table, the boy pointing down"
  },
  {
   "file": "中.webp",
   "c": "中",
   "nl": "midden",
-  "prompt": "Picture meaning \"midden\" (Dutch), English: central. Hint: 🎯"
+  "prompt": "Picture meaning \"midden\" (Dutch), English: central. Hint: a red ball exactly in the middle between two blue balls"
  },
  {
   "file": "左.webp",
   "c": "左",
   "nl": "links",
-  "prompt": "Picture meaning \"links\" (Dutch), English: left. Hint: ⬅️"
+  "prompt": "Picture meaning \"links\" (Dutch), English: left. Hint: the boy raising his LEFT hand, an arrow-shaped sign pointing left (no letters)"
  },
  {
   "file": "右.webp",
   "c": "右",
   "nl": "rechts",
-  "prompt": "Picture meaning \"rechts\" (Dutch), English: right. Hint: ➡️"
+  "prompt": "Picture meaning \"rechts\" (Dutch), English: right. Hint: the boy raising his RIGHT hand, an arrow-shaped sign pointing right (no letters)"
  },
  {
   "file": "多.webp",
   "c": "多",
   "nl": "veel",
-  "prompt": "Picture meaning \"veel\" (Dutch), English: much. Hint: 🍬"
+  "prompt": "Picture meaning \"veel\" (Dutch), English: much. Hint: a big pile of many colourful candies"
  },
  {
   "file": "少.webp",

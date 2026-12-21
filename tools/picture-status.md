@@ -1,4 +1,4 @@
-# Pictures: 60 of 155 done
+# Pictures: 70 of 155 done
 
 ## Next batch: paste this into ChatGPT
 
@@ -7,21 +7,21 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "vogel" (a little blue bird singing on a branch)
-2. "hond" (a happy puppy wagging its tail)
-3. "kat" (a cute orange cat)
-4. "varken" (a cheerful pink pig)
-5. "tijger" (a friendly cartoon tiger)
-6. "draak" (a friendly green Chinese dragon)
-7. "rood" (the boy holding a big red balloon, red apples next to him (everything red))
-8. "wit" (a white snowman, white clouds and white snow (everything white))
-9. "zwart" (a black cat and a black umbrella on a light background (everything black))
-10. "geel" (the boy holding a big yellow banana and a yellow duck (everything yellow))
+1. "blauw" (the boy holding a blue ball, blue sky and blue sea (everything blue))
+2. "groen" (a green frog on a green leaf (everything green))
+3. "groot" (a huge elephant next to the small boy, the elephant looks very big)
+4. "klein" (a tiny mouse in the boy's hand, the mouse looks very small)
+5. "boven" (a bird sitting ON TOP of a box, the boy pointing up)
+6. "onder" (a cat hiding UNDER a table, the boy pointing down)
+7. "midden" (a red ball exactly in the middle between two blue balls)
+8. "links" (the boy raising his LEFT hand, an arrow-shaped sign pointing left (no letters))
+9. "rechts" (the boy raising his RIGHT hand, an arrow-shaped sign pointing right (no letters))
+10. "veel" (a big pile of many colourful candies)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
 
-Characters in this batch: 鳥 (vogel) 狗 (hond) 貓 (kat) 豬 (varken) 虎 (tijger) 龍 (draak) 紅 (rood) 白 (wit) 黑 (zwart) 黃 (geel)
+Characters in this batch: 藍 (blauw) 綠 (groen) 大 (groot) 小 (klein) 上 (boven) 下 (onder) 中 (midden) 左 (links) 右 (rechts) 多 (veel)
 
 ## Status
 
@@ -84,16 +84,16 @@ Characters in this batch: 鳥 (vogel) 狗 (hond) 貓 (kat) 豬 (varken) 虎 (tij
 | ✅ | 牛 | koe |
 | ✅ | 羊 | schaap |
 | ✅ | 魚 | vis |
-| ⬜ | 鳥 | vogel |
-| ⬜ | 狗 | hond |
-| ⬜ | 貓 | kat |
-| ⬜ | 豬 | varken |
-| ⬜ | 虎 | tijger |
-| ⬜ | 龍 | draak |
-| ⬜ | 紅 | rood |
-| ⬜ | 白 | wit |
-| ⬜ | 黑 | zwart |
-| ⬜ | 黃 | geel |
+| ✅ | 鳥 | vogel |
+| ✅ | 狗 | hond |
+| ✅ | 貓 | kat |
+| ✅ | 豬 | varken |
+| ✅ | 虎 | tijger |
+| ✅ | 龍 | draak |
+| ✅ | 紅 | rood |
+| ✅ | 白 | wit |
+| ✅ | 黑 | zwart |
+| ✅ | 黃 | geel |
 | ⬜ | 藍 | blauw |
 | ⬜ | 綠 | groen |
 | ⬜ | 大 | groot |

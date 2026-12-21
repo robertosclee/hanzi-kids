@@ -1048,5 +1048,125 @@
   "c": "醫",
   "nl": "dokter",
   "prompt": "Picture meaning \"dokter\" (Dutch). Hint: a friendly doctor with a stethoscope"
+ },
+ {
+  "file": "球.webp",
+  "c": "球",
+  "nl": "bal",
+  "prompt": "Picture meaning \"bal\" (Dutch). Hint: a colourful ball"
+ },
+ {
+  "file": "房.webp",
+  "c": "房",
+  "nl": "kamer",
+  "prompt": "Picture meaning \"kamer\" (Dutch). Hint: a cosy kid bedroom"
+ },
+ {
+  "file": "路.webp",
+  "c": "路",
+  "nl": "weg",
+  "prompt": "Picture meaning \"weg\" (Dutch). Hint: a road winding through green hills"
+ },
+ {
+  "file": "舞.webp",
+  "c": "舞",
+  "nl": "dansen",
+  "prompt": "Picture meaning \"dansen\" (Dutch). Hint: the boy dancing happily"
+ },
+ {
+  "file": "字.webp",
+  "c": "字",
+  "nl": "letter / teken",
+  "prompt": "Picture meaning \"letter / teken\" (Dutch). Hint: the boy writing on paper with a pencil, no readable letters"
+ },
+ {
+  "file": "坐.webp",
+  "c": "坐",
+  "nl": "zitten",
+  "prompt": "Picture meaning \"zitten\" (Dutch). Hint: the boy sitting on a chair"
+ },
+ {
+  "file": "眼.webp",
+  "c": "眼",
+  "nl": "oog",
+  "prompt": "Picture meaning \"oog\" (Dutch). Hint: a big friendly eye close-up"
+ },
+ {
+  "file": "買.webp",
+  "c": "買",
+  "nl": "kopen",
+  "prompt": "Picture meaning \"kopen\" (Dutch). Hint: the boy paying at a shop counter with a coin"
+ },
+ {
+  "file": "病.webp",
+  "c": "病",
+  "nl": "ziek",
+  "prompt": "Picture meaning \"ziek\" (Dutch). Hint: the boy in bed with a thermometer, looking ill"
+ },
+ {
+  "file": "光.webp",
+  "c": "光",
+  "nl": "licht",
+  "prompt": "Picture meaning \"licht\" (Dutch). Hint: a glowing lamp lighting a dark room"
+ },
+ {
+  "file": "喝.webp",
+  "c": "喝",
+  "nl": "drinken (melk)",
+  "prompt": "Picture meaning \"drinken (melk)\" (Dutch). Hint: the boy drinking milk from a cup"
+ },
+ {
+  "file": "海.webp",
+  "c": "海",
+  "nl": "zee",
+  "prompt": "Picture meaning \"zee\" (Dutch). Hint: a beach with waves and a bucket and spade"
+ },
+ {
+  "file": "寫.webp",
+  "c": "寫",
+  "nl": "schrijven",
+  "prompt": "Picture meaning \"schrijven\" (Dutch). Hint: the boy writing in a notebook at a desk"
+ },
+ {
+  "file": "飛.webp",
+  "c": "飛",
+  "nl": "vliegen",
+  "prompt": "Picture meaning \"vliegen\" (Dutch). Hint: a bird flying in the sky"
+ },
+ {
+  "file": "睡.webp",
+  "c": "睡",
+  "nl": "slapen",
+  "prompt": "Picture meaning \"slapen\" (Dutch). Hint: the boy asleep in bed with Zzz"
+ },
+ {
+  "file": "站.webp",
+  "c": "站",
+  "nl": "staan",
+  "prompt": "Picture meaning \"staan\" (Dutch). Hint: the boy standing up straight"
+ },
+ {
+  "file": "跳.webp",
+  "c": "跳",
+  "nl": "springen",
+  "prompt": "Picture meaning \"springen\" (Dutch). Hint: the boy jumping over a puddle"
+ },
+ {
+  "file": "歌.webp",
+  "c": "歌",
+  "nl": "lied",
+  "prompt": "Picture meaning \"lied\" (Dutch). Hint: the boy singing with music notes around him"
+ },
+ {
+  "file": "包.webp",
+  "c": "包",
+  "nl": "tas",
+  "prompt": "Picture meaning \"tas\" (Dutch). Hint: a small bag"
+ },
+ {
+  "file": "哭.webp",
+  "c": "哭",
+  "nl": "huilen",
+  "prompt": "Picture meaning \"huilen\" (Dutch). Hint: the boy crying with tears"
  }
 ]

@@ -1,6 +1,6 @@
 // Service worker: bewaart de app op het apparaat, zodat hij offline werkt.
 // Verhoog VERSION na elke wijziging aan de app, dan haalt de tablet de nieuwe versie op.
-const VERSION = "hanzi-kids-v2";
+const VERSION = "hanzi-kids-v3";
 const STROKES = "hanzi-kids-strokes"; // blijft bewaard tussen versies
 const CORE = ["./","index.html","manifest.webmanifest","css/style.css","js/app.js","js/chars.js","js/data-all.js","js/fx.js","js/games.js","js/vendor/hanzi-writer.min.js","icons/icon-192.png","icons/icon-512.png"];
 // De onderwerp-karakters zijn altijd offline; de andere worden bewaard zodra ze één keer geladen zijn.

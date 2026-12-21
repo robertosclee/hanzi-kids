@@ -16,7 +16,13 @@ const Games = (() => {
   };
   const lang = () => localStorage.getItem("lang") || "yue";
   // Klank zonder toon: karakters die hetzelfde klinken mogen niet samen als keuze verschijnen
-  const sound = (x) => (lang() === "yue" ? x.j.replace(/\d/g, "") : x.p.normalize("NFD").replace(/[\u0300-\u036f]/g, ""));
+  const sound = (x) => {
+    if (lang() === "yue") return x.j.replace(/\d/g, "");
+    if (lang() === "hak") return (x.h || x.c).replace(/\d/g, "");
+    return x.p.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  };
+  // In Hakka zijn er alleen eigen opnames: luisterspelletjes gebruiken alleen opgenomen karakters
+  const playable = (items, game) => (lang() === "hak" && game !== "picture" ? items.filter((x) => Voice.has(x.c)) : items);
 
   function pool(subject, game) {
     let items = game === "picture" ? subject.items.filter((x) => x.e) : subject.items;
@@ -71,7 +77,7 @@ const Games = (() => {
   // ---------- Luister & zoek / Plaatje zoeken (oneindig, geen verliezen) ----------
   function nextFree() {
     const { subject, game, items } = state;
-    const candidates = subject.items.filter((x) => game !== "picture" || x.e);
+    const candidates = playable(subject.items, game).filter((x) => game !== "picture" || x.e);
     let target;
     do target = candidates[Math.floor(Math.random() * candidates.length)];
     while (state.last && target.c === state.last.c && candidates.length > 1);
@@ -157,9 +163,14 @@ const Games = (() => {
     state = { game, subject, items, streak: 0, last: null };
     $g("btn-game-done").onclick = onDone;
     $g("btn-game-again").onclick = () => start(game, subject, onDone);
+    if (!playable(subject.items, game).length) {
+      Mascot.say("🎤 Neem eerst Hakka-woordjes op", "help", 3500);
+      return onDone();
+    }
     if (game === "dictee") {
-      const n = Math.min(10, subject.items.length);
-      state.questions = shuffle(subject.items).slice(0, n);
+      const targets = playable(subject.items, game);
+      const n = Math.min(10, targets.length);
+      state.questions = shuffle(targets).slice(0, n);
       state.q = 0;
       state.results = [];
       nextDictee();

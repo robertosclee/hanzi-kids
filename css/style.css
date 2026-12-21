@@ -119,6 +119,9 @@ button { font-family: inherit; color: inherit; cursor: pointer; }
 }
 .big-btn.green { background: #95d5b2; box-shadow: 0 6px 0 #52b788; }
 .big-btn.orange { background: #ffd29a; box-shadow: 0 6px 0 #fb8500; }
+.big-btn.red { background: #ffadad; box-shadow: 0 6px 0 #e63946; position: relative; }
+.big-btn.red.has-clip::after { content: "✓"; position: absolute; right: 6px; top: 2px; font-size: 1.4rem; color: #2a9d8f; }
+.big-btn.red.recording { background: #e63946; animation: pulse .8s infinite; }
 .big-btn:active { transform: translateY(5px); box-shadow: none; }
 .big-btn.small { font-size: 1.3rem; height: 56px; min-width: 120px; margin-top: 12px; }
 .big-btn.wide { width: 100%; }

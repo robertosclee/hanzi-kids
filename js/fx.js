@@ -117,13 +117,62 @@ const Mascot = (() => {
   };
 })();
 
-// Spreek een karakter uit met de stem van het apparaat
+// Eigen opnames (voor Hakka): bewaard op het apparaat in IndexedDB
+const Voice = (() => {
+  const recorded = new Set();
+  let dbp = null;
+  function db() {
+    if (!dbp) dbp = new Promise((res, rej) => {
+      const r = indexedDB.open("hanzi-kids-voice", 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("clips");
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    return dbp;
+  }
+  const tx = (mode) => db().then((d) => d.transaction("clips", mode).objectStore("clips"));
+  const req = (r) => new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+  const ready = tx("readonly").then((st) => req(st.getAllKeys())).then((keys) => keys.forEach((k) => recorded.add(k))).catch(() => {});
+  let audio = null;
+  return {
+    ready,
+    has: (c) => recorded.has(c),
+    async save(c, blob) { await req((await tx("readwrite")).put(blob, c)); recorded.add(c); },
+    async play(c) {
+      const blob = await req((await tx("readonly")).get(c));
+      if (!blob) return false;
+      if (audio) audio.pause();
+      audio = new Audio(URL.createObjectURL(blob));
+      audio.play();
+      return true;
+    },
+    // Neem maximaal 3 seconden op; geeft een Blob terug
+    async record(onStart) {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const rec = new MediaRecorder(stream);
+      const chunks = [];
+      rec.ondataavailable = (e) => chunks.push(e.data);
+      const done = new Promise((res) => { rec.onstop = () => { stream.getTracks().forEach((t) => t.stop()); res(new Blob(chunks, { type: rec.mimeType })); }; });
+      rec.start();
+      if (onStart) onStart(() => rec.state === "recording" && rec.stop());
+      setTimeout(() => rec.state === "recording" && rec.stop(), 3000);
+      return done;
+    },
+  };
+})();
+
+// Spreek een karakter uit: Hakka met eigen opname, anders de stem van het apparaat
 function speak(text) {
+  const lang = localStorage.getItem("lang") || "yue";
+  if (lang === "hak") {
+    Voice.play(text).then((ok) => { if (!ok) Mascot.say("🎤 Nog geen Hakka-opname", "help"); });
+    return;
+  }
   if (!("speechSynthesis" in window)) return;
-  const lang = (localStorage.getItem("lang") || "yue") === "yue" ? "zh-HK" : "zh-CN";
+  const code = lang === "yue" ? "zh-HK" : "zh-CN";
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = lang;
-  const voice = speechSynthesis.getVoices().find((v) => v.lang.replace("_", "-") === lang);
+  u.lang = code;
+  const voice = speechSynthesis.getVoices().find((v) => v.lang.replace("_", "-") === code);
   if (voice) u.voice = voice;
   u.rate = 0.8;
   speechSynthesis.cancel();

@@ -6,10 +6,12 @@ const LEVEL_SIZE = 100;
 
 // ---------- Gegevens ----------
 const CURATED = new Map(CHARS.map((x) => [x.c, x]));
-const ALL_ITEMS = ALL.map(([c, j, p, en]) => {
+const ALL_ITEMS = ALL.map(([c, j, p, en, h]) => {
   const cur = CURATED.get(c);
-  return cur ? { ...cur, en } : { c, j, p, en };
+  return cur ? { ...cur, en, h } : { c, j, p, en, h };
 });
+// Hakka-uitspraak ook op de onderwerp-karakters zetten
+for (const x of CHARS) x.h = (ALL_ITEMS.find((y) => y.c === x.c) || {}).h || "";
 const LEVEL_COUNT = Math.ceil(ALL_ITEMS.length / LEVEL_SIZE);
 const LEVEL_COLORS = ["#ffadad", "#ffd6a5", "#fdffb6", "#caffbf", "#9bf6ff", "#a0c4ff", "#bdb2ff", "#ffc6ff"];
 
@@ -18,11 +20,13 @@ const settings = {
   set lang(v) { localStorage.setItem("lang", v); },
   get sound() { return localStorage.getItem("sound") !== "off"; },
   set sound(v) { localStorage.setItem("sound", v ? "on" : "off"); },
+  get recordMode() { return localStorage.getItem("recordMode") === "on"; },
+  set recordMode(v) { localStorage.setItem("recordMode", v ? "on" : "off"); },
   get brush() { return localStorage.getItem("brush") || "rainbow"; },
   set brush(v) { localStorage.setItem("brush", v); },
 };
 
-const reading = (item) => (settings.lang === "yue" ? item.j : item.p);
+const reading = (item) => ({ yue: item.j, cmn: item.p, hak: item.h }[settings.lang] || "");
 const meaning = (item) => item.nl || item.en || "";
 
 // ---------- Sterren (voortgang) ----------
@@ -225,6 +229,8 @@ function showChar(s, index) {
   $("btn-prev").style.visibility = currentIndex > 0 ? "visible" : "hidden";
   $("btn-next").style.visibility = currentIndex < s.items.length - 1 ? "visible" : "hidden";
   buildBrushes();
+  $("btn-record").hidden = !(settings.lang === "hak" && settings.recordMode);
+  $("btn-record").classList.toggle("has-clip", Voice.has(item.c));
 
   const el = $("writer");
   el.innerHTML = "";
@@ -299,6 +305,24 @@ $("btn-prev").addEventListener("click", () => location.replace(`#/c/${currentSub
 $("btn-next").addEventListener("click", () => location.replace(`#/c/${currentSubject.id}/${currentIndex + 1}`));
 $("btn-back").addEventListener("click", back);
 
+// Opnemen (Hakka, voor ouders)
+let stopRecording = null;
+$("btn-record").addEventListener("click", async () => {
+  const btn = $("btn-record");
+  if (stopRecording) { stopRecording(); return; }
+  const item = currentSubject.items[currentIndex];
+  try {
+    const blob = await Voice.record((stop) => { stopRecording = stop; btn.classList.add("recording"); });
+    await Voice.save(item.c, blob);
+    btn.classList.add("has-clip");
+    Voice.play(item.c);
+  } catch (e) {
+    Mascot.say("Microfoon werkt niet 🎤", "help", 3000);
+  }
+  stopRecording = null;
+  btn.classList.remove("recording");
+});
+
 // ---------- Offline ----------
 async function prefetch(items, onProgress) {
   if (!navigator.onLine) return 0;
@@ -322,11 +346,13 @@ function initSettings() {
   $("btn-settings").addEventListener("click", () => {
     dlg.querySelector(`input[value="${settings.lang}"]`).checked = true;
     $("opt-sound").checked = settings.sound;
+    $("opt-record").checked = settings.recordMode;
     dlg.showModal();
   });
   dlg.addEventListener("close", () => {
     settings.lang = dlg.querySelector('input[name="lang"]:checked').value;
     settings.sound = $("opt-sound").checked;
+    settings.recordMode = $("opt-record").checked;
     route();
   });
   $("btn-download").addEventListener("click", async () => {
@@ -341,4 +367,4 @@ function initSettings() {
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 initSettings();
-route();
+Voice.ready.then(route);

@@ -7,16 +7,16 @@
 
 Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
 
-1. "drinken" (🥤)
-2. "komen" (👋)
-3. "gaan" (🏃)
-4. "kijken" (👀)
-5. "goed" (👍)
-6. "niet" (🚫)
-7. "zijn / ja" (✅)
-8. "hebben" (🎁)
-9. "liefde" (💕)
-10. "lachen" (😄)
+1. "drinken" (the boy drinking a glass of water)
+2. "komen" (the boy waving "come here" with his hand)
+3. "gaan" (the boy walking away with a backpack, seen from behind on a path)
+4. "kijken" (the boy looking through binoculars)
+5. "goed" (the boy giving a big thumbs up)
+6. "niet" (the boy shaking his head with crossed arms, saying no)
+7. "zijn / ja" (the boy nodding happily, a big green check mark next to him)
+8. "hebben" (the boy holding a big present in his arms)
+9. "liefde" (the boy hugging a big red heart)
+10. "lachen" (the boy laughing out loud)
 ```
 
 If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.

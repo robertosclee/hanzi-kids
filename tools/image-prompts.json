@@ -531,7 +531,7 @@
   "file": "飲.webp",
   "c": "飲",
   "nl": "drinken",
-  "prompt": "Picture meaning \"drinken\" (Dutch), English: drink. Hint: 🥤"
+  "prompt": "Picture meaning \"drinken\" (Dutch), English: drink. Hint: the boy drinking a glass of water"
  },
  {
   "file": "走.webp",
@@ -543,61 +543,61 @@
   "file": "來.webp",
   "c": "來",
   "nl": "komen",
-  "prompt": "Picture meaning \"komen\" (Dutch), English: come. Hint: 👋"
+  "prompt": "Picture meaning \"komen\" (Dutch), English: come. Hint: the boy waving \"come here\" with his hand"
  },
  {
   "file": "去.webp",
   "c": "去",
   "nl": "gaan",
-  "prompt": "Picture meaning \"gaan\" (Dutch), English: go away. Hint: 🏃"
+  "prompt": "Picture meaning \"gaan\" (Dutch), English: go away. Hint: the boy walking away with a backpack, seen from behind on a path"
  },
  {
   "file": "看.webp",
   "c": "看",
   "nl": "kijken",
-  "prompt": "Picture meaning \"kijken\" (Dutch), English: look. Hint: 👀"
+  "prompt": "Picture meaning \"kijken\" (Dutch), English: look. Hint: the boy looking through binoculars"
  },
  {
   "file": "好.webp",
   "c": "好",
   "nl": "goed",
-  "prompt": "Picture meaning \"goed\" (Dutch), English: good. Hint: 👍"
+  "prompt": "Picture meaning \"goed\" (Dutch), English: good. Hint: the boy giving a big thumbs up"
  },
  {
   "file": "不.webp",
   "c": "不",
   "nl": "niet",
-  "prompt": "Picture meaning \"niet\" (Dutch), English: no. Hint: 🚫"
+  "prompt": "Picture meaning \"niet\" (Dutch), English: no. Hint: the boy shaking his head with crossed arms, saying no"
  },
  {
   "file": "是.webp",
   "c": "是",
   "nl": "zijn / ja",
-  "prompt": "Picture meaning \"zijn / ja\" (Dutch), English: indeed. Hint: ✅"
+  "prompt": "Picture meaning \"zijn / ja\" (Dutch), English: indeed. Hint: the boy nodding happily, a big green check mark next to him"
  },
  {
   "file": "有.webp",
   "c": "有",
   "nl": "hebben",
-  "prompt": "Picture meaning \"hebben\" (Dutch), English: have. Hint: 🎁"
+  "prompt": "Picture meaning \"hebben\" (Dutch), English: have. Hint: the boy holding a big present in his arms"
  },
  {
   "file": "愛.webp",
   "c": "愛",
   "nl": "liefde",
-  "prompt": "Picture meaning \"liefde\" (Dutch), English: love. Hint: 💕"
+  "prompt": "Picture meaning \"liefde\" (Dutch), English: love. Hint: the boy hugging a big red heart"
  },
  {
   "file": "笑.webp",
   "c": "笑",
   "nl": "lachen",
-  "prompt": "Picture meaning \"lachen\" (Dutch), English: smile. Hint: 😄"
+  "prompt": "Picture meaning \"lachen\" (Dutch), English: smile. Hint: the boy laughing out loud"
  },
  {
   "file": "學.webp",
   "c": "學",
   "nl": "leren",
-  "prompt": "Picture meaning \"leren\" (Dutch), English: learning. Hint: 🎒"
+  "prompt": "Picture meaning \"leren\" (Dutch), English: learning. Hint: the boy reading a book at a little desk"
  },
  {
   "file": "媽媽.webp",
@@ -807,7 +807,7 @@
   "file": "恐龍.webp",
   "c": "恐龍",
   "nl": "dinosaurus",
-  "prompt": "Picture meaning \"dinosaurus\" (Dutch). Hint: 🦕"
+  "prompt": "Picture meaning \"dinosaurus\" (Dutch). Hint: a friendly green dinosaur"
  },
  {
   "file": "衣服.webp",
@@ -819,19 +819,19 @@
   "file": "書包.webp",
   "c": "書包",
   "nl": "schooltas",
-  "prompt": "Picture meaning \"schooltas\" (Dutch). Hint: 🎒"
+  "prompt": "Picture meaning \"schooltas\" (Dutch). Hint: a blue school backpack"
  },
  {
   "file": "電話.webp",
   "c": "電話",
   "nl": "telefoon",
-  "prompt": "Picture meaning \"telefoon\" (Dutch). Hint: 📱"
+  "prompt": "Picture meaning \"telefoon\" (Dutch). Hint: a smartphone"
  },
  {
   "file": "電視.webp",
   "c": "電視",
   "nl": "tv",
-  "prompt": "Picture meaning \"tv\" (Dutch). Hint: 📺"
+  "prompt": "Picture meaning \"tv\" (Dutch). Hint: a television with a cartoon on the screen"
  },
  {
   "file": "汽車.webp",
@@ -843,90 +843,90 @@
   "file": "飛機.webp",
   "c": "飛機",
   "nl": "vliegtuig",
-  "prompt": "Picture meaning \"vliegtuig\" (Dutch). Hint: ✈️"
+  "prompt": "Picture meaning \"vliegtuig\" (Dutch). Hint: an airplane in the sky"
  },
  {
   "file": "火車.webp",
   "c": "火車",
   "nl": "trein",
-  "prompt": "Picture meaning \"trein\" (Dutch). Hint: 🚆"
+  "prompt": "Picture meaning \"trein\" (Dutch). Hint: a colourful train"
  },
  {
   "file": "單車.webp",
   "c": "單車",
   "nl": "fiets",
-  "prompt": "Picture meaning \"fiets\" (Dutch). Hint: 🚲"
+  "prompt": "Picture meaning \"fiets\" (Dutch). Hint: a small bicycle"
  },
  {
   "file": "學校.webp",
   "c": "學校",
   "nl": "school",
-  "prompt": "Picture meaning \"school\" (Dutch). Hint: 🏫"
+  "prompt": "Picture meaning \"school\" (Dutch). Hint: a school building with a flag"
  },
  {
   "file": "太陽.webp",
   "c": "太陽",
   "nl": "zon",
-  "prompt": "Picture meaning \"zon\" (Dutch). Hint: ☀️"
+  "prompt": "Picture meaning \"zon\" (Dutch). Hint: a big smiling sun"
  },
  {
   "file": "月亮.webp",
   "c": "月亮",
   "nl": "maan",
-  "prompt": "Picture meaning \"maan\" (Dutch). Hint: 🌙"
+  "prompt": "Picture meaning \"maan\" (Dutch). Hint: a crescent moon in the night sky"
  },
  {
   "file": "星星.webp",
   "c": "星星",
   "nl": "sterren",
-  "prompt": "Picture meaning \"sterren\" (Dutch). Hint: ✨"
+  "prompt": "Picture meaning \"sterren\" (Dutch). Hint: bright stars in the night sky"
  },
  {
   "file": "下雨.webp",
   "c": "下雨",
   "nl": "het regent",
-  "prompt": "Picture meaning \"het regent\" (Dutch). Hint: 🌧️"
+  "prompt": "Picture meaning \"het regent\" (Dutch). Hint: rain falling, the boy under an umbrella"
  },
  {
   "file": "花園.webp",
   "c": "花園",
   "nl": "tuin",
-  "prompt": "Picture meaning \"tuin\" (Dutch). Hint: 🌷"
+  "prompt": "Picture meaning \"tuin\" (Dutch). Hint: a garden full of flowers"
  },
  {
   "file": "大海.webp",
   "c": "大海",
   "nl": "zee",
-  "prompt": "Picture meaning \"zee\" (Dutch). Hint: 🌊"
+  "prompt": "Picture meaning \"zee\" (Dutch). Hint: the sea with waves and a boat"
  },
  {
   "file": "我愛你.webp",
   "c": "我愛你",
   "nl": "ik hou van jou",
-  "prompt": "Picture meaning \"ik hou van jou\" (Dutch). Hint: ❤️"
+  "prompt": "Picture meaning \"ik hou van jou\" (Dutch). Hint: the boy giving his mum a drawing of a heart"
  },
  {
   "file": "你好嗎.webp",
   "c": "你好嗎",
   "nl": "hoe gaat het?",
-  "prompt": "Picture meaning \"hoe gaat het?\" (Dutch). Hint: 🙂"
+  "prompt": "Picture meaning \"hoe gaat het?\" (Dutch). Hint: the boy asking a friend how they are, both smiling"
  },
  {
   "file": "我好開心.webp",
   "c": "我好開心",
   "nl": "ik ben blij",
-  "prompt": "Picture meaning \"ik ben blij\" (Dutch). Hint: 😊"
+  "prompt": "Picture meaning \"ik ben blij\" (Dutch). Hint: the boy jumping for joy"
  },
  {
   "file": "我好肚餓.webp",
   "c": "我好肚餓",
   "nl": "ik heb honger",
-  "prompt": "Picture meaning \"ik heb honger\" (Dutch). Hint: 🍽️"
+  "prompt": "Picture meaning \"ik heb honger\" (Dutch). Hint: the boy holding his tummy, looking hungry at an empty plate"
  },
  {
   "file": "早晨媽媽.webp",
   "c": "早晨媽媽",
   "nl": "goedemorgen mama",
-  "prompt": "Picture meaning \"goedemorgen mama\" (Dutch). Hint: 🌞"
+  "prompt": "Picture meaning \"goedemorgen mama\" (Dutch). Hint: the boy saying good morning to his mum at the breakfast table"
  }
 ]

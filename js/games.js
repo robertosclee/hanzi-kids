@@ -51,8 +51,9 @@ const Games = (() => {
     box.className = `game-choices n${choices.length}`;
     for (const x of choices) {
       const b = document.createElement("button");
-      b.className = "choice" + ([...x.c].length > 2 ? " long" : [...x.c].length > 1 ? " multi" : "");
-      b.textContent = x.c;
+      const n = [...x.c].length;
+      b.className = "choice" + (n >= 4 ? " wrap" : n > 2 ? " long" : n > 1 ? " multi" : "");
+      b.innerHTML = twoLines(x.c);
       b.addEventListener("click", () => onPick(x, b));
       box.appendChild(b);
     }

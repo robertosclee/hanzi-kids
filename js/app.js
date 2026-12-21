@@ -217,7 +217,7 @@ function showSubject(s) {
     b.style.setProperty("--tile-color", s.color);
     b.style.animationDelay = `${Math.min(i, 30) * 15}ms`;
     const badge = gold.has(item.c) ? "🌟" : stars.has(item.c) ? "⭐" : item.review ? "🔁" : "";
-    b.innerHTML = `<span class="tile-text">${item.c}</span>${pic(item) ? `<i class="tile-emoji">${pic(item, "tile-pic")}</i>` : ""}${badge ? `<i class="tile-star">${badge}</i>` : ""}`;
+    b.innerHTML = `<span class="tile-text">${twoLines(item.c)}</span>${pic(item) ? `<i class="tile-emoji">${pic(item, "tile-pic")}</i>` : ""}${badge ? `<i class="tile-star">${badge}</i>` : ""}`;
     b.addEventListener("click", () => go(`#/${isWord(item) ? "w" : "c"}/${s.id}/${i}`));
     grid.appendChild(b);
   });
@@ -387,6 +387,14 @@ $("btn-record").addEventListener("click", async () => {
 
 // ---------- Woord ----------
 let wordWriters = [];
+// Lange woorden/zinnetjes (4+ tekens) over 2 regels, zodat ze groot blijven.
+function twoLines(text) {
+  const c = [...text];
+  if (c.length < 4) return text;
+  const h = Math.ceil(c.length / 2);
+  return c.slice(0, h).join("") + "<br>" + c.slice(h).join("");
+}
+
 function showWord(s, index) {
   currentSubject = s;
   currentIndex = Math.max(0, Math.min(index, s.items.length - 1));
@@ -401,7 +409,15 @@ function showWord(s, index) {
   const box = $("word-writers");
   box.innerHTML = "";
   const chars = [...item.c];
-  const size = Math.floor(Math.min((innerWidth - 160) / chars.length - 12, innerHeight * 0.4, 300));
+  // Lange zinnetjes over 2 regels, zodat de karakters groot blijven.
+  const avail = Math.min(innerWidth - 160, ($("screen-word").clientWidth || innerWidth) - 180);
+  const fit = (rows) => {
+    const perRow = Math.ceil(chars.length / rows);
+    return Math.floor(Math.min(avail / perRow - 12, (innerHeight * (rows > 1 ? 0.56 : 0.4)) / rows - 12, 300));
+  };
+  const rows = chars.length > 2 && fit(2) > fit(1) ? 2 : 1;
+  const size = fit(rows);
+  box.style.maxWidth = rows > 1 ? `${Math.ceil(chars.length / 2) * (size + 12)}px` : "";
   wordWriters = chars.map((ch) => {
     const el = document.createElement("div");
     el.className = "writer small";

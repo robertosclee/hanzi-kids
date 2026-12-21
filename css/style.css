@@ -197,10 +197,12 @@ dialog input { transform: scale(1.5); margin-right: 12px; }
 .big-btn.purple { background: #cdb4db; box-shadow: 0 6px 0 #9d7bb0; }
 .writer.memory { border-color: #8338ec; box-shadow: 0 0 0 8px #dcc7ff; background-image: none; }
 #screen-word { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.word-writers { display: flex; gap: 12px; }
+.word-writers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 auto; }
 .writer.small { border-width: 4px; }
 .choice.multi { font-size: min(9vw, 3.6rem); width: min(40vw, 230px); }
 .choice.long { font-size: min(6vw, 2.6rem); width: min(42vw, 260px); }
+.choice.wrap { font-size: min(8vw, 3.2rem); width: min(40vw, 230px); line-height: 1.15; }
+.tile.word .tile-text { display: block; line-height: 1.1; padding: 0 6px; }
 
 .profile-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; }
 .profile-card { display: flex; flex-direction: column; align-items: center; gap: 4px; border: none; border-radius: 26px; padding: 18px; background: #fff; box-shadow: 0 6px 0 #e0c28a; font-size: 1.3rem; }

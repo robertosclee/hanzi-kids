@@ -1636,5 +1636,11 @@
   "c": "蛇",
   "nl": "slang",
   "prompt": "Picture meaning \"slang\" (Dutch). Hint: a green snake on the grass"
+ },
+ {
+  "file": "葉.webp",
+  "c": "葉",
+  "nl": "blad",
+  "prompt": "Picture meaning \"blad\" (Dutch). Hint: a green leaf"
  }
 ]

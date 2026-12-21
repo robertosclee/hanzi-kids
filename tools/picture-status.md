@@ -1,27 +1,4 @@
-# Pictures: 134 of 155 done
-
-## Next batch: paste this into ChatGPT
-
-```
-(Keep the character prompt and reference image in your ChatGPT chat.)
-
-Make one sheet with 10 separate cards in 2 rows of 5. Each card has a big picture and the Dutch word as a small title at the top. Keep the same style and the same boy on every card. The only text allowed is the small Dutch title on each card.
-
-1. "drinken" (the boy drinking a glass of water)
-2. "komen" (the boy waving "come here" with his hand)
-3. "gaan" (the boy walking away with a backpack, seen from behind on a path)
-4. "kijken" (the boy looking through binoculars)
-5. "goed" (the boy giving a big thumbs up)
-6. "niet" (the boy shaking his head with crossed arms, saying no)
-7. "zijn / ja" (the boy nodding happily, a big green check mark next to him)
-8. "hebben" (the boy holding a big present in his arms)
-9. "liefde" (the boy hugging a big red heart)
-10. "lachen" (the boy laughing out loud)
-```
-
-If a card shows the wrong number or thing, Claude leaves it out and puts it in the next batch.
-
-Characters in this batch: 飲 (drinken) 來 (komen) 去 (gaan) 看 (kijken) 好 (goed) 不 (niet) 是 (zijn / ja) 有 (hebben) 愛 (liefde) 笑 (lachen)
+# Pictures: 155 of 155 done
 
 ## Status
 
@@ -115,18 +92,18 @@ Characters in this batch: 飲 (drinken) 來 (komen) 去 (gaan) 看 (kijken) 好 
 | ✅ | 衣 | kleren |
 | ✅ | 家 | thuis |
 | ✅ | 食 | eten |
-| ⬜ | 飲 | drinken |
+| ✅ | 飲 | drinken |
 | ✅ | 走 | lopen |
-| ⬜ | 來 | komen |
-| ⬜ | 去 | gaan |
-| ⬜ | 看 | kijken |
-| ⬜ | 好 | goed |
-| ⬜ | 不 | niet |
-| ⬜ | 是 | zijn / ja |
-| ⬜ | 有 | hebben |
-| ⬜ | 愛 | liefde |
-| ⬜ | 笑 | lachen |
-| ⬜ | 學 | leren |
+| ✅ | 來 | komen |
+| ✅ | 去 | gaan |
+| ✅ | 看 | kijken |
+| ✅ | 好 | goed |
+| ✅ | 不 | niet |
+| ✅ | 是 | zijn / ja |
+| ✅ | 有 | hebben |
+| ✅ | 愛 | liefde |
+| ✅ | 笑 | lachen |
+| ✅ | 學 | leren |
 | ✅ | 媽媽 | mama |
 | ✅ | 爸爸 | papa |
 | ✅ | 哥哥 | grote broer |
@@ -160,18 +137,18 @@ Characters in this batch: 飲 (drinken) 來 (komen) 去 (gaan) 看 (kijken) 好 
 | ✅ | 老虎 | tijger |
 | ✅ | 兔子 | konijn |
 | ✅ | 大象 | olifant |
-| ⬜ | 猴子 | aap |
-| ⬜ | 恐龍 | dinosaurus |
+| ✅ | 猴子 | aap |
+| ✅ | 恐龍 | dinosaurus |
 | ✅ | 衣服 | kleren |
-| ⬜ | 書包 | schooltas |
-| ⬜ | 電話 | telefoon |
-| ⬜ | 電視 | tv |
+| ✅ | 書包 | schooltas |
+| ✅ | 電話 | telefoon |
+| ✅ | 電視 | tv |
 | ✅ | 汽車 | auto |
-| ⬜ | 飛機 | vliegtuig |
-| ⬜ | 火車 | trein |
-| ⬜ | 單車 | fiets |
-| ⬜ | 學校 | school |
-| ⬜ | 太陽 | zon |
+| ✅ | 飛機 | vliegtuig |
+| ✅ | 火車 | trein |
+| ✅ | 單車 | fiets |
+| ✅ | 學校 | school |
+| ✅ | 太陽 | zon |
 | ✅ | 月亮 | maan |
 | ✅ | 星星 | sterren |
 | ✅ | 下雨 | het regent |

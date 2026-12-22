@@ -1,5 +1,5 @@
 * { box-sizing: border-box; }
-html, body { margin: 0; min-height: 100%; }
+html, body { margin: 0; min-height: 100%; overscroll-behavior-y: none; }
 body {
   font-family: "Nunito", system-ui, "Noto Sans HK", "Microsoft JhengHei", sans-serif;
   background-color: #fff8e7;
@@ -103,6 +103,7 @@ button { font-family: inherit; color: inherit; cursor: pointer; }
 .writer-row { display: flex; align-items: center; gap: 8px; }
 .nav-btn { font-size: 2rem; width: 56px; height: 120px; border: none; border-radius: 28px; background: rgba(255,255,255,.7); color: #999; }
 .writer {
+  touch-action: none; -webkit-user-select: none; user-select: none;
   width: min(72vw, 52vh); height: min(72vw, 52vh);
   background: #fff; border: 5px solid #d62828; border-radius: 20px;
   background-image:

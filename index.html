@@ -60,6 +60,7 @@
       <span id="char-sound" class="char-sound"></span>
       <span id="char-meaning" class="char-meaning"></span>
       <span id="char-star" class="char-star"></span>
+      <button id="char-report" class="report-btn" aria-label="Fout melden" title="Ouder: fout in de app melden">⚑</button>
     </div>
     <div class="writer-row">
       <button id="btn-prev" class="nav-btn" aria-label="Vorige">◀</button>
@@ -83,6 +84,7 @@
       <span id="word-sound" class="char-sound"></span>
       <span id="word-meaning" class="char-meaning"></span>
       <span id="word-star" class="char-star"></span>
+      <button id="word-report" class="report-btn" aria-label="Fout melden" title="Ouder: fout in de app melden">⚑</button>
     </div>
     <div class="writer-row">
       <button id="btn-wprev" class="nav-btn" aria-label="Vorige">◀</button>
@@ -190,7 +192,26 @@
       <p class="hint">De onderwerpen werken altijd offline. Wil je alle 5000 karakters ook zonder internet? (ongeveer 20 MB)</p>
       <button type="button" id="btn-download" class="big-btn small wide">⬇️ Alles offline opslaan</button>
       <div id="download-status" class="hint"></div>
+      <p><b>Gemelde fouten</b> <span id="report-count"></span></p>
+      <p class="hint">Fout gezien in uitspraak, schrijfwijze, betekenis of plaatje? Tik op ⚑ bij het karakter. Kopieer de lijst hieronder en stuur hem naar Claude.</p>
+      <textarea id="report-list" readonly rows="4"></textarea>
+      <button type="button" id="btn-report-copy" class="big-btn small">📋 Kopiëren</button>
+      <button type="button" id="btn-report-clear" class="big-btn small">🗑️ Wissen</button>
       <button class="big-btn small">OK</button>
+    </form>
+  </dialog>
+
+  <dialog id="report">
+    <form method="dialog">
+      <h2>⚑ Fout melden: <span id="report-char"></span></h2>
+      <p class="hint">Voor ouders. Wat klopt er niet?</p>
+      <label><input type="checkbox" name="what" value="uitspraak"> 🔊 Uitspraak (<span id="report-reading"></span>)</label>
+      <label><input type="checkbox" name="what" value="schrijfwijze"> ✍️ Schrijfwijze / streepvolgorde</label>
+      <label><input type="checkbox" name="what" value="betekenis"> 📖 Betekenis</label>
+      <label><input type="checkbox" name="what" value="plaatje"> 🖼️ Plaatje</label>
+      <textarea id="report-note" rows="2" placeholder="Wat is het goede? (mag leeg)"></textarea>
+      <button type="button" id="btn-report-save" class="big-btn small">Opslaan</button>
+      <button class="big-btn small">Annuleren</button>
     </form>
   </dialog>
 

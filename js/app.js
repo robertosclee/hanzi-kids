@@ -609,4 +609,53 @@ function initSettings() {
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 initSettings();
+// Ouder meldt een fout in de app zelf (uitspraak, schrijfwijze, betekenis, plaatje).
+// Meldingen blijven op het apparaat; via Instellingen kopiëren en naar Claude sturen.
+const Reports = {
+  all: () => JSON.parse(localStorage.getItem("reports") || "[]"),
+  add(r) { const l = Reports.all(); l.push(r); localStorage.setItem("reports", JSON.stringify(l)); },
+  clear() { localStorage.removeItem("reports"); },
+  text: () => Reports.all().map((r) => `${r.c} [${r.lang} ${r.reading}] ${r.what.join(", ")}${r.note ? ": " + r.note : ""} (${r.date})`).join("\n"),
+};
+function refreshReports() {
+  const n = Reports.all().length;
+  $("report-count").textContent = n ? `(${n})` : "";
+  $("report-list").value = Reports.text() || "Nog niets gemeld.";
+}
+function setupReport() {
+  const dlg = $("report");
+  const open = () => {
+    const item = currentSubject.items[currentIndex];
+    $("report-char").textContent = item.c;
+    $("report-reading").textContent = `${{ yue: "Kantonees", cmn: "Mandarijn", hak: "Hakka" }[settings.lang]}: ${reading(item)}`;
+    dlg.querySelectorAll("input[name=what]").forEach((x) => (x.checked = false));
+    $("report-note").value = "";
+    dlg.showModal();
+  };
+  $("char-report").addEventListener("click", open);
+  $("word-report").addEventListener("click", open);
+  $("btn-report-save").addEventListener("click", () => {
+    const what = [...dlg.querySelectorAll("input[name=what]:checked")].map((x) => x.value);
+    const note = $("report-note").value.trim();
+    if (!what.length && !note) return dlg.close();
+    const item = currentSubject.items[currentIndex];
+    Reports.add({ c: item.c, lang: settings.lang, reading: reading(item), what, note, date: today() });
+    dlg.close();
+    Mascot.say("Dank je! Fout genoteerd ⚑");
+  });
+  $("btn-report-copy").addEventListener("click", async () => {
+    const t = Reports.text();
+    if (!t) return;
+    try { await navigator.clipboard.writeText(t); $("btn-report-copy").textContent = "✅ Gekopieerd"; }
+    catch { $("report-list").select(); document.execCommand("copy"); $("btn-report-copy").textContent = "✅ Gekopieerd"; }
+    setTimeout(() => ($("btn-report-copy").textContent = "📋 Kopiëren"), 2000);
+  });
+  let sure = false;
+  $("btn-report-clear").addEventListener("click", () => {
+    if (!sure) { sure = true; $("btn-report-clear").textContent = "Zeker? Tik nog eens"; setTimeout(() => { sure = false; $("btn-report-clear").textContent = "🗑️ Wissen"; }, 3000); return; }
+    Reports.clear(); refreshReports(); sure = false; $("btn-report-clear").textContent = "🗑️ Wissen";
+  });
+  $("btn-settings").addEventListener("click", refreshReports);
+}
+setupReport();
 Voice.ready.then(route);

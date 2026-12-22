@@ -410,7 +410,8 @@ function showWord(s, index) {
   box.innerHTML = "";
   const chars = [...item.c];
   // Lange zinnetjes over 2 regels, zodat de karakters groot blijven.
-  const avail = Math.min(innerWidth - 160, ($("screen-word").clientWidth || innerWidth) - 180);
+  const phone = innerWidth <= 600;
+  const avail = Math.min(innerWidth - (phone ? 100 : 160), ($("screen-word").clientWidth || innerWidth) - (phone ? 110 : 180));
   const fit = (rows) => {
     const perRow = Math.ceil(chars.length / rows);
     return Math.floor(Math.min(avail / perRow - 12, (innerHeight * (rows > 1 ? 0.56 : 0.4)) / rows - 12, 300));

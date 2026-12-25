@@ -9,7 +9,7 @@ Lokaal testen: `npx serve .` of `python -m http.server`.
 
 ## Wat zit erin
 
-- **Home:** "Vandaag" (3 karakters per dag), 8 onderwerpen met plaatjes, en alle 5000 karakters in 50 niveaus van 100 (meest gebruikte eerst).
+- **Home:** "Vandaag" (3 karakters per dag), 8 onderwerpen met plaatjes, en alle 5000 karakters in 50 niveaus van 100 (meest gebruikte eerst). De 600 meest gebruikte hebben een Nederlandse betekenis (js/nl-meanings.js), de rest Engels.
 - **Karakter:** animatie van de streekvolgorde, uitspraak (Kantonees of Mandarijn), zelf natekenen met een kwast naar keuze (ook regenboog), ster bij goed schrijven.
 - **Spelletjes per onderwerp:** Luister & zoek, Plaatje zoeken, Dictee (10 vragen meerkeuze met score).
 - **Woorden:** 55 woorden en zinnetjes met plaatje (familie, groeten, eten, dieren, dingen, buiten, zinnetjes), met animatie per karakter en natekenen.

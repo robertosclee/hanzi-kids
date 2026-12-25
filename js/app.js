@@ -8,7 +8,7 @@ const LEVEL_SIZE = 100;
 const CURATED = new Map(CHARS.map((x) => [x.c, x]));
 const ALL_ITEMS = ALL.map(([c, j, p, en, h]) => {
   const cur = CURATED.get(c);
-  return cur ? { ...cur, en, h } : { c, j, p, en, h };
+  return cur ? { ...cur, en, h } : { c, j, p, en, h, nl: NL[c] };
 });
 const BY_CHAR = new Map(ALL_ITEMS.map((x) => [x.c, x]));
 for (const x of CHARS) x.h = (BY_CHAR.get(x.c) || {}).h || "";
